@@ -1,6 +1,6 @@
 # 的士佬 TAXI LO
 
-的士駕駛遊戲：台北信義、倫敦 Soho、香港旺角。版本 3.7.0。
+的士駕駛遊戲：台北信義、倫敦 Soho、香港旺角。版本 3.8.0。
 
 網址：https://kazaf12121212-lab.github.io/TAXI-DRIVER/
 
