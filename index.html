@@ -476,9 +476,9 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
 <div class="screen" id="pauseP" hidden><div class="card" style="max-width:460px">
   <h2 id="hTitle"></h2><p class="sub" id="hObj"></p><p class="saved" id="pSave" hidden></p>
   <div class="row"><button class="btn go" id="pGo">繼續</button><button class="btn" id="bMute" aria-label="靜音開關">🔊</button><button class="btn" id="bEnd" hidden>收工結算</button><button class="btn" id="bMenu">主選單</button></div>
-  <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>畫質</b><div class="seg" id="qlB" role="radiogroup" aria-label="畫質"><button role="radio" data-v="0">省電</button><button role="radio" data-v="1">標準</button><button role="radio" data-v="2">高清</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
+  <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>畫質</b><div class="seg" id="qlB" role="radiogroup" aria-label="畫質"><button role="radio" data-v="0">省電</button><button role="radio" data-v="1">標準</button><button role="radio" data-v="2">高清</button></div><span class="note" id="qlM"></span></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
 
-<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>西區</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.20.0</div></div>
+<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>西區</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.20.1</div></div>
 <div class="screen pg" id="menu" hidden>
   <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門信義</span></h1><button id="mSet">設定</button></div>
   <div id="modes" role="group" aria-label="揀玩法"></div><div id="others" role="group" aria-label="其他遊戲" hidden></div>
@@ -494,7 +494,7 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
     </div>
     <h3>玩法說明</h3><dl id="setH"></dl>
     <h3>呢張地圖</h3><p class="sub">西門、台北車站、中正、大安、信義 64 個主要路口：西寧南路、中華路、重慶南路、公園路、中山南路、杭州南路、金山南路、新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
-    <p class="note">的士佬 TAXI LO　v3.20.0</p>
+    <p class="note">的士佬 TAXI LO　v3.20.1</p>
     <div class="row"><button class="btn go" id="setX">完成</button></div>
   </div></div>
 </div>
@@ -3329,7 +3329,7 @@ function oops(e,w){const m=String(e&&e.message||e),at=((e&&e.stack||'').match(/:
   if(w==='draw'){T3.key=null;if(glLost()||!T3.renderer&&/context/i.test(m)){OOPS.lite=true;OOPS.lost=OOPS.lost||t;if(!T3.renderer)glFail();return;}
     if(t-OOPS.t>8000)OOPS.n=0;OOPS.t=t;OOPS.n++;if(OOPS.n>1)OOPS.lite=true;if(OOPS.n>4)glOff();}
   if(w==='step'&&++OOPS.s%4===0){const n=cars.length;cars=cars.filter(c=>c===player||c.cop||c.wild);peds=[];if(n===cars.length&&OOPS.s>40&&running){OOPS.s=0;setPause(true);}}
-  const s=`v3.20.0 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.20.0]',s,e&&e.stack);}catch(x){}
+  const s=`v3.20.1 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.20.1]',s,e&&e.stack);}catch(x){}
   const b=$('oops');if(b){b.firstElementChild.textContent=s;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>{b.hidden=true;},12000);}}
 function glFail(){if(++OOPS.b>2)glOff();else glRenew();}
 function glOff(){if(OOPS.off)return;OOPS.off=true;$('gl').hidden=true;toast('3D 畫面開唔到，轉用俯瞰畫面','info');}
@@ -3344,7 +3344,7 @@ function build3D(){
     T3.camera=new R.PerspectiveCamera(62,1,2,6000);T3.cp=null;}
   if(T3.scene){freeScene(T3.scene);T3.scene=null;T3.near=[];T3.sgn=[];T3.fc=[];T3.seeL=[];T3.wq=null;T3.beacon=null;T3.bdisc=null;T3.wk=null;}
   T3.dy=new Map();T3.vk=1;T3.wet=[];T3.wetM=[];T3.isWet=null;T3.wxk='';T3.warm=0;T3.shK=0;T3.sd=[430,760,300];T3.litN=WX.N>.3;
-  T3.mats={};T3.vgeo={};T3.cars.clear();T3.low=false;T3.chunks=new Map();T3.shp=null;T3.lv=0;T3.fq=-900;T3.view=1650;T3.peds=[];T3.heads=[];T3.wk=null;T3.mrt=null;T3.sea=null;T3.cock=null;T3.decal=null;
+  T3.mats={};T3.vgeo={};T3.cars.clear();T3.low=false;T3.chunks=new Map();T3.shp=null;T3.lv=0;T3.qs=null;T3.qt=0;T3.view=1650;T3.peds=[];T3.heads=[];T3.wk=null;T3.mrt=null;T3.sea=null;T3.cock=null;T3.decal=null;
   const S=new R.Scene();T3.scene=S;
   // sky dome + image-based reflections
   S.fog=new R.Fog(0xc3d3de,500,1650);
@@ -4573,11 +4573,35 @@ function seeThrough(p,cock){const C=T3.camera.position;for(const [c,m] of T3.car
 function cull(cam3,p,D,all){const rk=T3.fr%15===1;const F=T3.fru||(T3.fru=new THREE.Frustum()),m=T3.pm||(T3.pm=new THREE.Matrix4());cam3.updateMatrixWorld();m.multiplyMatrices(cam3.projectionMatrix,cam3.matrixWorldInverse);F.setFromProjectionMatrix(m);
   for(const c of T3.chunks.values()){const d=Math.hypot(c.x-p.x,c.z-p.y),near=all&&d<900,v=near||(d<D+430&&F.intersectsSphere(c.s));if(rk){const k=Math.min(40,1+Math.max(0,d-250)/160|0);if(c.k!==k){c.k=k;for(const o of c.o)if(!o.material.transparent)o.renderOrder=k;for(const o of c.d)if(!o.material.transparent)o.renderOrder=k;}}
     if(c.v!==v){c.v=v;for(const o of c.o)o.visible=v;}const q=v&&d<(G.fly&&G.fly.alt>900?0:T3.view*.5+330);if(c.w!==q){c.w=q;for(const o of c.d)o.visible=q;}}}
-/* keep the frame rate: resolution first, then view distance and shadows */
-function quality(){const t=performance.now(),max=ECO?1:QL===2?(TOUCH?Math.max(1.4,Math.min(2,window.devicePixelRatio||1)):2):TOUCH?1.4:Math.max(1.5,Math.min(1.75,window.devicePixelRatio||1));if(T3.ps==null){const v=+storeGet('sc_ps');T3.ps=v>=.55&&v<=max?v:Math.min(max,QL===2?1.7:TOUCH?1.15:1);T3.lv=0;}
-  const d=t-(T3.lt||t);T3.lt=t;if(d<=0||d>400||G.countdown>0||G.fly)return;T3.fa=T3.fa==null?d:T3.fa+(d-T3.fa)*Math.min(.3,d/260);T3.fq+=d;if(T3.fq<650)return;const T=ECO?33.4:16.7;
-  if(T3.fa>T*1.22){T3.fq=0;if(T3.ps>.62){T3.ps=Math.max(.6,T3.ps*(T3.fa>T*1.8?.78:.88));storeSet('sc_ps',T3.ps.toFixed(2));}else if(T3.lv<3){T3.lv++;T3.vk*=.8;wxApply(1);if(T3.lv===2){T3.low=true;T3.sun.castShadow=false;}}}
-  else if(T3.fa<T*1.04&&T3.ps<max){T3.fq=-2200;T3.ps=Math.min(max,T3.ps*1.07);storeSet('sc_ps',T3.ps.toFixed(2));}}
+/* ================= keeping the frame rate =================
+   Every 1.3 seconds: the middle one of the last frame times, so that a single hiccup never counts.
+   Too slow: fewer pixels, down to the floor of the level. If that did not help, pixels were not the trouble (a phone in low power mode is held at 30, a slow processor stays slow):
+   give them back and leave them. The sharp level never goes below its floor, which is above what the standard level can reach */
+const QF=[],qMax=()=>ECO?1:QL===2?(TOUCH?Math.max(1.4,Math.min(2,window.devicePixelRatio||1)):2):TOUCH?1.4:Math.max(1.5,Math.min(1.75,window.devicePixelRatio||1)),qMin=()=>{const m=qMax();return ECO?.7:QL===2?Math.min(m,TOUCH?1.6:1.75):Math.min(m,TOUCH?1:.9);};
+function qLv(n){T3.lv=n;T3.vk=Math.pow(.85,n);if(T3.scene)wxApply(1);const low=n>1;if(T3.low!==low){T3.low=low;if(T3.sun){T3.sun.castShadow=!ECO&&!low;T3.shp=null;}}}
+function qNew(){QF.length=0;T3.qs={st:'ok',wait:2,hold:18,ref:0,free:0,fr:70,up:0,lw:0,lh:30};}
+/* one decision. m: middle frame time in ms; returns nothing, sets T3.ps and T3.lv */
+function qStep(m){const q=T3.qs,max=qMax(),min=qMin(),slow=ECO?41:QL===2?26:21,good=ECO?37:19,bad=ECO?48:QL===2?42:27;T3.qm=m;if(q.wait>0){q.wait--;return;}
+  if(q.free>0)q.free--;if(q.st==='ok'){
+    if(m>slow&&!(q.free>0&&m<q.ref*1.2)){
+      if(T3.ps>min+.01){if(!q.top||T3.ps>q.top)q.top=T3.ps;q.st='down';q.ref=m;T3.ps=Math.max(min,T3.ps*.86);return;}
+      if(m>bad&&T3.lv<3){q.lref=m;q.st='lv';qLv(T3.lv+1);q.lw=0;return;}
+    }else if(m<good){
+      if(T3.lv>0){if(++q.lw>q.lh){q.lw=0;q.lh=Math.min(120,q.lh*2);qLv(T3.lv-1);}}
+      else if(T3.ps<max-.01){if(++q.up>q.hold){q.up=0;q.from=T3.ps;q.st='up';T3.ps=Math.min(max,T3.ps*1.1);}}
+    }else q.up=0;
+  }else if(q.st==='down'){
+    if(m<=slow){q.st='ok';q.up=0;}
+    else if(T3.ps>min+.01)T3.ps=Math.max(min,T3.ps*.86);
+    else if(m>q.ref*.88){T3.ps=Math.min(max,q.top);q.st='ok';q.ref=m;q.free=q.fr;q.fr=Math.min(400,q.fr*2);q.up=0;q.wait=1;if(m>bad&&T3.lv<3){q.lref=m;q.st='lv';qLv(T3.lv+1);}}
+    else{q.st='ok';q.up=0;}
+  }else if(q.st==='up'){if(m>slow){T3.ps=q.from;q.hold=Math.min(140,q.hold*2);}q.st='ok';q.up=0;}
+  else if(q.st==='lv'){if(m>bad&&T3.lv<3)qLv(T3.lv+1);else{if(m>bad&&m>q.lref*.9){qLv(0);q.free=Math.max(q.free,q.fr);q.fr=Math.min(400,q.fr*2);q.ref=m;}q.st='ok';q.lw=0;}}
+  if(!ECO&&q.st==='ok'&&QL===1)storeSet('sc_ps2',T3.ps.toFixed(2));}
+function quality(){const t=performance.now();if(T3.ps==null){const v=+storeGet('sc_ps2'),m=qMax();T3.ps=QL===1&&v>=qMin()&&v<=m?v:QL===1?Math.min(m,TOUCH?1.25:1.25):m;if(T3.scene)qLv(0);qNew();}if(!T3.qs)qNew();
+  const d=t-(T3.lt||t);T3.lt=t;if(OOPS.lite){T3.ps=Math.min(T3.ps,.85);return;}if(d<=0||d>400||paused||!running||G.countdown>0||G.fly||G.fz){if(d>400||paused)QF.length=0;if(paused&&(T3.qk=(T3.qk||0)+1)%20===1)qText();return;}
+  QF.push(d);T3.qt=(T3.qt||0)+d;if(QF.length<16||T3.qt<1300)return;T3.qt=0;const a=QF.slice().sort((x,y)=>x-y),m=a[a.length>>1];QF.length=0;qStep(m);}
+function qText(){const m=T3.qm,e=$('qlM'),r=$('gl');if(!e)return;e.textContent=m&&T3.ps?`而家：${r.width}×${r.height}，每秒 ${Math.round(1000/m)} 格`+(T3.lv?'，為咗順暢收起咗部分效果':''):'';}
 function render3D(dt){
   if(glLost())return;
   if(T3.key!==t3Key()||!T3.scene){build3D();if(OOPS.lite){T3.lv=3;T3.vk=.6;T3.low=true;T3.ps=Math.min(T3.ps||1,.85);wxApply(1);T3.sun.castShadow=false;}}
@@ -6198,9 +6222,9 @@ const TOUCH=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>1;
 let ECO=false;try{ECO=localStorage.getItem('sc_eco15')==='1';}catch(e){}
 try{const v=localStorage.getItem('sc_q');QL=v==null?(ECO?0:1):Math.max(0,Math.min(2,+v||0));ECO=QL===0;}catch(e){}
 function qlUI(){for(const s of ['qlA','qlB'])for(const b of $(s).children)b.setAttribute('aria-checked',+b.dataset.v===QL);}
-for(const s of ['qlA','qlB'])$(s).addEventListener('click',e=>{const b=e.target.closest('button');if(!b||+b.dataset.v===QL)return;QL=+b.dataset.v;ECO=QL===0;storeSet('sc_q',QL);storeSet('sc_ps','');qlUI();fit();T3.ps=null;T3.lv=0;T3.vk=1;T3.fa=null;T3.fq=-1500;
+for(const s of ['qlA','qlB'])$(s).addEventListener('click',e=>{const b=e.target.closest('button');if(!b||+b.dataset.v===QL)return;QL=+b.dataset.v;ECO=QL===0;storeSet('sc_q',QL);qlUI();fit();T3.ps=null;T3.qm=0;$('qlM').textContent='';
   if(T3.renderer&&T3.scene){T3.w=0;T3.low=false;T3.wxk='';if(T3.sun){T3.sun.castShadow=!ECO;T3.shp=null;}}
-  toast(['省電：鎖 30 格，手機冇咁熱','標準：清晰度同順暢平衡','高清：最清，手機會熱啲，慢咗會自動調低'][QL],'info');});
+  toast(['省電：鎖 30 格，手機冇咁熱','標準：清晰度同順暢平衡','高清：會保持清晰，手機會熱啲，可能冇咁順'][QL],'info');});
 qlUI();
 if(TOUCH)document.body.classList.add('touch');
 addEventListener('resize',()=>setTimeout(padGap,120));
