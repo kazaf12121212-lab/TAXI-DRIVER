@@ -365,6 +365,26 @@ const ART={"tw": {"pol": "data:image/webp;base64,UklGRpRHAQBXRUJQVlA4IIhHAQCwRQa
 <script>
 /* ---- music: 搏命的士佬. The song sits in the page as four-bar pieces; each is unpacked just before it is due and joined to the one before without a gap,
    so only some 20 seconds of it are in memory at a time. It goes round from the last bar to the first riff; the ending (brakes, ignition off, bell, door) is kept for game over ---- */
+/* ---- phones and sound ----
+   An iPhone treats page sound as background noise: the silent switch turns it off. Asking for 'playback' makes it behave like a music app.
+   Where that is not possible (older iPhones, or the game shown inside another page) a silent track played through an audio element does the same.
+   Phones also put the sound engine to sleep after a call, a lock or a change of app; the next tap wakes it */
+window.__wake=(()=>{const nav=navigator,ios=/iP(hone|ad|od)/.test(nav.userAgent)||/Mac/.test(nav.platform||'')&&nav.maxTouchPoints>1,L=[];let want=true,el=null,last=0;
+  const silence=()=>{const n=8000,b=new Uint8Array(44+n),v=new DataView(b.buffer),s=(o,t)=>{for(let i=0;i<t.length;i++)b[o+i]=t.charCodeAt(i);};s(0,'RIFF');v.setUint32(4,36+n,true);s(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);s(36,'data');v.setUint32(40,n,true);b.fill(128,44);let t='';for(const q of b)t+=String.fromCharCode(q);return'data:audio/wav;base64,'+btoa(t);};
+  const kind=()=>{try{const a=nav.audioSession;if(a){const t=want?'playback':'auto';if(a.type!==t)a.type=t;return a.type===t;}}catch(e){}return false;};
+  const track=()=>{if(!ios)return;const need=want&&!document.hidden&&!kind();if(!need){if(el&&!el.paused)el.pause();return;}
+    if(!el){el=document.createElement('audio');el.loop=true;el.preload='auto';el.setAttribute('playsinline','');el.setAttribute('x-webkit-airplay','deny');try{el.disableRemotePlayback=true;}catch(e){}el.src=silence();}
+    if(el.paused){const r=el.play();if(r&&r.catch)r.catch(()=>{});}};
+  const go=c=>{try{const r=c.resume();if(r&&r.catch)r.catch(()=>{});}catch(e){}};
+  const live=()=>{for(let i=L.length-1;i>=0;i--)if(L[i].state==='closed')L.splice(i,1);return L;};
+  const tap=()=>{if(document.hidden)return;kind();track();const now=performance.now();for(const c of live())if(c.state!=='running')go(c);
+    // says it is running, but its clock stands still: put it to sleep and wake it again
+    if(now-last>4000){last=now;const m=live().map(c=>[c,c.currentTime]);setTimeout(()=>{if(document.hidden)return;for(const [c,t] of m)if(c.state==='running'&&c.currentTime===t){try{c.suspend().then(()=>go(c),()=>{});}catch(e){}}},600);}};
+  for(const t of ['pointerup','touchend','click','keydown'])document.addEventListener(t,tap,{passive:true,capture:true});
+  document.addEventListener('visibilitychange',()=>{track();if(!document.hidden){last=0;for(const c of live())go(c);}});
+  addEventListener('pageshow',()=>{for(const c of live())go(c);});
+  kind();
+  return{add(c){L.push(c);kind();return c;},on(v){want=v;kind();track();},tap,get state(){return{ios,want,type:nav.audioSession?nav.audioSession.type:'none',track:!!el&&!el.paused,ctx:live().map(c=>c.state)};}};})();
 window.__bgm=(()=>{let ctx=null,out,lp,P=null,LV=2,mute=false,sc='',id=0,next=0,at=0,Q=[],timer=0,busy=false,gen=0,hold=false;const LOOP=22,XF=.006,GAP=.12;
   try{const v=localStorage.getItem('sc_bgm');if(v!=null)LV=+v;}catch(e){}
   // loudness and brightness for each place
@@ -384,7 +404,7 @@ window.__bgm=(()=>{let ctx=null,out,lp,P=null,LV=2,mute=false,sc='',id=0,next=0,
   const play=k=>{if(!ctx||!load())return;stop(.12);next=k;hold=false;at=0;tick();};
   const api={
     /* phones only allow sound after a tap */
-    unlock(){try{if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A||!document.getElementById('bgm')&&!P)return;ctx=new A();out=ctx.createGain();out.gain.value=0;lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1500;lp.Q.value=.4;lp.connect(out);out.connect(ctx.destination);set(.6);if(sc&&sc!=='off'&&sc!=='over')play(next);}
+    unlock(){try{if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A||!document.getElementById('bgm')&&!P)return;ctx=__wake.add(new A());out=ctx.createGain();out.gain.value=0;lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1500;lp.Q.value=.4;lp.connect(out);out.connect(ctx.destination);set(.6);if(sc&&sc!=='off'&&sc!=='over')play(next);}
       else if(ctx.state!=='running'&&!document.hidden){const r=ctx.resume();if(r&&r.catch)r.catch(()=>{});}}catch(e){}},
     /* s: menu, wild, calm, pause, over, off. n: a new number for every new game, which starts the song from the top */
     scene(s,n){if(s===sc&&(n==null||n===id))return;const was=sc,fresh=n!=null&&n!==id;sc=s;if(n!=null)id=n;set(s==='over'||fresh?.05:.35);if(!ctx||LV===0)return;
@@ -395,7 +415,7 @@ window.__bgm=(()=>{let ctx=null,out,lp,P=null,LV=2,mute=false,sc='',id=0,next=0,
     mute(m){mute=m;set(.05);},
     get state(){return{sc,id,LV,next,at,now:ctx&&ctx.currentTime,on:Q.length,st:ctx&&ctx.state,gain:out&&out.gain.value};},get ctx(){return ctx;},get out(){return out;}};
   for(const t of ['pointerup','touchend','click','keydown'])document.addEventListener(t,api.unlock,{passive:true,capture:true});
-  document.addEventListener('visibilitychange',()=>{if(!ctx)return;try{document.hidden?ctx.suspend():ctx.resume();}catch(e){}});
+  document.addEventListener('visibilitychange',()=>{if(!ctx)return;try{document.hidden?ctx.suspend():ctx.resume().catch(()=>{});}catch(e){}});
   return api;})();
 </script>
 <div id="fade" hidden aria-live="polite"><b></b><small></small></div>
@@ -458,12 +478,12 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
   <div class="row"><button class="btn go" id="pGo">繼續</button><button class="btn" id="bMute" aria-label="靜音開關">🔊</button><button class="btn" id="bEnd" hidden>收工結算</button><button class="btn" id="bMenu">主選單</button></div>
   <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
 
-<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門至信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>West End</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.0</div></div>
+<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門至信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>West End</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.1</div></div>
 <div class="screen pg" id="menu" hidden>
   <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門至信義</span></h1><button id="mSet">設定</button></div>
   <div id="modes" role="group" aria-label="揀玩法"></div><div id="others" role="group" aria-label="其他遊戲" hidden></div>
   <div class="screen" id="setP" hidden><div class="card"><h2>設定</h2>
-    <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
+    <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>聲音</b><div class="seg" id="snA" role="radiogroup" aria-label="聲音"><button role="radio" data-v="1">開</button><button role="radio" data-v="0">靜音</button></div><button class="btn" id="snT">試聲</button></div><p class="note" id="snM" aria-live="polite" style="margin:4px 0 0">手機較咗靜音，遊戲都會有聲。唔想出聲就揀「靜音」。</p><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
     <div class="row" style="margin-top:8px">
       <label class="chk"><input type="checkbox" id="optNight">夜間</label>
       <label class="chk"><input type="checkbox" id="optHook" checked>機車兩段式左轉</label>
@@ -475,7 +495,7 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
     </div>
     <h3>玩法說明</h3><dl id="setH"></dl>
     <h3>呢張地圖</h3><p class="sub">西門、台北車站、中正、大安、信義 64 個主要路口：西寧南路、中華路、重慶南路、公園路、中山南路、杭州南路、金山南路、新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
-    <p class="note">的士佬 TAXI LO　v3.19.0</p>
+    <p class="note">的士佬 TAXI LO　v3.19.1</p>
     <div class="row"><button class="btn go" id="setX">完成</button></div>
   </div></div>
 </div>
@@ -3310,7 +3330,7 @@ function oops(e,w){const m=String(e&&e.message||e),at=((e&&e.stack||'').match(/:
   if(w==='draw'){T3.key=null;if(glLost()||!T3.renderer&&/context/i.test(m)){OOPS.lite=true;OOPS.lost=OOPS.lost||t;if(!T3.renderer)glFail();return;}
     if(t-OOPS.t>8000)OOPS.n=0;OOPS.t=t;OOPS.n++;if(OOPS.n>1)OOPS.lite=true;if(OOPS.n>4)glOff();}
   if(w==='step'&&++OOPS.s%4===0){const n=cars.length;cars=cars.filter(c=>c===player||c.cop||c.wild);peds=[];if(n===cars.length&&OOPS.s>40&&running){OOPS.s=0;setPause(true);}}
-  const s=`v3.19.0 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.0]',s,e&&e.stack);}catch(x){}
+  const s=`v3.19.1 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.1]',s,e&&e.stack);}catch(x){}
   const b=$('oops');if(b){b.firstElementChild.textContent=s;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>{b.hidden=true;},12000);}}
 function glFail(){if(++OOPS.b>2)glOff();else glRenew();}
 function glOff(){if(OOPS.off)return;OOPS.off=true;$('gl').hidden=true;toast('3D 畫面開唔到，轉用俯瞰畫面','info');}
@@ -5173,7 +5193,7 @@ function resetWorld(lv){
 function warm(sec){if(UK&&!cars.length)for(let i=0;i<(DRV(G.mode)?HK?215:200:HK?250:110)*(G.lv.thin||1)*FLOW();i++)ukPlace(0,DRV(G.mode)&&HK?2450:1e9);else if(!UK&&DRV(G.mode)&&!cars.some(c=>!c.player))for(let i=0;i<120*FLOW();i++)twPlace(player?170:0,2300);for(let t=0;t<sec;t+=.1)step(.1);}
 
 /* a city that cannot be laid out is laid out again */
-function startLevel(mode,li,count){for(let k=0;;k++)try{return startLevel0(mode,li,count);}catch(e){oops(e,'start');if(k>3)throw e;}}
+function startLevel(mode,li,count){if(SFX.muted&&mode!=='attract')setTimeout(()=>{if(SFX.muted&&running)toast('而家係靜音：撳暫停，再撳 🔇 開返聲','info');},3200);for(let k=0;;k++)try{return startLevel0(mode,li,count);}catch(e){oops(e,'start');if(k>3)throw e;}}
 function startLevel0(mode,li,count){
   const M=MODES[mode],lv=M.levels[li];
   [ACC,DEC,HARD]=DRV(mode)?[72,160,380]:[95,210,520];
@@ -6290,9 +6310,9 @@ taxiTot();
 const SFX={ctx:null,muted:storeGet('sc_mute')==='1'};
 function audioInit(){
   try{
-  if(SFX.ctx){if(SFX.ctx.state==='suspended'&&!document.hidden)SFX.ctx.resume();return;}
+  if(SFX.ctx){if(SFX.ctx.state!=='running'&&!document.hidden){const r=SFX.ctx.resume();r&&r.catch&&r.catch(()=>{});}return;}
   const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
-  const ctx=SFX.ctx=new AC(),G_=(v=0)=>{const g=ctx.createGain();g.gain.value=v;return g;},BQ=(ty,f,q=.7)=>{const b=ctx.createBiquadFilter();b.type=ty;b.frequency.value=f;b.Q.value=q;return b;};
+  const ctx=SFX.ctx=__wake.add(new AC()),G_=(v=0)=>{const g=ctx.createGain();g.gain.value=v;return g;},BQ=(ty,f,q=.7)=>{const b=ctx.createBiquadFilter();b.type=ty;b.frequency.value=f;b.Q.value=q;return b;};
   SFX.master=G_(SFX.muted?0:.9);const comp=ctx.createDynamicsCompressor();comp.threshold.value=-13;comp.ratio.value=5;comp.attack.value=.006;comp.release.value=.18;SFX.master.connect(comp);comp.connect(ctx.destination);
   SFX.own=G_(1);SFX.ownLP=BQ('lowpass',9000);SFX.own.connect(SFX.ownLP);SFX.ownLP.connect(SFX.master);SFX.world=G_(1);SFX.worldLP=BQ('lowpass',15000);SFX.world.connect(SFX.worldLP);SFX.worldLP.connect(SFX.master);
   const seedR=sr(4242),R=()=>seedR()*2-1,buf=(sec,rate,fn)=>{const n=Math.floor(sec*rate),b=ctx.createBuffer(1,n,rate),d=b.getChannelData(0);fn(d,n,rate);return b;},norm=(d,k)=>{let m=0;for(const v of d)m=Math.max(m,Math.abs(v));for(let i=0;i<d.length;i++)d[i]*=k/(m||1);},wrap=(d,n,m)=>{for(let i=0;i<m;i++){const t=i/m;d[i]=d[i]*t+d[n-m+i]*(1-t);}}; // fade the join of a loop
@@ -6488,16 +6508,19 @@ function audioUpdate(){
 }
 function setMuted(m){SFX.muted=m;storeSet('sc_mute',m?'1':'0');
   $('bMute').textContent=m?'🔇':'🔊';
-  if(SFX.master)SFX.master.gain.value=m?0:.9;window.__bgm&&__bgm.mute(m);}
-addEventListener('pointerdown',audioInit,{passive:true});
-addEventListener('keydown',audioInit);
+  if(SFX.master)SFX.master.gain.value=m?0:.9;window.__bgm&&__bgm.mute(m);__wake.on(!m);sndUI();}
+function sndUI(){for(const b of $('snA').children)b.setAttribute('aria-checked',(b.dataset.v==='1')===!SFX.muted);}
+$('snA').addEventListener('click',e=>{const b=e.target.closest('button');if(b){audioInit();setMuted(b.dataset.v==='0');}});
+$('snT').onclick=()=>{audioInit();if(SFX.muted)setMuted(false);const t0=SFX.ctx?SFX.ctx.currentTime:0;setTimeout(()=>{try{hornOn('taxi',{own:1,vol:1})(.7);}catch(e){}},120);setTimeout(()=>{const ok=SFX.ctx&&SFX.ctx.state==='running'&&SFX.ctx.currentTime>t0;$('snM').textContent=ok?'響咗一下安。聽唔到就用側邊掣校大音量，再睇下有冇連住藍牙耳機。':'聲音未開到，再撳一次試聲。仲係唔得就完全閂咗遊戲再開。';},900);};
+addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')audioInit();},{passive:true});
+for(const t of ['pointerup','touchend','click','keydown'])addEventListener(t,audioInit,{passive:true,capture:true});
 window.__rev=()=>{audioInit();sfx('rev');};
 addDoc('click',e=>{
   if(e.target.closest&&e.target.closest('button')&&!e.target.closest('#cover'))sfx('click');});
-$('bMute').textContent=SFX.muted?'🔇':'🔊';if(window.__bgm)__bgm.mute(SFX.muted);
+$('bMute').textContent=SFX.muted?'🔇':'🔊';if(window.__bgm)__bgm.mute(SFX.muted);__wake.on(!SFX.muted);sndUI();
 $('bMute').onclick=()=>{audioInit();setMuted(!SFX.muted);};
 {const b=$('pHorn');b.addEventListener('pointerdown',e=>{e.preventDefault();try{b.setPointerCapture(e.pointerId);}catch(x){}honk(true);});for(const k of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(k,()=>honk(false));b.addEventListener('contextmenu',e=>e.preventDefault());}
-addDoc('visibilitychange',()=>{honk(false);try{if(SFX.ctx)document.hidden?SFX.ctx.suspend():SFX.ctx.resume();}catch(e){}});
+addDoc('visibilitychange',()=>{honk(false);try{if(SFX.ctx)document.hidden?SFX.ctx.suspend():SFX.ctx.resume().catch(()=>{});}catch(e){}});
 
 /* ---------------- loop ---------------- */
 let last=null,hudT=0;
