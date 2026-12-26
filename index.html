@@ -476,26 +476,25 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
 <div class="screen" id="pauseP" hidden><div class="card" style="max-width:460px">
   <h2 id="hTitle"></h2><p class="sub" id="hObj"></p><p class="saved" id="pSave" hidden></p>
   <div class="row"><button class="btn go" id="pGo">繼續</button><button class="btn" id="bMute" aria-label="靜音開關">🔊</button><button class="btn" id="bEnd" hidden>收工結算</button><button class="btn" id="bMenu">主選單</button></div>
-  <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
+  <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>畫質</b><div class="seg" id="qlB" role="radiogroup" aria-label="畫質"><button role="radio" data-v="0">省電</button><button role="radio" data-v="1">標準</button><button role="radio" data-v="2">高清</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
 
-<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>西區</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.2</div></div>
+<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>西區</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.20.0</div></div>
 <div class="screen pg" id="menu" hidden>
   <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門信義</span></h1><button id="mSet">設定</button></div>
   <div id="modes" role="group" aria-label="揀玩法"></div><div id="others" role="group" aria-label="其他遊戲" hidden></div>
   <div class="screen" id="setP" hidden><div class="card"><h2>設定</h2>
-    <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>聲音</b><div class="seg" id="snA" role="radiogroup" aria-label="聲音"><button role="radio" data-v="1">開</button><button role="radio" data-v="0">靜音</button></div><button class="btn" id="snT">試聲</button></div><p class="note" id="snM" aria-live="polite" style="margin:4px 0 0">手機較咗靜音，遊戲都會有聲。唔想出聲就揀「靜音」。</p><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
+    <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>畫質</b><div class="seg" id="qlA" role="radiogroup" aria-label="畫質"><button role="radio" data-v="0">省電</button><button role="radio" data-v="1">標準</button><button role="radio" data-v="2">高清</button></div></div><div class="ctl"><b>聲音</b><div class="seg" id="snA" role="radiogroup" aria-label="聲音"><button role="radio" data-v="1">開</button><button role="radio" data-v="0">靜音</button></div><button class="btn" id="snT">試聲</button></div><p class="note" id="snM" aria-live="polite" style="margin:4px 0 0">手機較咗靜音，遊戲都會有聲。唔想出聲就揀「靜音」。</p><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
     <div class="row" style="margin-top:8px">
       <label class="chk"><input type="checkbox" id="optNight">夜間</label>
       <label class="chk"><input type="checkbox" id="optHook" checked>機車兩段式左轉</label>
       <label class="chk"><input type="checkbox" id="optRain">雨天（路面濕滑）</label>
-            <label class="chk"><input type="checkbox" id="optEco">省電模式（鎖 30 格，手機冇咁熱）</label>
       <span class="note">紅綠燈：外圈行完就轉燈，中間箭頭係你可以去嘅方向。只有直箭頭嘅綠燈，兩邊都轉唔到（單程路、封路或者未輪到你轉）。</span>
       <span class="note">每局隨機有積水、減速丘、測速、巷弄同象山坡道，揸車時留意路況標示。</span>
       <span class="note">的士、外賣同自由駕駛有日夜：早上 7 點開始，大約 15 分鐘入夜，落雨隨機。剔「夜間」就由夜晚開始。</span>
     </div>
     <h3>玩法說明</h3><dl id="setH"></dl>
     <h3>呢張地圖</h3><p class="sub">西門、台北車站、中正、大安、信義 64 個主要路口：西寧南路、中華路、重慶南路、公園路、中山南路、杭州南路、金山南路、新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
-    <p class="note">的士佬 TAXI LO　v3.19.2</p>
+    <p class="note">的士佬 TAXI LO　v3.20.0</p>
     <div class="row"><button class="btn go" id="setX">完成</button></div>
   </div></div>
 </div>
@@ -3325,12 +3324,12 @@ function freeScene(S,all){const keep=new Set();for(const k in TX)if(TX[k]&&TX[k]
 /* ---- when something goes wrong while drawing: note it, repair, carry on ---- */
 const OOPS={n:0,t:0,s:0,b:0,lost:0,off:false,lite:false,last:''},glLost=()=>{const r=T3.renderer;return !!r&&r.getContext().isContextLost();};
 /* a new canvas and a new renderer: the old graphics context is gone for good */
-function glRenew(){const a=$('gl'),r=T3.renderer;try{new THREE.Sprite().geometry.dispose();if(r)r.dispose();}catch(e){}const b=a.cloneNode(false);a.replaceWith(b);T3.renderer=null;T3.scene=null;T3.key=null;T3.w=0;T3.cx=null;for(const k in TX)if(/^c?env/.test(k))delete TX[k];OOPS.lost=0;}
+function glRenew(){const a=$('gl'),r=T3.renderer;try{new THREE.Sprite().geometry.dispose();if(r)r.dispose();}catch(e){}const b=a.cloneNode(false);a.replaceWith(b);T3.renderer=null;T3.scene=null;T3.key=null;T3.w=0;T3.cx=T3.pp=T3.px=null;for(const k in TX)if(/^c?env/.test(k))delete TX[k];OOPS.lost=0;}
 function oops(e,w){const m=String(e&&e.message||e),at=((e&&e.stack||'').match(/:(\d+:\d+)/)||[])[1]||'',t=performance.now();
   if(w==='draw'){T3.key=null;if(glLost()||!T3.renderer&&/context/i.test(m)){OOPS.lite=true;OOPS.lost=OOPS.lost||t;if(!T3.renderer)glFail();return;}
     if(t-OOPS.t>8000)OOPS.n=0;OOPS.t=t;OOPS.n++;if(OOPS.n>1)OOPS.lite=true;if(OOPS.n>4)glOff();}
   if(w==='step'&&++OOPS.s%4===0){const n=cars.length;cars=cars.filter(c=>c===player||c.cop||c.wild);peds=[];if(n===cars.length&&OOPS.s>40&&running){OOPS.s=0;setPause(true);}}
-  const s=`v3.19.2 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.2]',s,e&&e.stack);}catch(x){}
+  const s=`v3.20.0 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.20.0]',s,e&&e.stack);}catch(x){}
   const b=$('oops');if(b){b.firstElementChild.textContent=s;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>{b.hidden=true;},12000);}}
 function glFail(){if(++OOPS.b>2)glOff();else glRenew();}
 function glOff(){if(OOPS.off)return;OOPS.off=true;$('gl').hidden=true;toast('3D 畫面開唔到，轉用俯瞰畫面','info');}
@@ -3354,7 +3353,7 @@ function build3D(){
   envMap(envK());carEnv(cenvK());
   T3.hemi=new R.HemisphereLight(0xcfe3ff,0x85796a,.78);S.add(T3.hemi);
   const sun=new R.DirectionalLight(0xffefd2,1.7);sun.castShadow=!ECO;
-  const sm=TOUCH?1024:1536;sun.shadow.mapSize.set(sm,sm);Object.assign(sun.shadow.camera,{left:-460,right:460,top:460,bottom:-460,near:10,far:2400});sun.shadow.bias=-.0005;sun.shadow.normalBias=.6;
+  const sm=(TOUCH?1024:1536)*(QL===2?1.5:1);sun.shadow.mapSize.set(sm,sm);Object.assign(sun.shadow.camera,{left:-460,right:460,top:460,bottom:-460,near:10,far:2400});sun.shadow.bias=-.0005;sun.shadow.normalBias=.6;
   S.add(sun,sun.target);T3.sun=sun;
 
   /* ---- ground ---- */
@@ -4191,7 +4190,7 @@ void main(){vec2 x=1./R,q=u-vec2(.5,.5);float as=R.x/R.y,r=length(q*vec2(max(as,
  float px=x.x*P,py=x.y*P,D=abs(dp(u+vec2(px,0))+dp(u-vec2(px,0))-2.*d)+abs(dp(u+vec2(0,py))+dp(u-vec2(0,py))-2.*d);float ink=smoothstep(.02,.07,D*z*.5);
  if(sky<.5){
   if(p.y<2.6){ // the road is a dark mirror for the signs above it, with pools of neon
-   float hz=H,wob=(vn(p.xz*.09)-.5)*.03;vec2 m=vec2(u.x+wob,hz+(hz-u.y)*.95);float ok=(1.-smoothstep(.72,.98,m.y))*step(0.,hz-u.y),hot=smoothstep(.72,.95,max(c.r,max(c.g,c.b)));vec3 t=texture2D(tC,m).rgb;float s=max(t.r,max(t.g,t.b))-min(t.r,min(t.g,t.b));c+=t*(.12+s*.8)*ok*.55*(1.-smoothstep(500.,1100.,z));
+   float hz=H,wob=(vn(p.xz*.09)-.5)*.03;vec2 m=vec2(u.x+wob,hz+(hz-u.y)*.95);float ok=(1.-smoothstep(.72,.98,m.y))*step(0.,hz-u.y),hot=smoothstep(.72,.95,max(c.r,max(c.g,c.b)));vec3 t=texture2D(tC,m).rgb;float s=max(t.r,max(t.g,t.b))-min(t.r,min(t.g,t.b));c+=t*(.12+s*.8)*ok*(.62+.3*L)*(1.-smoothstep(500.,1100.,z));
    float a=smoothstep(.58,.86,vn(p.xz/105.)),b=smoothstep(.58,.86,vn(p.xz/125.+31.)),y=smoothstep(.62,.9,vn(p.xz/85.+77.));a*=1.-hot;b*=1.-hot;y*=1.-hot;vec3 l=vec3(1.,.1,.6)*a+vec3(.05,.75,1.)*b+vec3(1.,.6,.05)*y;c=c*(1.-.25*max(a,b))+l*(.12+lm(c)*.75)*.8;}
   #ifdef GL_OES_standard_derivatives
   #endif
@@ -4220,7 +4219,45 @@ function rushSig(){const e=$('rSig');if(!e)return;const p=player;let n=null,a;co
   // no light ahead: the wild games clear the spot, the others keep a dark lamp there so that nothing jumps about
   if(!n){if(!on||RUSH()){if(!e.hidden)e.hidden=true;return;}e.hidden=false;e.classList.remove('hot');if(e._k==='off')return;e._k='off';const g=e.getContext('2d');g.clearRect(0,0,144,144);g.globalAlpha=.5;g.fillStyle='#0a0b0e';g.beginPath();g.arc(72,72,71,0,TAU);g.fill();g.strokeStyle='#5b626e';g.lineWidth=13;g.beginPath();g.arc(72,72,57,0,TAU);g.stroke();g.globalAlpha=1;return;}
   const st=n.ctrl.head(a),k=st.main+Math.round(st.frac*60)+(st.icon||st.ways||'');e.hidden=false;const hot=st.main==='G'&&n.ctrl.t<=2;if(e.classList.contains('hot')!==hot)e.classList.toggle('hot',hot);if(e._k===k)return;e._k=k;const g=e.getContext('2d');g.clearRect(0,0,144,144);shining(g,72,72,64,st,true);}
-function comicDraw(S,C){litFaces(RUSH());lampSize(G&&DRV(G.mode)?.5:1);const r=T3.renderer,R=THREE;if(!RUSH()||!r.capabilities.isWebGL2){comicSky(false);r.render(S,C);return;}
+/* ================= the last touch on every picture =================
+   the street is drawn on a sheet of its own first. From there: edges are smoothed, bright lamps and signs get a glow, wet ground mirrors what stands on it.
+   The glow is worked out at a quarter of the size, so it costs little. When the frame rate drops these go first */
+let QL=1;
+const PVS='varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',
+PBRT=`precision mediump float;varying vec2 u;uniform sampler2D tC;uniform vec2 X;uniform float K;
+void main(){vec3 s=vec3(0.);float w=0.;for(int j=0;j<4;j++){vec2 o=X*vec2(j==0||j==2?-1.:1.,j<2?-1.:1.);vec3 c=texture2D(tC,u+o).rgb;float m=max(c.r,max(c.g,c.b)),n=min(c.r,min(c.g,c.b)),q=1./(1.+m*1.5);s+=c*smoothstep(K,1.,m)*(.3+1.1*(m-n))*q;w+=q;}gl_FragColor=vec4(s/w,1.);}`,
+PBLR=`precision mediump float;varying vec2 u;uniform sampler2D tC;uniform vec2 X;
+void main(){vec3 c=texture2D(tC,u).rgb*.2270;c+=(texture2D(tC,u+X*1.3846).rgb+texture2D(tC,u-X*1.3846).rgb)*.3162;c+=(texture2D(tC,u+X*3.2308).rgb+texture2D(tC,u-X*3.2308).rgb)*.0703;gl_FragColor=vec4(c,1.);}`,
+PFIN=`precision highp float;varying vec2 u;uniform sampler2D tC,tB,tE,tD;uniform vec2 X;uniform float A,G,W,H,T,N;uniform mat4 I;uniform vec3 E;
+float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+float lm(vec3 c){return dot(c,vec3(.299,.587,.114));}
+vec3 aa(vec3 m){float l=lm(m),a=lm(texture2D(tC,u+vec2(-1,-1)*X).rgb),b=lm(texture2D(tC,u+vec2(1,-1)*X).rgb),c=lm(texture2D(tC,u+vec2(-1,1)*X).rgb),d=lm(texture2D(tC,u+vec2(1,1)*X).rgb),lo=min(l,min(min(a,b),min(c,d))),hi=max(l,max(max(a,b),max(c,d)));
+ if(hi-lo<max(.035,hi*.1))return m;vec2 v=vec2(-((a+b)-(c+d)),(a+c)-(b+d));float r=max((a+b+c+d)*.03125,.0078),k=1./(min(abs(v.x),abs(v.y))+r);v=clamp(v*k,-8.,8.)*X;
+ vec3 p=.5*(texture2D(tC,u+v*(1./3.-.5)).rgb+texture2D(tC,u+v*(2./3.-.5)).rgb),q=p*.5+.25*(texture2D(tC,u-v*.5).rgb+texture2D(tC,u+v*.5).rgb);float z=lm(q);return z<lo||z>hi?p:q;}
+void main(){vec3 c=texture2D(tC,u).rgb;if(A>.5)c=aa(c);
+ if(W>.02&&u.y<H){float d=texture2D(tD,u).x;if(d<.99999){vec4 w=I*vec4(u*2.-1.,d*2.-1.,1.);vec3 p=w.xyz/w.w;if(p.y<2.4){
+  float z=length(p-E),wob=(vn(p.xz*.12+T*.6)-.5)*.02,pool=smoothstep(.32,.68,vn(p.xz/70.)),y=H+(H-u.y)*.96,ok=1.-smoothstep(.78,.99,y);vec3 t=vec3(0.);
+  for(int i=0;i<3;i++)t+=texture2D(tC,vec2(u.x+wob*(1.+float(i)*.5),y+(float(i)-1.)*.022)).rgb;t*=.3333;vec3 e=texture2D(tE,vec2(u.x+wob*2.,y+.02)).rgb+texture2D(tE,vec2(u.x+wob*2.,y+.09)).rgb*.7;float sa=max(t.r,max(t.g,t.b))-min(t.r,min(t.g,t.b));t=t*(.75+sa*.9)+e*.8*G;
+  float g=mix(.34,.78,pool)*W*ok*(1.-smoothstep(600.,1300.,z))*(1.-smoothstep(.6,.95,lm(c)));c=mix(c,c*.72+t*mix(.62,1.05,N),g);}}}
+ vec3 b=texture2D(tB,u).rgb*.55+texture2D(tE,u).rgb*.75;float mx=max(c.r,max(c.g,c.b));c+=b*G*(1.-.93*smoothstep(.3,.8,mx));
+ gl_FragColor=vec4(c,1.);}`;
+/* what this picture gets: smooth edges, glow, mirror */
+const postWant=()=>{const n=RUSH(),lv=T3.lv||0,k=!ECO&&T3.renderer.capabilities.isWebGL2;return{aa:k&&lv<2,gl:k&&lv<1?(n?.8:Math.max(0,Math.min(1,(WX.N-.12)/.5))*1.5):0,w:k&&lv<1&&!n?WX.W:0};};
+function postRT(w,h,z){const R=THREE,t=new R.WebGLRenderTarget(w,h,{minFilter:R.LinearFilter,magFilter:R.LinearFilter,format:R.RGBAFormat,stencilBuffer:false,depthBuffer:z,generateMipmaps:false});t.texture.encoding=R.sRGBEncoding;return t;}
+/* src: the finished drawing; dep: how far everything is, null when nothing has to be mirrored */
+function postOut(src,dep,C,Hz,want){const r=T3.renderer,R=THREE,w=src.width,h=src.height;let P=T3.pp;
+  if(!P||P.r!==r){const M=(f,u)=>new R.ShaderMaterial({uniforms:u,vertexShader:PVS,fragmentShader:f,depthTest:false,depthWrite:false,toneMapped:false}),V=()=>({value:new R.Vector2()});P=T3.pp={r,sc:new R.Scene(),cam:new R.OrthographicCamera(-1,1,1,-1,0,1),b:M(PBRT,{tC:{value:null},X:V(),K:{value:.6}}),l:M(PBLR,{tC:{value:null},X:V()}),f:M(PFIN,{tC:{value:null},tB:{value:null},tE:{value:null},tD:{value:null},X:V(),A:{value:0},G:{value:0},W:{value:0},H:{value:.5},T:{value:0},N:{value:0},I:{value:new R.Matrix4()},E:{value:new R.Vector3()}})};P.q=new R.Mesh(new R.PlaneGeometry(2,2),P.b);P.q.frustumCulled=false;P.sc.add(P.q);}
+  if(P.w!==w||P.h!==h){for(const t of P.t||[])t.dispose();P.w=w;P.h=h;const a=Math.max(8,w>>2),b=Math.max(8,h>>2),c=Math.max(8,w>>3),d=Math.max(8,h>>3);P.t=[postRT(a,b,false),postRT(a,b,false),postRT(c,d,false),postRT(c,d,false)];}
+  const go=(m,to)=>{P.q.material=m;r.setRenderTarget(to);r.render(P.sc,P.cam);},ac=r.autoClear,sh=r.shadowMap.enabled;r.autoClear=false;const [a,b,c,d]=P.t;
+  if(want.gl>.01){P.b.uniforms.tC.value=src.texture;P.b.uniforms.X.value.set(1/w,1/h);P.b.uniforms.K.value=RUSH()?.6:.5;go(P.b,a);const L=P.l.uniforms,bl=(s,t,x,y)=>{L.tC.value=s.texture;L.X.value.set(x,y);go(P.l,t);};bl(a,b,1/a.width,0);bl(b,a,0,1/a.height);bl(a,c,1/a.width,0);bl(c,d,0,1/c.height);bl(d,c,2/c.width,0);bl(c,d,0,2/c.height);bl(d,c,1/c.width,0);}
+  const U=P.f.uniforms;U.tC.value=src.texture;U.tB.value=a.texture;U.tE.value=c.texture;U.tD.value=dep;U.X.value.set(1/w,1/h);U.A.value=want.aa?1:0;U.G.value=want.gl>.01?want.gl:0;U.W.value=dep?want.w:0;U.H.value=Hz;U.N.value=WX.N;U.T.value=(performance.now()/1000)%500;if(dep){U.I.value.multiplyMatrices(C.matrixWorld,C.projectionMatrixInverse);U.E.value.copy(C.position);}
+  go(P.f,null);r.autoClear=ac;}
+/* one sheet with its depth, shared by all games */
+function postSheet(s){const R=THREE,r=T3.renderer;let P=T3.px;if(P&&P.r===r&&P.w===s.x&&P.h===s.y)return P.rt;if(P)P.rt.dispose();const rt=postRT(s.x,s.y,true);rt.depthTexture=new R.DepthTexture(s.x,s.y);rt.depthTexture.type=R.UnsignedIntType;rt.depthTexture.minFilter=rt.depthTexture.magFilter=R.NearestFilter;T3.px={r,w:s.x,h:s.y,rt};return rt;}
+function postHz(C){const f=new THREE.Vector3(0,0,-1).applyQuaternion(C.quaternion);f.y=0;if(f.lengthSq()<1e-4)return-9;f.normalize().multiplyScalar(4000).add(C.position).project(C);return f.y*.5+.5;}
+function postPlain(S,C){const r=T3.renderer,w=postWant();if(!w.aa&&w.gl<=.01&&w.w<=.02){r.render(S,C);return;}
+  const s=r.getDrawingBufferSize(T3.v4||(T3.v4=new THREE.Vector2())),rt=postSheet(s);r.setRenderTarget(rt);r.render(S,C);r.setRenderTarget(null);postOut(rt,rt.depthTexture,C,postHz(C),w);}
+function comicDraw(S,C){litFaces(RUSH());lampSize(G&&DRV(G.mode)?.5:1);const r=T3.renderer,R=THREE;if(!RUSH()||!r.capabilities.isWebGL2){comicSky(false);postPlain(S,C);return;}
   let K=T3.cx;const s=r.getDrawingBufferSize(T3.v2||(T3.v2=new R.Vector2()));
   if(!K||K.w!==s.x||K.h!==s.y){if(K)K.rt.dispose();const rt=new R.WebGLRenderTarget(s.x,s.y,{minFilter:R.LinearFilter,magFilter:R.LinearFilter,format:R.RGBAFormat,stencilBuffer:false,generateMipmaps:false});rt.texture.encoding=R.sRGBEncoding;rt.depthTexture=new R.DepthTexture(s.x,s.y);rt.depthTexture.type=R.UnsignedIntType;rt.depthTexture.minFilter=rt.depthTexture.magFilter=R.NearestFilter;
     if(!K){const u={tC:{value:null},tD:{value:null},R:{value:new R.Vector2()},I:{value:new R.Matrix4()},E:{value:new R.Vector3()},T:{value:0},S:{value:0},P:{value:1},Q:{value:0},H:{value:.5},L:{value:0}},m=new R.ShaderMaterial({uniforms:u,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',defines:{GN:TOUCH?5:8},fragmentShader:CPOST,depthTest:false,depthWrite:false,toneMapped:false,extensions:{derivatives:true}});K=T3.cx={u,sc:new R.Scene(),cam:new R.OrthographicCamera(-1,1,1,-1,0,1),q:0};const q=new R.Mesh(new R.PlaneGeometry(2,2),m);q.frustumCulled=false;K.sc.add(q);}
@@ -4228,8 +4265,10 @@ function comicDraw(S,C){litFaces(RUSH());lampSize(G&&DRV(G.mode)?.5:1);const r=T
   comicSky(true);const Q=G.rush,t=performance.now()/1000,u=K.u;K.q+=((simT<(Q.pal||0)&&!CALM?1:0)-K.q)*.12;T3.csky.uniforms.T.value=t%1000;T3.csky.uniforms.Q.value=K.q;S.fog.color.setHex(0x4a1a6a);
   r.setRenderTarget(K.rt);r.render(S,C);r.setRenderTarget(null);
   const F=T3.v3||(T3.v3=new R.Vector3());C.getWorldDirection(F);F.y=0;F.normalize().multiplyScalar(4000).add(C.position);F.y=C.position.y;F.project(C);
-  u.tC.value=K.rt.texture;u.tD.value=K.rt.depthTexture;u.R.value.set(s.x,s.y);u.I.value.multiplyMatrices(C.matrixWorld,C.projectionMatrixInverse);u.E.value.copy(C.position);u.T.value=t%100;u.S.value=CALM?0:(player.fx||0);u.P.value=Math.max(1,s.y/760);u.Q.value=K.q;u.H.value=F.y*.5+.5;
-  const a=r.autoClear;r.autoClear=false;r.render(K.sc,K.cam);r.autoClear=a;}
+  u.tC.value=K.rt.texture;u.tD.value=K.rt.depthTexture;u.R.value.set(s.x,s.y);u.I.value.multiplyMatrices(C.matrixWorld,C.projectionMatrixInverse);u.E.value.copy(C.position);u.T.value=t%100;u.S.value=CALM?0:(player.fx||0);u.P.value=Math.max(1,s.y/760);u.Q.value=K.q;u.L.value=WX.W||0;u.H.value=F.y*.5+.5;
+  const a=r.autoClear,w=postWant();r.autoClear=false;
+  if(w.aa||w.gl>.01){if(!K.o||K.o.width!==s.x||K.o.height!==s.y){if(K.o)K.o.dispose();K.o=postRT(s.x,s.y,false);}r.setRenderTarget(K.o);r.render(K.sc,K.cam);r.setRenderTarget(null);r.autoClear=a;postOut(K.o,null,C,.5,w);}
+  else{r.render(K.sc,K.cam);r.autoClear=a;}}
 /* ---- sparks off the rims and flames from the pipe ---- */
 function sparks(p,f,rt,dt){const R=THREE,N=150;let K=T3.spk;if(!RUSH()){if(K)K.m.visible=K.f.visible=false;return;}
   if(!K||K.S!==T3.scene){const g=new R.BufferGeometry(),P=new R.BufferAttribute(new Float32Array(N*6),3),C=new R.BufferAttribute(new Float32Array(N*6),3);g.setAttribute('position',P);g.setAttribute('color',C);const m=new R.LineSegments(g,new R.LineBasicMaterial({vertexColors:true,transparent:true,blending:R.AdditiveBlending,depthWrite:false,toneMapped:false,fog:false}));m.frustumCulled=false;m.renderOrder=3;
@@ -4535,7 +4574,7 @@ function cull(cam3,p,D,all){const rk=T3.fr%15===1;const F=T3.fru||(T3.fru=new TH
   for(const c of T3.chunks.values()){const d=Math.hypot(c.x-p.x,c.z-p.y),near=all&&d<900,v=near||(d<D+430&&F.intersectsSphere(c.s));if(rk){const k=Math.min(40,1+Math.max(0,d-250)/160|0);if(c.k!==k){c.k=k;for(const o of c.o)if(!o.material.transparent)o.renderOrder=k;for(const o of c.d)if(!o.material.transparent)o.renderOrder=k;}}
     if(c.v!==v){c.v=v;for(const o of c.o)o.visible=v;}const q=v&&d<(G.fly&&G.fly.alt>900?0:T3.view*.5+330);if(c.w!==q){c.w=q;for(const o of c.d)o.visible=q;}}}
 /* keep the frame rate: resolution first, then view distance and shadows */
-function quality(){const t=performance.now(),max=ECO?1:TOUCH?1.4:Math.max(1.5,Math.min(1.75,window.devicePixelRatio||1));if(T3.ps==null){const v=+storeGet('sc_ps');T3.ps=v>=.55&&v<=max?v:Math.min(max,TOUCH?1.15:1);T3.lv=0;}
+function quality(){const t=performance.now(),max=ECO?1:QL===2?(TOUCH?Math.max(1.4,Math.min(2,window.devicePixelRatio||1)):2):TOUCH?1.4:Math.max(1.5,Math.min(1.75,window.devicePixelRatio||1));if(T3.ps==null){const v=+storeGet('sc_ps');T3.ps=v>=.55&&v<=max?v:Math.min(max,QL===2?1.7:TOUCH?1.15:1);T3.lv=0;}
   const d=t-(T3.lt||t);T3.lt=t;if(d<=0||d>400||G.countdown>0||G.fly)return;T3.fa=T3.fa==null?d:T3.fa+(d-T3.fa)*Math.min(.3,d/260);T3.fq+=d;if(T3.fq<650)return;const T=ECO?33.4:16.7;
   if(T3.fa>T*1.22){T3.fq=0;if(T3.ps>.62){T3.ps=Math.max(.6,T3.ps*(T3.fa>T*1.8?.78:.88));storeSet('sc_ps',T3.ps.toFixed(2));}else if(T3.lv<3){T3.lv++;T3.vk*=.8;wxApply(1);if(T3.lv===2){T3.low=true;T3.sun.castShadow=false;}}}
   else if(T3.fa<T*1.04&&T3.ps<max){T3.fq=-2200;T3.ps=Math.min(max,T3.ps*1.07);storeSet('sc_ps',T3.ps.toFixed(2));}}
@@ -6157,9 +6196,12 @@ addEventListener('blur',()=>honk(false));
 addEventListener('blur',()=>{for(const k of ['up','down','left','right','hb'])keys[k]=false;});
 const TOUCH=matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>1;
 let ECO=false;try{ECO=localStorage.getItem('sc_eco15')==='1';}catch(e){}
-try{$('optEco').checked=ECO;$('optEco').onchange=()=>{ECO=$('optEco').checked;
-  try{localStorage.setItem('sc_eco15',ECO?'1':'0');}catch(e){} fit();T3.ps=null;if(T3.renderer){T3.w=0;T3.low=false;}
-  toast(ECO?'省電模式開：30fps、關陰影，手機冇咁熱':'省電模式關：畫質優先，手機會熱啲','info');};}catch(e){}
+try{const v=localStorage.getItem('sc_q');QL=v==null?(ECO?0:1):Math.max(0,Math.min(2,+v||0));ECO=QL===0;}catch(e){}
+function qlUI(){for(const s of ['qlA','qlB'])for(const b of $(s).children)b.setAttribute('aria-checked',+b.dataset.v===QL);}
+for(const s of ['qlA','qlB'])$(s).addEventListener('click',e=>{const b=e.target.closest('button');if(!b||+b.dataset.v===QL)return;QL=+b.dataset.v;ECO=QL===0;storeSet('sc_q',QL);storeSet('sc_ps','');qlUI();fit();T3.ps=null;T3.lv=0;T3.vk=1;T3.fa=null;T3.fq=-1500;
+  if(T3.renderer&&T3.scene){T3.w=0;T3.low=false;T3.wxk='';if(T3.sun){T3.sun.castShadow=!ECO;T3.shp=null;}}
+  toast(['省電：鎖 30 格，手機冇咁熱','標準：清晰度同順暢平衡','高清：最清，手機會熱啲，慢咗會自動調低'][QL],'info');});
+qlUI();
 if(TOUCH)document.body.classList.add('touch');
 addEventListener('resize',()=>setTimeout(padGap,120));
 function bindHold(id,k){const b=$(id);const on=e=>{e.preventDefault();keys[k]=true;b.classList.add('on');if(k==='up')upTap=true;try{b.setPointerCapture(e.pointerId);}catch(_){}};const off=e=>{keys[k]=false;b.classList.remove('on');};
