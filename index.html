@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="的士佬">
 <meta name="theme-color" content="#0c0e12">
-<meta name="description" content="的士駕駛遊戲：台北西門至信義、香港油尖旺、倫敦 West End。">
+<meta name="description" content="的士駕駛遊戲：台北西門信義、香港油尖旺、倫敦西區。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -478,9 +478,9 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
   <div class="row"><button class="btn go" id="pGo">繼續</button><button class="btn" id="bMute" aria-label="靜音開關">🔊</button><button class="btn" id="bEnd" hidden>收工結算</button><button class="btn" id="bMenu">主選單</button></div>
   <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
 
-<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門至信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>West End</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.1</div></div>
+<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>西區</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.2</div></div>
 <div class="screen pg" id="menu" hidden>
-  <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門至信義</span></h1><button id="mSet">設定</button></div>
+  <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門信義</span></h1><button id="mSet">設定</button></div>
   <div id="modes" role="group" aria-label="揀玩法"></div><div id="others" role="group" aria-label="其他遊戲" hidden></div>
   <div class="screen" id="setP" hidden><div class="card"><h2>設定</h2>
     <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>聲音</b><div class="seg" id="snA" role="radiogroup" aria-label="聲音"><button role="radio" data-v="1">開</button><button role="radio" data-v="0">靜音</button></div><button class="btn" id="snT">試聲</button></div><p class="note" id="snM" aria-live="polite" style="margin:4px 0 0">手機較咗靜音，遊戲都會有聲。唔想出聲就揀「靜音」。</p><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
@@ -495,7 +495,7 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
     </div>
     <h3>玩法說明</h3><dl id="setH"></dl>
     <h3>呢張地圖</h3><p class="sub">西門、台北車站、中正、大安、信義 64 個主要路口：西寧南路、中華路、重慶南路、公園路、中山南路、杭州南路、金山南路、新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
-    <p class="note">的士佬 TAXI LO　v3.19.1</p>
+    <p class="note">的士佬 TAXI LO　v3.19.2</p>
     <div class="row"><button class="btn go" id="setX">完成</button></div>
   </div></div>
 </div>
@@ -700,7 +700,7 @@ const hkNear=n=>!DRV(G.mode)||!player||n.watch||Math.abs(n.x-player.x)<1300&&Mat
 function hkYield(c,mk){if(mk.m!=='L'||OWN(mk.n,mk.a)>50||(mk.a!=='N'&&mk.a!=='W'))return false;const o2=HEAD(mk.a);let hit=false;near(mk.n.x,mk.n.y,o=>{if(hit||o===c||!o.path)return;const m=o.path.marks[o.mi],l=o.path.marks[o.mi-1];if(m&&m.n===mk.n&&m.a===o2&&m.m==='L'&&m.s-(o.s+o.len/2)<60)hit=true;else if(l&&l.n===mk.n&&l.a===o2&&l.m==='L'&&o.s-o.len/2<l.t1+6)hit=true;});return hit;}
 
 /* =====================================================================
-   倫敦 West End 地圖：Park Lane 去到 Charing Cross Road，Oxford Street 去到 The Mall（Mayfair、St James's、Soho）
+   倫敦西區 地圖：Park Lane 去到 Charing Cross Road，Oxford Street 去到 The Mall（Mayfair、St James's、Soho）
    u＝Regent Street 以東，v＝Oxford Street 以南（8 單位＝1 米）；單程街用 ow 標明真實方向
    ===================================================================== */
 const LDC={Re:[0,56,'Regent Street'],Po:[1560,28,'Poland Street'],Be:[2240,28,'Berwick Street'],Wa:[2960,28,'Wardour Street'],De:[3640,28,'Dean Street'],Fr:[4300,28,'Frith Street'],Gr:[4960,28,'Greek Street'],CX:[5640,56,'Charing Cross Road'],Pk:[-5700,56,'Park Lane'],Au:[-4600,28,'North Audley Street'],Dk:[-3700,28,'Duke Street'],By:[-2750,28,'Berkeley Street'],Bd:[-1800,28,'New Bond Street'],Yk:[-1240,28,'Duke of York Street'],Sv:[-900,28,'Savile Row'],Se:[-560,28,"St James's Square"]};
@@ -3330,7 +3330,7 @@ function oops(e,w){const m=String(e&&e.message||e),at=((e&&e.stack||'').match(/:
   if(w==='draw'){T3.key=null;if(glLost()||!T3.renderer&&/context/i.test(m)){OOPS.lite=true;OOPS.lost=OOPS.lost||t;if(!T3.renderer)glFail();return;}
     if(t-OOPS.t>8000)OOPS.n=0;OOPS.t=t;OOPS.n++;if(OOPS.n>1)OOPS.lite=true;if(OOPS.n>4)glOff();}
   if(w==='step'&&++OOPS.s%4===0){const n=cars.length;cars=cars.filter(c=>c===player||c.cop||c.wild);peds=[];if(n===cars.length&&OOPS.s>40&&running){OOPS.s=0;setPause(true);}}
-  const s=`v3.19.1 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.1]',s,e&&e.stack);}catch(x){}
+  const s=`v3.19.2 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.2]',s,e&&e.stack);}catch(x){}
   const b=$('oops');if(b){b.firstElementChild.textContent=s;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>{b.hidden=true;},12000);}}
 function glFail(){if(++OOPS.b>2)glOff();else glRenew();}
 function glOff(){if(OOPS.off)return;OOPS.off=true;$('gl').hidden=true;toast('3D 畫面開唔到，轉用俯瞰畫面','info');}
@@ -5155,7 +5155,7 @@ function ukModes(){const d4=(n,a=[8,22,8,22,0])=>Array.from({length:n},()=>a.sli
   cruise:{name:'自由駕駛',icon:'wheel',desc:'揀電單車或者 Black Cab，Soho、Mayfair、St James’s 任你揸。冇任務、唔計罰款，中途隨時換車。夜晚去 Piccadilly Circus 睇燈最靚。記住靠左！',levels:[
     {name:'電單車',veh:'moto',sub:'靈活、起步快，可以鑽 mews 細巷',rate:8,ped:7,moto:14,left:20},
     {name:'Black Cab',veh:'taxi',sub:'右軚黑色的士，有司機位視角',rate:8,ped:7,moto:14,left:20}]},
-  free:{name:'自由模擬',icon:'eye',desc:'睇成個路網自動運作。拖動、捲動縮放，點擊燈位路口睇號誌大圖。',levels:[{name:'West End 自由模擬',sub:'單程街、黃格路口、行人過路處',rate:9,ped:6,moto:14,left:20}]}};}
+  free:{name:'自由模擬',icon:'eye',desc:'睇成個路網自動運作。拖動、捲動縮放，點擊燈位路口睇號誌大圖。',levels:[{name:'西區自由模擬',sub:'單程街、黃格路口、行人過路處',rate:9,ped:6,moto:14,left:20}]}};}
 const PT_UK=[
   {k:'rush',name:'趕開場嘅演員',pat:.85,comf:.45,tip:1.5,line:'Curtain up in ten minutes — step on it!'},{k:'elder',name:'退休老師',pat:1.55,comf:1.7,tip:1.0,line:'No rush, dear.'},
   {k:'tourist',name:'遊客',pat:1.4,comf:.8,tip:1.25,line:'Which way to the big screens?'},{k:'normal',name:'返工嘅設計師',pat:1.15,comf:1.0,tip:1.0,line:'Cheers, mate!'}];
@@ -5933,7 +5933,7 @@ function setupTaxi(lv){
 /* --- free --- */
 function setupFree(lv){
   warm(30);fitNodes(NODES.map(n=>n.id),420);
-  $('hTitle').textContent=HK?'自由模擬　香港油尖旺':UK?'自由模擬　倫敦 West End':'自由模擬　台北 64 個路口';$('hObj').textContent=TOUCH?'輕按路口睇號誌大圖；雙指縮放、單指拖動。':'點擊任何路口，右邊會顯示四向號誌大圖。';
+  $('hTitle').textContent=HK?'自由模擬　香港油尖旺':UK?'自由模擬　倫敦西區':'自由模擬　台北 64 個路口';$('hObj').textContent=TOUCH?'輕按路口睇號誌大圖；雙指縮放、單指拖動。':'點擊任何路口，右邊會顯示四向號誌大圖。';
   $('hBL').innerHTML='<kbd>拖動</kbd> 移動地圖　<kbd>滾輪</kbd> 縮放　<kbd>點擊路口</kbd> 睇號誌　<kbd>P</kbd> 暫停';
   G.tick=dt=>{G.t+=dt;};G.sel=null;
 }
@@ -6062,7 +6062,7 @@ function endGame(win,why){sfx(win&&G.mode!=='free'&&!WILD(G.mode)?'success':'fai
 const PIC=ART[MAPID];for(const b of document.querySelectorAll('.map')){const id=b.dataset.map;b.querySelector('img').src=ART[id].map;b.setAttribute('aria-pressed',id===MAPID);b.onclick=()=>{if(id===MAPID)return __fade(()=>show('menu'));__fade(()=>{window.__picked=true;__goMap(id);},{t:b.querySelector('b').textContent+'　'+b.querySelector('strong').textContent});};}
 $('mBack').onclick=()=>__fade(()=>MOREP?menuPage(false):show('mapsP'));$('mSet').onclick=()=>{$('setP').hidden=false;$('setX').focus({preventScroll:true});$('setP').firstElementChild.scrollTop=0;};$('setX').onclick=()=>{$('setP').hidden=true;$('mSet').focus();};$('setP').onclick=e=>{if(e.target===$('setP'))$('setX').click();};
 const backPic=(id,m)=>{$(id).style.backgroundImage=`linear-gradient(rgba(6,8,14,.55),rgba(6,8,14,.8)),url(${PIC[m]})`;};backPic('garage','taxi');backPic('design','design');
-document.title='的士佬 TAXI LO';const MAPN=HK?'香港　油尖旺':UK?'倫敦　West End':'台北　西門至信義',LOADT=(m,l)=>({t:MODES[m].name,s:MAPN+(MODES[m].levels.length>1&&MODES[m].levels[l]?'　'+MODES[m].levels[l].name:'')});
+document.title='的士佬 TAXI LO';const MAPN=HK?'香港　油尖旺':UK?'倫敦　西區':'台北　西門信義',LOADT=(m,l)=>({t:MODES[m].name,s:MAPN+(MODES[m].levels.length>1&&MODES[m].levels[l]?'　'+MODES[m].levels[l].name:'')});
 if(HK){document.querySelector('#menu h1 span').textContent=MAPN;document.querySelector('#menu .sub').textContent='由太子道西到登打士街，廣東道到洗衣街：彌敦道、亞皆老街、女人街、波鞋街、金魚街、朗豪坊。靠左行、限速 50，好多單程街，黃格唔可以停。燈係 Shining Corner 圓形號誌，只有紅同綠，冇黃燈。';
   document.querySelector('#menu .note').textContent='街道次序參考真實旺角、油麻地同尖沙咀，南北距離縮短咗；樓宇係簡化造型，舖名同部分冇燈小巷係虛構。每局隨機有積水同測速。';}
 else if(UK){document.querySelector('#menu h1 span').textContent=MAPN;document.querySelector('#menu .sub').textContent='由 Park Lane 去到 Charing Cross Road，Oxford Street 去到 The Mall：Mayfair 嘅 Grosvenor Square、Bond Street、Savile Row，St James\'s 嘅 Pall Mall、白金漢宮，Soho 嘅 Carnaby Street、Chinatown、Piccadilly Circus 大螢幕。靠左行、限速 20 mph，好多單程街；日間 Oxford Street 淨係巴士、的士、單車行得。燈係 Shining Corner 圓形號誌，只有紅同綠，冇黃燈。';
