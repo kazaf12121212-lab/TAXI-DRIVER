@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="的士佬">
 <meta name="theme-color" content="#0c0e12">
-<meta name="description" content="的士駕駛遊戲：香港旺角、台北信義、倫敦 Soho。">
+<meta name="description" content="的士駕駛遊戲：台北西門至信義、香港油尖旺、倫敦 West End。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -458,9 +458,9 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
   <div class="row"><button class="btn go" id="pGo">繼續</button><button class="btn" id="bMute" aria-label="靜音開關">🔊</button><button class="btn" id="bEnd" hidden>收工結算</button><button class="btn" id="bMenu">主選單</button></div>
   <div id="pCtl"><div class="ctl"><b>轉向控制</b><div class="seg" id="segB" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgB" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div></div><div class="fl" id="pFleet" hidden></div><p class="note" id="hBL"></p></div></div>
 
-<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>信義大安</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>West End</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.18.0</div></div>
+<div class="screen pg" id="mapsP"><div id="maps" role="group" aria-label="揀地方"><button class="map pk" data-map="tw"><img alt="" decoding="async"><span class="nm"><b>台北</b><strong>西門至信義</strong><span>靠右行，機車待轉區，黃色的士</span></span></button><button class="map pk" data-map="hk"><img alt="" decoding="async"><span class="nm"><b>香港</b><strong>油尖旺</strong><span>靠左行，單程街，紅的紅 Van</span></span></button><button class="map pk" data-map="ld"><img alt="" decoding="async"><span class="nm"><b>倫敦</b><strong>West End</strong><span>靠左行，英國路規，Black Cab</span></span></button></div><div id="ver">v3.19.0</div></div>
 <div class="screen pg" id="menu" hidden>
-  <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　信義大安</span></h1><button id="mSet">設定</button></div>
+  <div id="mTop"><button id="mBack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>地圖</button><h1><span>台北　西門至信義</span></h1><button id="mSet">設定</button></div>
   <div id="modes" role="group" aria-label="揀玩法"></div><div id="others" role="group" aria-label="其他遊戲" hidden></div>
   <div class="screen" id="setP" hidden><div class="card"><h2>設定</h2>
     <div class="ctl"><b>轉向控制</b><div class="seg" id="segA" role="radiogroup" aria-label="轉向控制"><button role="radio" data-w="0"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M17 3L5 12l12 9zM31 3l12 9-12 9z" fill="currentColor"/></svg>左右掣</button><button role="radio" data-w="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M3 13.500h18M12 13.500V21" stroke="currentColor" stroke-width="2.6"/></svg>軚盤</button></div></div><div class="ctl"><b>音樂</b><div class="seg" id="bgA" role="radiogroup" aria-label="音樂"><button role="radio" data-v="2">開</button><button role="radio" data-v="1">細聲</button><button role="radio" data-v="0">關</button></div></div>
@@ -474,8 +474,8 @@ if(!FADE){C.remove();}else{window.__cover=true;lay();addEventListener('resize',l
       <span class="note">的士、外賣同自由駕駛有日夜：早上 7 點開始，大約 15 分鐘入夜，落雨隨機。剔「夜間」就由夜晚開始。</span>
     </div>
     <h3>玩法說明</h3><dl id="setH"></dl>
-    <h3>呢張地圖</h3><p class="sub">信義同大安 36 個主要路口：新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
-    <p class="note">的士佬 TAXI LO　v3.18.0</p>
+    <h3>呢張地圖</h3><p class="sub">西門、台北車站、中正、大安、信義 64 個主要路口：西寧南路、中華路、重慶南路、公園路、中山南路、杭州南路、金山南路、新生南路、建國南路、復興南路、敦化南路、光復南路、逸仙路、市府路、松仁路、松德路 × 忠孝東路、仁愛路、信義路、和平東路（吳興街）。全部路口都用 Shining Corner 圓形號誌、行人燈同機車待轉區。</p>
+    <p class="note">的士佬 TAXI LO　v3.19.0</p>
     <div class="row"><button class="btn go" id="setX">完成</button></div>
   </div></div>
 </div>
@@ -521,12 +521,12 @@ let seed=7;
 function rnd(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;}
 
 /* ---------------- geometry ---------------- */
-const XS=HK?[0,720,1320,1820,1976,2720,3340,3960,5200]:LDN?[0,680,1340,2000,2680,3400,4080,5640,6200,6540,6880,7440,8390,9340,10240,11340]:[-4000,-3050,-2100,-1100,0,900,1800,2810,3700],YS=HK?[0,1980,3500,4300,5100,5900,6700,7500,8300,9000,9800,10700,11500,12250,13000,13900]:LDN?[0,1000,1840,2600,3360,4440,5060,5760,6560,7500]:[0,780,1560,2370],MG=UK?760:1120,NX=XS.length,NY=YS.length;
+const XS=HK?[0,720,1320,1820,1976,2720,3340,3960,5200]:LDN?[0,680,1340,2000,2680,3400,4080,5640,6200,6540,6880,7440,8390,9340,10240,11340]:[-10850,-9900,-8900,-7800,-6950,-5700,-4850,-4000,-3050,-2100,-1100,0,900,1800,2810,3700],YS=HK?[0,1980,3500,4300,5100,5900,6700,7500,8300,9000,9800,10700,11500,12250,13000,13900]:LDN?[0,1000,1840,2600,3360,4440,5060,5760,6560,7500]:[0,780,1560,2370],MG=UK?760:1120,NX=XS.length,NY=YS.length;
 const BX0=XS[0]-MG,BX1=XS[NX-1]+MG,BY0=-MG,BY1=YS[NY-1]+MG;
-/* the five Xinyi streets keep their old numbers in XW; Da'an adds four more to the west of them */
-const XO=HK||LDN?0:4,XW=XS.slice(XO);
+/* the five Xinyi streets keep their old numbers in XW; XD: the four of Da'an, and seven more reach the station and Ximen */
+const XO=HK||LDN?0:11,XW=XS.slice(XO),XD=UK?XS:XS.slice(XO-4);
 /* 道路分級：大路 雙向六線（單向三線）、一般 雙向四線（單向兩線）、巷仔一線。HW＝半闊 */
-const HWX=HK?[36,28,28,28,28,84,28,28,36]:LDN?[56,28,28,28,28,28,28,56,28,28,28,28,28,28,28,56]:[56,56,56,56,56,56,84,56,56],HWY=HK?[56,56,56,28,28,28,28,56,28,56,56,56,28,28,28,56]:LDN?[56,28,28,28,28,56,28,28,28,56]:[84,56,84,56];
+const HWX=HK?[36,28,28,28,28,84,28,28,36]:LDN?[56,28,28,28,28,28,28,56,28,28,28,28,28,28,28,56]:[56,84,56,56,56,56,56,56,56,56,56,56,56,84,56,56],HWY=HK?[56,56,56,28,28,28,28,56,28,56,56,56,28,28,28,56]:LDN?[56,28,28,28,28,56,28,28,28,56]:[84,56,84,56];
 const hwAt=(v,c)=>{const i=(v?XS:YS).indexOf(c);return i<0?56:(v?HWX:HWY)[i];};
 const OWN=(n,a)=>a==='N'||a==='S'?n.wv:n.wh,OTH=(n,a)=>a==='N'||a==='S'?n.wh:n.wv,BIGR=n=>Math.max(n.wv,n.wh)-56;
 const RX0=UK?-1e6:BX0+84,RX1=UK?1e6:BX1-84,RY0=UK?-1e6:BY0+84,RY1=UK?1e6:BY1-84; // perimeter ring road
@@ -539,18 +539,32 @@ const SHORTCUTS=UK?[]:[
   {v:false,c:(YS[2]+YS[3])/2,a:XW[1],b:XW[2],name:'信義—吳興捷徑'},
   {v:true,c:(XW[3]+XW[4])/2,a:YS[0],b:YS[1],name:'松仁—松德捷徑'},
   {v:false,c:(YS[1]+YS[2])/2,a:XW[3],b:XW[4],name:'仁愛—信義東捷徑'},
-  {v:false,c:(YS[0]+YS[1])/2,a:XS[0],b:XS[1],name:'濟南路三段'},
-  {v:true,c:(XS[0]+XS[1])/2,a:YS[1],b:YS[2],name:'金華街巷'},
-  {v:true,c:(XS[1]+XS[2])/2,a:YS[0],b:YS[1],name:'安東街'},
-  {v:false,c:(YS[1]+YS[2])/2,a:XS[1],b:XS[2],name:'四維路巷'},
-  {v:false,c:(YS[2]+YS[3])/2,a:XS[1],b:XS[2],name:'瑞安街'},
-  {v:true,c:(XS[2]+XS[3])/2,a:YS[0],b:YS[1],name:'大安路一段'},
-  {v:true,c:(XS[2]+XS[3])/2,a:YS[1],b:YS[2],name:'大安路一段'},
-  {v:true,c:(XS[2]+XS[3])/2,a:YS[2],b:YS[3],name:'文昌街'},
-  {v:false,c:(YS[0]+YS[1])/2,a:XS[2],b:XS[3],name:'忠孝東路四段巷'},
+  {v:false,c:(YS[0]+YS[1])/2,a:XD[0],b:XD[1],name:'濟南路三段'},
+  {v:true,c:(XD[0]+XD[1])/2,a:YS[1],b:YS[2],name:'金華街巷'},
+  {v:true,c:(XD[1]+XD[2])/2,a:YS[0],b:YS[1],name:'安東街'},
+  {v:false,c:(YS[1]+YS[2])/2,a:XD[1],b:XD[2],name:'四維路巷'},
+  {v:false,c:(YS[2]+YS[3])/2,a:XD[1],b:XD[2],name:'瑞安街'},
+  {v:true,c:(XD[2]+XD[3])/2,a:YS[0],b:YS[1],name:'大安路一段'},
+  {v:true,c:(XD[2]+XD[3])/2,a:YS[1],b:YS[2],name:'大安路一段'},
+  {v:true,c:(XD[2]+XD[3])/2,a:YS[2],b:YS[3],name:'文昌街'},
+  {v:false,c:(YS[0]+YS[1])/2,a:XD[2],b:XD[3],name:'忠孝東路四段巷'},
   {v:true,c:-560,a:YS[0],b:YS[1],name:'延吉街'},
   {v:true,c:-560,a:YS[1],b:YS[2],name:'延吉街'},
-  {v:true,c:-560,a:YS[2],b:YS[3],name:'通化夜市',mkt:1}];
+  {v:true,c:-560,a:YS[2],b:YS[3],name:'通化夜市',mkt:1},
+  {v:false,c:290,a:XS[0],b:XS[1],name:'武昌街二段'},
+  {v:false,c:(YS[1]+YS[2])/2+60,a:XS[0],b:XS[1],name:'長沙街二段'},
+  {v:false,c:400,a:XS[1],b:XS[2],name:'衡陽路'},
+  {v:true,c:-9400,a:YS[2],b:YS[3],name:'延平南路'},
+  {v:false,c:300,a:XS[2],b:XS[3],name:'襄陽路'},
+  {v:false,c:340,a:XS[3],b:XS[4],name:'常德街'},
+  {v:false,c:430,a:XS[4],b:XS[5],name:'濟南路一段'},
+  {v:true,c:-6325,a:YS[0],b:YS[1],name:'林森南路'},
+  {v:true,c:-6325,a:YS[1],b:YS[2],name:'林森南路'},
+  {v:false,c:430,a:XS[5],b:XS[6],name:'濟南路二段'},
+  {v:false,c:(YS[2]+YS[3])/2,a:XS[5],b:XS[6],name:'金華街'},
+  {v:true,c:-4425,a:YS[0],b:YS[1],name:'臨沂街'},
+  {v:true,c:-4425,a:YS[1],b:YS[2],name:'臨沂街'},
+  {v:true,c:-4425,a:YS[2],b:YS[3],name:'永康街'}];
 const SCW=24; // half width
 function onShortcut(x,y){return SHORTCUTS.some(r=>r.v?
   (Math.abs(x-r.c)<SCW&&y>=r.a-10&&y<=r.b+10):
@@ -559,7 +573,10 @@ function scHit(x0,y0,x1,y1){return SHORTCUTS.some(r=>{
   const ax0=r.v?r.c-SCW-14:r.a,ax1=r.v?r.c+SCW+14:r.b,
         ay0=r.v?r.a:r.c-SCW-14,ay1=r.v?r.b:r.c+SCW+14;
   return x0<ax1&&x1>ax0&&y0<ay1&&y1>ay0;});}
-const COLN=['新生南路','建國南路','復興南路','敦化南路','光復南路','逸仙路','市府路','松仁路','松德路'],RNM=(j,x)=>j===0?x<-2600?'忠孝東路三段':'忠孝東路四段':j===1?x<-2100?'仁愛路三段':'仁愛路四段':j===2?x<-2100?'信義路三段':x<0?'信義路四段':'信義路五段':x<-2100?'和平東路二段':x<0?'和平東路三段':'吳興街';
+const COLN=['西寧南路','中華路','重慶南路','公園路','中山南路','杭州南路','金山南路','新生南路','建國南路','復興南路','敦化南路','光復南路','逸仙路','市府路','松仁路','松德路'],/* a few avenues change their name at Zhongxiao Road, and Zhongshan South Road becomes Roosevelt Road */
+  CNM=(i,y)=>UK||i>6?COLN[i]:y<0?['西寧北路','塔城街','重慶北路','承德路','中山北路','杭州北路','金山北路'][i]:i===4&&y>YS[3]?'羅斯福路':COLN[i],
+  WNM=[['忠孝西路二段','忠孝西路一段','忠孝東路一段','忠孝東路二段'],['成都路','凱達格蘭大道','仁愛路一段','仁愛路二段'],['貴陽街二段','貴陽街一段','信義路一段','信義路二段'],['桂林路','愛國西路','愛國東路','和平東路一段']],
+  RNM=(j,x)=>x<-4000?WNM[j][x<-9900?0:x<-6950?1:x<(j===3?-4850:-5700)?2:3]:j===0?x<-2600?'忠孝東路三段':'忠孝東路四段':j===1?x<-2100?'仁愛路三段':'仁愛路四段':j===2?x<-2100?'信義路三段':x<0?'信義路四段':'信義路五段':x<-2100?'和平東路二段':x<0?'和平東路三段':'吳興街';
 const AP=['N','E','S','W'];
 const TH={S:0,W:90,N:180,E:270};
 const DV={N:{x:0,y:-1},E:{x:1,y:0},S:{x:0,y:1},W:{x:-1,y:0}};
@@ -572,8 +589,8 @@ const YEL=0,AR=3,RAT=2,PFL=6,GAP=7,MAXG=90;let ACC=95,DEC=210,HARD=520;
 const ROWS=[-33,-43,-53];
 function rot(p,deg){const t=deg*PI/180,c=Math.cos(t),s=Math.sin(t);return{x:p.x*c-p.y*s,y:p.x*s+p.y*c};}
 const NODES=[];
-const NIJ=[];if(!UK)for(let j=0;j<NY;j++)for(let i=0;i<NX;i++)NIJ.push([i,j]);{const q=([i,j])=>i<XO?2:i-XO>2||j>2?1:0;NIJ.sort((a,b)=>q(a)-q(b));}
-for(const [i,j] of NIJ)NODES.push({id:NODES.length,i,j,x:XS[i],y:YS[j],wv:HWX[i],wh:HWY[j],name:i===XO-1&&j===1?'仁愛圓環':COLN[i]+' × '+RNM(j,XS[i]-1).replace(/[二三四五]段/,''),peds:[],dem:{},q:{},pw:[0,0,0,0]});
+const NIJ=[];if(!UK)for(let j=0;j<NY;j++)for(let i=0;i<NX;i++)NIJ.push([i,j]);{const q=([i,j])=>i<XO-4?3:i<XO?2:i-XO>2||j>2?1:0;NIJ.sort((a,b)=>q(a)-q(b));}
+for(const [i,j] of NIJ)NODES.push({id:NODES.length,i,j,x:XS[i],y:YS[j],wv:HWX[i],wh:HWY[j],name:i===XO-1&&j===1?'仁愛圓環':!UK&&i===4&&j===1?'景福門圓環':COLN[i]+' × '+RNM(j,XS[i]-1).replace(/[一二三四五]段/,''),peds:[],dem:{},q:{},pw:[0,0,0,0]});
 /* ---- city layout: removed segments (T junctions) and roundabouts ---- */
 const SW=40,STOPY=118,RR=80,CR=40,CC=56+CR;
 const UU=HK?2720:5640,VO=HK?3500:0,OX=u=>UU-u,OY=v=>v+VO;
@@ -748,7 +765,8 @@ function ldPriv(){const at=(r,t)=>NODES.find(n=>Math.abs((r.v?n.x:n.y)-r.c)<1&&M
   for(let k=0;k<40;k++)for(const {A,B,f,b} of L){if(f&&B&&(!A||F.has(A)))F.add(B);if(b&&A&&(!B||F.has(B)))F.add(A);if(f&&A&&(!B||X.has(B)))X.add(A);if(b&&B&&(!A||X.has(A)))X.add(B);}
   for(const {r,A,B,f,b} of L){const ok=(p,q)=>(!p||F.has(p))&&(!q||X.has(q));r.bx=!(f&&ok(A,B)||b&&ok(B,A));}
   for(const n of NODES){n.exP=1e9;}for(let k=0;k<60;k++)for(const n of NODES)for(const d of AP)if(n.out[d]&&!n.gate[d]){const m=n.nb[d],w=m?m.exP+Math.abs(m.x-n.x)+Math.abs(m.y-n.y):0;if(w<n.exP)n.exP=w;}}
-let RM=new Set();
+const RMF=new Set(UK?[]:['1,1-2,1']),RBF=n=>(n.i===XO-1||n.i===4)&&n.j===1?'rb':'sig',KEEPS=new Set(['4,2-4,3','4,3-5,3','5,2-5,3']); // no road through the Presidential Office; two roundabouts that are always there
+let RM=new Set(RMF);
 if(UK){ukNodes();hkLegs();}if(LDN)ldPriv();
 function segKey(i1,j1,i2,j2){return i1<i2||j1<j2?`${i1},${j1}-${i2},${j2}`:`${i2},${j2}-${i1},${j1}`;}
 function legOK(n,dir){if(UK)return !!n.out[dir];const di={N:[0,-1],E:[1,0],S:[0,1],W:[-1,0]}[dir],i2=n.i+di[0],j2=n.j+di[1];if(i2<0||i2>=NX||j2<0||j2>=NY)return true;return !RM.has(segKey(n.i,n.j,i2,j2));}
@@ -757,15 +775,15 @@ function genLayout(opt={}){
   if(UK){for(const n of NODES)n.type=n.base;RM=new Set();RD=null;genCity();genZones(opt);return;}
   const fixed=new Set(opt.fixed||[]);LANES=[];RD=null;
   for(let tries=0;tries<60;tries++){
-    RM=new Set();for(const n of NODES)n.type=n.i===XO-1&&n.j===1?'rb':'sig';
+    RM=new Set(RMF);for(const n of NODES)n.type=RBF(n);
     if(!opt.plain){
-      const cand=NODES.filter(n=>!fixed.has(n.id)&&!BIGR(n)&&n.type!=='rb'&&!(Math.abs(n.i-XO+1)+Math.abs(n.j-1)<2)&&n.i!==2);
+      const cand=NODES.filter(n=>!fixed.has(n.id)&&!BIGR(n)&&n.type!=='rb'&&!(Math.abs(n.i-XO+1)+Math.abs(n.j-1)<2)&&n.i!==XO-2&&n.i>=XO-4);
       if(cand.length&&Math.random()<.85){const r=cand[(Math.random()*cand.length)|0];r.type='rb';const far=cand.filter(n=>Math.abs(n.i-r.i)+Math.abs(n.j-r.j)>2);if(far.length&&Math.random()<.8)far[(Math.random()*far.length)|0].type='rb';}
       const segs=[];for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){if(i<NX-1&&HWY[j]<60)segs.push([i,j,i+1,j]);if(j<NY-1&&HWX[i]<60)segs.push([i,j,i,j+1]);}
       if(opt.drive){ // greedy: keep closing segments while everything stays reachable -> few plain crossroads
         for(let i=segs.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[segs[i],segs[j]]=[segs[j],segs[i]];}
-        for(const sg of segs){if(RM.size>=14)break;if(sg[0]===2&&sg[2]===2)continue;const a=NODES.find(n=>n.i===sg[0]&&n.j===sg[1]),b=NODES.find(n=>n.i===sg[2]&&n.j===sg[3]);if(a.type==='rb'||b.type==='rb')continue;const k=segKey(...sg);RM.add(k);RD=null;
-          if([a,b].some(n=>AP.filter(d=>legOK(n,d)).length<3)||(opt.must||[]).some(p=>!onRoad(p.x,p.y)))RM.delete(k);}
+        for(const sg of segs){if(RM.size>=24)break;if(sg[0]===XO-2&&sg[2]===XO-2||KEEPS.has(sg[0]+','+sg[1]+'-'+sg[2]+','+sg[3]))continue;const a=NODES.find(n=>n.i===sg[0]&&n.j===sg[1]),b=NODES.find(n=>n.i===sg[2]&&n.j===sg[3]);if(a.type==='rb'||b.type==='rb')continue;const k=segKey(...sg);RM.add(k);RD=null;
+          if([a,b].some(n=>AP.filter(d=>legOK(n,d)).length<3)||(opt.must||[]).some(p=>!onRoad(p.x,p.y)))if(!RMF.has(k))RM.delete(k);}
         RD=null;}
       const nrm=opt.drive?0:3+((Math.random()*4)|0);
       for(let k=0;k<nrm;k++){const sg=segs[(Math.random()*segs.length)|0];const a=NODES.find(n=>n.i===sg[0]&&n.j===sg[1]),b=NODES.find(n=>n.i===sg[2]&&n.j===sg[3]);
@@ -776,7 +794,7 @@ function genLayout(opt={}){
     RD=null;if(ok&&opt.must)ok=opt.must.every(p=>onRoad(p.x,p.y));
     if(ok){genZones(opt);genCity();return;}
   }
-  RM=new Set();for(const n of NODES)n.type=n.i===XO-1&&n.j===1?'rb':'sig';genZones(opt);genCity();
+  RM=new Set(RMF);for(const n of NODES)n.type=RBF(n);genZones(opt);genCity();
 }
 
 /* ---- road structure / conditions / terrain zones ----
@@ -815,7 +833,7 @@ function genZones(opt={}){
   for(let k=0;k<2;k++){const z=pick('alley',420);if(z){z.a+=40;z.b-=40;}}
   // terrain: 象山方向（南面）上坡，市府路南段 + 逸仙路南端延伸段
   if(UK){ZONES=ZONES.filter(z=>z.type!=='alley');for(const z of ZONES)zoneBounds(z);return;}
-  if(!RM.has(segKey(6,1,6,2)))ZONES.push({type:'slope',v:true,c:XW[2],a:YS[1]+150,b:YS[2]-150,gx:0,gy:.55,id:'slope1',...ZDEF.slope});
+  if(!RM.has(segKey(XO+2,1,XO+2,2)))ZONES.push({type:'slope',v:true,c:XW[2],a:YS[1]+150,b:YS[2]-150,gx:0,gy:.55,id:'slope1',...ZDEF.slope});
   ZONES.push({type:'slope',v:true,c:XW[1],a:YS[NY-1]+150,b:BY1-170,gx:0,gy:.5,id:'slope2',...ZDEF.slope});
   for(const z of ZONES)zoneBounds(z);
 }
@@ -1495,9 +1513,9 @@ const XB=[BX0,...XS,BX1],YB=[BY0,...YS,BY1];
    街廓入面隨機生成巷弄（彎、丁字、掘頭巷），樓宇沿巷弄切地。 */
 const SLAB=1.3;
 const smo=(t)=>t<=0?0:t>=1?1:t*t*(3-2*t),dsmo=(t)=>t<=0||t>=1?0:6*t*(1-t);
-function warp(x,y){if(HK)return warpHK(x,y);if(LDN)return warpLD(x,y);const a=(x-900)/900,b=(y-760)/760,T=235*Math.tanh((y-760)/780),U=-185*Math.tanh((x-900)/830);
+function warp(x,y){if(HK)return warpHK(x,y);if(LDN)return warpLD(x,y);if(x<=900){const s=smo((y-760)/760),q=smo((y-1560)/720);return[x+44*Math.sin(y/520+.6),y+(s?s*-185*Math.tanh((x-900)/830):0)+38*Math.sin(x/560)+(q?q*130*Math.sin((x-900)/760):0)];}const a=(x-900)/900,b=(y-760)/760,T=235*Math.tanh((y-760)/780),U=-185*Math.tanh((x-900)/830);
   const P=(x-1850)/900,Q=(y-1560)/720;return[x+smo(a)*T+44*Math.sin(y/520+.6)+smo(P)*125*Math.sin((y-760)/640),y+smo(b)*U+38*Math.sin(x/560)+smo(Q)*130*Math.sin((x-900)/760)];}
-function jac(x,y){if(HK)return jacHK(x,y);if(LDN)return jacLD(x,y);const a=(x-900)/900,b=(y-760)/760,t=Math.tanh((y-760)/780),u=Math.tanh((x-900)/830);
+function jac(x,y){if(HK)return jacHK(x,y);if(LDN)return jacLD(x,y);if(x<=900){const b=(y-760)/760,Q=(y-1560)/720,s=smo(b),q=smo(Q),u=s||b>0&&b<1?Math.tanh((x-900)/830):0,k=(x-900)/760;return[1,44/520*Math.cos(y/520+.6),(s?s*-185*(1-u*u)/830:0)+38/560*Math.cos(x/560)+(q?q*130/760*Math.cos(k):0),1+dsmo(b)/760*-185*u+dsmo(Q)/720*130*Math.sin(k)];}const a=(x-900)/900,b=(y-760)/760,t=Math.tanh((y-760)/780),u=Math.tanh((x-900)/830);
   const P=(x-1850)/900,Q=(y-1560)/720,m=(y-760)/640,k=(x-900)/760;
   return[1+dsmo(a)/900*235*t+dsmo(P)/900*125*Math.sin(m), smo(a)*235*(1-t*t)/780+44/520*Math.cos(y/520+.6)+smo(P)*125/640*Math.cos(m), smo(b)*-185*(1-u*u)/830+38/560*Math.cos(x/560)+smo(Q)*130/760*Math.cos(k), 1+dsmo(b)/760*-185*u+dsmo(Q)/720*130*Math.sin(k)];} // Xx Xy Yx Yy
 const toW=(J,h)=>{const c=Math.cos(h),s=Math.sin(h);return Math.atan2(J[2]*c+J[3]*s,J[0]*c+J[1]*s);};
@@ -1509,21 +1527,24 @@ let LANES=[],LOTS=[],VOIDS=[],RD=null;
 const PIERS=[];if(!UK)for(let x=BX0+30;x<BX1;x+=150)if(XS.every((q,i)=>Math.abs(x-q)>HWX[i]+36)&&Math.abs(x-RX0)>90&&Math.abs(x-RX1)>90)PIERS.push(x);
 const PIERV=[];if(!UK)for(let y=BY0+40;y<BY1;y+=150)if(YS.every((q,j)=>Math.abs(y-q)>HWY[j]+70)&&Math.abs(y-RY0)>90&&Math.abs(y-RY1)>90)PIERV.push(y);
 const XT=(r,t)=>NODES.some(n=>(n.type==='pel'||n.type==='zeb')&&Math.abs((r.v?n.y:n.x)-t)<1&&Math.abs((r.v?n.x:n.y)-r.c)<1)?60:0;
-function buildRD(){RD={gr:new Map(),segs:roadSegs().map(r=>({v:r.v,c:r.c,w:r.w-.5,a:r.a-(r.ring?55.5:UK?XT(r,r.a):0),b:r.b+(r.ring?55.5:UK?XT(r,r.b):0)})),x:[]};
+function buildRD(){RD={gr:new Map(),tc:new Map(),segs:roadSegs().map(r=>({v:r.v,c:r.c,w:r.w-.5,a:r.a-(r.ring?55.5:UK?XT(r,r.a):0),b:r.b+(r.ring?55.5:UK?XT(r,r.b):0)})),x:[]};
   for(const n of NODES)if(n.type!=='rb')for(const [sx,sy,l1,l2] of [[1,-1,'N','E'],[1,1,'S','E'],[-1,1,'S','W'],[-1,-1,'N','W']])if(legEx(n,l1)&&legEx(n,l2))RD.x.push([n.x,n.y,sx,sy,n.wv+CR,n.wh+CR,CR]);
   if(UK)return;
   for(const X of [RX0,RX1])for(const Y of YS)for(const sx of [1,-1])for(const sy of [1,-1])RD.x.push([X,Y,sx,sy,70,hwAt(0,Y)+14,14]);
   for(const Y of [RY0,RY1])for(const X of XS)for(const sx of [1,-1])for(const sy of [1,-1])RD.x.push([X,Y,sx,sy,hwAt(1,X)+14,70,14]);
 }
-function mainSD(x,y){if(!RD)buildRD();if(UK)return mainSDhk(x,y);let d=-1e9;
-  for(const r of RD.segs){const u=r.v?x:y,t=r.v?y:x,q=Math.min(r.w-Math.abs(u-r.c),t-r.a,r.b-t);if(q>d)d=q;}
-  for(const n of NODES){const dx=Math.abs(x-n.x),dy=Math.abs(y-n.y);if(dx>130||dy>130)continue;
+/* streets, crossings, corners and short cuts within 300 of a square of the plan. Further away than that only 'far from any road' matters */
+function twCell(x,y){const i=Math.floor(x/320),j=Math.floor(y/320),k=(i+500)*1000+j+500;let c=RD.tc.get(k);if(c)return c;const x0=i*320,x1=x0+320,y0=j*320,y1=y0+320,bx=(v,c0,w,a,b,m)=>v?c0+w+m>x0&&c0-w-m<x1&&b+m>y0&&a-m<y1:c0+w+m>y0&&c0-w-m<y1&&b+m>x0&&a-m<x1;
+  c={s:RD.segs.filter(r=>bx(r.v,r.c,r.w,r.a,r.b,300)),n:NODES.filter(n=>n.x>x0-131&&n.x<x1+131&&n.y>y0-131&&n.y<y1+131),x:RD.x.filter(f=>f[0]>x0-130&&f[0]<x1+130&&f[1]>y0-130&&f[1]<y1+130),h:SHORTCUTS.filter(s=>bx(s.v,s.c,SCW,s.a,s.b,300))};RD.tc.set(k,c);return c;}
+function mainSD(x,y){if(!RD)buildRD();if(UK)return mainSDhk(x,y);let d=-1e9;const TC=twCell(x,y);
+  for(const r of TC.s){const u=r.v?x:y,t=r.v?y:x,q=Math.min(r.w-Math.abs(u-r.c),t-r.a,r.b-t);if(q>d)d=q;}
+  for(const n of TC.n){const dx=Math.abs(x-n.x),dy=Math.abs(y-n.y);if(dx>130||dy>130)continue;
     if(n.type==='rb'){const r=Math.hypot(dx,dy);if(r<RR+25)d=Math.min(r-(RR-22),Math.max(RR+25-r,d));}
     else{const q=Math.min(n.wv-dx,n.wh-dy);if(q>d)d=q;}}
-  for(const f of RD.x){const ax=(x-f[0])*f[2],ay=(y-f[1])*f[3];if(ax<0||ay<0||ax>f[4]||ay>f[5])continue;const q=Math.hypot(f[4]-ax,f[5]-ay)-f[6];if(q>d)d=q;}
-  for(const s of SHORTCUTS){const u=s.v?x:y,t=s.v?y:x,q=Math.min(SCW-.5-Math.abs(u-s.c),t-s.a,s.b-t);if(q>d)d=q;}
+  for(const f of TC.x){const ax=(x-f[0])*f[2],ay=(y-f[1])*f[3];if(ax<0||ay<0||ax>f[4]||ay>f[5])continue;const q=Math.hypot(f[4]-ax,f[5]-ay)-f[6];if(q>d)d=q;}
+  for(const s of TC.h){const u=s.v?x:y,t=s.v?y:x,q=Math.min(SCW-.5-Math.abs(u-s.c),t-s.a,s.b-t);if(q>d)d=q;}
   if(Math.abs(y-RY0)<70)for(const X of PIERS)if(Math.abs(x-X)<60){const q=Math.hypot(x-X,y-RY0)-6;if(q<d)d=q;}
-  if(Math.abs(x-XS[2])<70)for(const Y of PIERV)if(Math.abs(y-Y)<60){const q=Math.hypot(x-XS[2],y-Y)-6;if(q<d)d=q;}
+  if(Math.abs(x-XD[2])<70)for(const Y of PIERV)if(Math.abs(y-Y)<60){const q=Math.hypot(x-XD[2],y-Y)-6;if(q<d)d=q;}
   return d;}
 function segD(x,y,a,b){const vx=b[0]-a[0],vy=b[1]-a[1],l=vx*vx+vy*vy,t=l?Math.max(0,Math.min(1,((x-a[0])*vx+(y-a[1])*vy)/l)):0;return Math.hypot(x-a[0]-vx*t,y-a[1]-vy*t);}
 let LGR=null;function laneAt(x,y){if(!LGR||LGR.k!==LANES||LGR.n!==LANES.length){LGR=new Map();LGR.k=LANES;LGR.n=LANES.length;for(const L of LANES)for(let i=Math.floor(L.x0/400);i<=Math.floor(L.x1/400);i++)for(let j=Math.floor(L.y0/400);j<=Math.floor(L.y1/400);j++){const k=(i+99)*1000+j+99;let a=LGR.get(k);if(!a)LGR.set(k,a=[]);a.push(L);}}return LGR.get((Math.floor(x/400)+99)*1000+Math.floor(y/400)+99)||[];}
@@ -1542,6 +1563,38 @@ const besideRoad=q=>{const o=offRoad(q.x,q.z,1.6);return o?{x:o[0],z:o[1]}:q;};
 function parkedOK(x,z,h,hl,hw){const C=Math.cos(h),S=Math.sin(h);for(const u of [-hl,-hl/2,0,hl/2,hl])for(const w of [-hw,0,hw]){const X=x+C*u-S*w,Z=z+S*u+C*w;if(roadSD(X,Z)>-.4||!UK&&hl>12&&Math.max(laneSD(X,Z),scSD(X,Z))>-12)return false;}return true;}
 function laneY(x,y){const l=Math.max(laneSD(x,y),scSD(x,y));if(l<=-4)return 0;const m=mainSD(x,y);return m<=0?SLAB+.1:(SLAB+.1)*Math.max(0,1-m/9);}
 
+/* ================= 中正、西門、台北車站 =================
+   seven more avenues west of Xinsheng South Road. What stands on which plot: [x0,y0,x1,y1] on the straight plan */
+const TWP=UK?{}:{'-8,0':[['sta','台北車站',[-8664,-624,-8036,-132]]],'-8,1':[['skm','新光三越站前店',[-8350,132,-8200,260]],['p228','二二八和平公園',[-8560,332,-7896,684]]],
+  '-9,1':[['beimen','北門',[-9776,124,-9556,300]],['zsh','中山堂',[-9480,190,-9330,350]],['po','總統府',[-9290,496,-8996,684]]],'-9,2':[['po2','',[-9290,876,-8996,1064]]],
+  '-9,3':[['xnm','小南門',[-9362,2150,-9222,2274]]],'-8,3':[['fg','北一女中',[-8804,1684,-8560,1850]],['nm','南門',[-8040,2150,-7896,2274]]],
+  '-7,1':[['nth','臺大醫院',[-7404,132,-7046,300]],['nth0','臺大醫院舊館',[-7564,380,-7146,500]],['guest','臺北賓館',[-7704,532,-7300,684]]],'-7,3':[['ncl','國家圖書館',[-7290,1800,-7046,2080]]],
+  '-6,0':[['ey','行政院',[-6854,-334,-6556,-124]]],'-6,1':[['cy','監察院',[-6854,124,-6600,262]],['ly','立法院',[-6854,268,-6556,396]]],'-6,3':[['cks','中正紀念堂',[-6850,1688,-5800,2270]]],
+  '-5,0':[['hs','華山1914文創園區',[-5604,-424,-5150,-124]]],'-6,4':[['nmk','南門市場',[-6854,2466,-6600,2640]]],'-9,4':[['bot','臺北植物園',[-9772,2470,-9000,3306]]],
+  '-10,2':[['red','西門紅樓',[-10236,876,-10024,1160]]],'-10,1':[['x6','西門站',[-10214,528,-10024,684]]]};
+const TWF=['-6,3','-9,4']; // these take their whole block
+const WALKS=UK?[]:[[-10252,318,-10228,724,'漢中街'],[-10794,488,-9984,512,'峨眉街']]; // streets for people only: they lie at pavement level between the houses
+const wkSD=(x,y)=>{let d=-1e9;for(const r of WALKS){const q=Math.min(x-r[0],r[2]-x,y-r[1],r[3]-y);if(q>d)d=q;}return d;};
+/* flat drawings for the view from above */
+function drawWest(g,key,n){const P=TWP[key];if(!P)return;const T=n?'#e7eaf0':'#1e232b',TB=n?'rgba(0,0,0,.45)':'rgba(255,255,255,.8)',gr=n?'#1c3a26':'#8fc27f',pv=n?'#2a2f37':'#e8e3d6',box=(x,y,w,h,c)=>{g.fillStyle='rgba(0,0,0,.28)';g.fillRect(x+7,y+7,w,h);g.fillStyle=c;g.fillRect(x,y,w,h);},
+    hip=(x,y,w,h,c,e)=>{box(x,y,w,h,c);g.strokeStyle=e;g.lineWidth=2.5;const k=Math.min(w,h)/2,L=w>h;g.beginPath();g.moveTo(x,y);g.lineTo(x+k,y+k);g.lineTo(x,y+h);g.moveTo(x+w,y);g.lineTo(x+w-k,y+h-k);g.lineTo(x+w,y+h);if(L){g.moveTo(x+k,y+k);g.lineTo(x+w-k,y+k);}else{g.moveTo(x+k,y+k);g.lineTo(x+k,y+h-k);}g.stroke();},
+    trees=(r,m,no)=>{g.fillStyle=n?'#22412c':'#6aa85c';for(let i=0;i<m;i++){const x=r[0]+14+hash(i,31)*(r[2]-r[0]-28),y=r[1]+14+hash(i,87)*(r[3]-r[1]-28);if(no&&no(x,y))continue;g.beginPath();g.arc(x,y,10+hash(i,5)*8,0,TAU);g.fill();}};
+  for(const [k,nm,r] of P){const w=r[2]-r[0],h=r[3]-r[1],cx=(r[0]+r[2])/2,cy=(r[1]+r[3])/2;let ly=cy;
+    if(k==='po2')continue;g.fillStyle=['p228','bot','cks','guest','hs','beimen'].includes(k)?gr:pv;g.fillRect(r[0],r[1],w,h);
+    if(k==='sta'){hip(-8660,-615,620,400,n?'#7a3a24':'#b4583a',n?'#4e2416':'#8c3f28');}
+    else if(k==='cks'){g.fillStyle=pv;g.fillRect(-6850,1904,900,150);g.fillRect(-6560,1700,170,560);trees(r,70,(x,y)=>Math.abs(y-1979)<150&&x>-6140||Math.abs(y-1979)<92||x>-6600&&x<-6350);hip(-6585,1722,210,134,'#d08a2c','#94591a');hip(-6585,2102,210,134,'#d08a2c','#94591a');box(-6120,1849,260,260,n?'#9aa0a8':'#f2f1ec');g.fillStyle='#2f5f9e';g.beginPath();for(let i=0;i<8;i++){const a=i*PI/4+PI/8;g.lineTo(-5990+Math.cos(a)*104,1979+Math.sin(a)*104);}g.fill();g.fillStyle='#d9b23a';g.beginPath();g.arc(-5990,1979,9,0,TAU);g.fill();box(-6846,1884,12,190,'#2f5f9e');}
+    else if(k==='p228'){trees(r,46,(x,y)=>y<450&&Math.abs(x+8400)<120||Math.hypot((x+8080)/80,(y-590)/50)<1);g.fillStyle=n?'#24476a':'#6fb6e6';g.beginPath();g.ellipse(-8080,590,66,38,0,0,TAU);g.fill();box(-8500,362,200,62,n?'#8f8d86':'#dcd6c8');g.fillStyle='#4c5a55';g.beginPath();g.arc(-8400,392,20,0,TAU);g.fill();label(g,'國立臺灣博物館',-8400,452,14,T,TB);ly=640;}
+    else if(k==='po'){continue;}
+    else if(k==='bot'){trees(r,120,(x,y)=>Math.hypot((x+9330)/170,(y-2760)/90)<1);g.fillStyle=n?'#24476a':'#6fb6e6';g.beginPath();g.ellipse(-9330,2760,150,76,0,0,TAU);g.fill();g.fillStyle='#5f9a55';for(let i=0;i<30;i++){g.beginPath();g.arc(-9330+(hash(i,4)-.5)*230,2760+(hash(i,8)-.5)*100,7,0,TAU);g.fill();}}
+    else if(k==='red'){box(-10160,960,100,150,n?'#6b2f24':'#a3452f');g.fillStyle=n?'#3a3d42':'#565a60';g.beginPath();for(let i=0;i<8;i++){const a=i*PI/4+PI/8;g.lineTo(-10110+Math.cos(a)*52,945+Math.sin(a)*52);}g.fill();ly=1138;}
+    else if(['beimen','xnm','nm'].includes(k)){hip(cx-36,cy-22,72,44,k==='beimen'?'#b4482e':'#3f7a54','#26392c');ly=cy+44;}
+    else if(k==='x6'){['#e0403a','#ee8a2e','#f2cf3a','#3da35a','#3a78c8','#7a4fb0'].forEach((c,i)=>{g.fillStyle=c;g.fillRect(-10208,640+i*6,98,6);});box(-10098,534,68,142,n?'#3a3f49':'#8b9099');}
+    else if(k==='hs'){for(const [x,y,a,b] of [[-5580,-400,150,70],[-5400,-400,200,70],[-5580,-300,110,130]])box(x,y,a,b,n?'#6b3a2c':'#a8593f');}
+    else if(k==='guest'){trees(r,24,(x,y)=>Math.abs(x+7500)<80&&Math.abs(y-610)<50);box(-7550,580,100,56,n?'#6f7780':'#9aa2a8');}
+    else box(r[0]+10,r[1]+10,w-20,h-20,{nth0:n?'#6b3128':'#a84f3a',cy:n?'#6b3128':'#a84f3a',ey:n?'#5a4636':'#a9876a',skm:n?'#6f5550':'#d6b0a4'}[k]||(n?'#3a3f49':'#c9cbc4'));
+    if(nm)label(g,nm,cx,ly,k==='cks'||k==='sta'?26:17,T,TB);}
+  if(key==='-10,1'){g.fillStyle=n?'#3b3a44':'#dcd2c4';for(const r of WALKS)g.fillRect(r[0]-10,r[1],r[2]-r[0]+20,r[3]-r[1]);label(g,'西門徒步區',-10500,500,18,T,TB);}}
+function drawOffice(g,n){g.fillStyle=n?'#2a2f37':'#e8e3d6';g.fillRect(-9290,496,294,568);g.fillStyle='rgba(0,0,0,.28)';g.fillRect(-9242,548,220,480);g.fillStyle=n?'#6b3128':'#a84f3a';g.fillRect(-9250,540,220,480);g.fillStyle=n?'#2a2f37':'#d9d2c2';g.fillRect(-9210,590,120,150);g.fillRect(-9210,820,120,150);g.fillStyle='#efe9dc';g.fillRect(-9086,752,56,56);label(g,'總統府',-9140,780,24,n?'#f3e2c0':'#fff',n?'rgba(0,0,0,.45)':'rgba(90,30,20,.75)');}
 const BLOCKS=[];if(!UK)for(let a=0;a<=NX;a++)for(let b=0;b<=NY;b++)BLOCKS.push({a,b,k:(a-XO)+','+b,x0:XB[a]+(a?HWX[a-1]:140),x1:XB[a+1]-(a<NX?HWX[a]:140),y0:YB[b]+(b?HWY[b-1]:140),y1:YB[b+1]-(b<NY?HWY[b]:140),
   lx0:XB[a]+(a?HWX[a-1]:140)+44,lx1:XB[a+1]-(a<NX?HWX[a]:140)-44,ly0:YB[b]+(b?HWY[b-1]:140)+44,ly1:YB[b+1]-(b<NY?HWY[b]:140)-44});
 /* pavement blocks between the streets [u0,v0,u1,v1] ; EX = how far they run past the map edge */
@@ -1794,17 +1847,19 @@ function genCity(){
   const spl=(k)=>{const o=[],P=[k[0],...k,k[k.length-1]];for(let i=1;i<P.length-2;i++)for(let t=0;t<6;t++){const u=t/6,a=P[i-1],b=P[i],c=P[i+1],d=P[i+2];o.push([0,1].map(j=>.5*(2*b[j]+(c[j]-a[j])*u+(2*a[j]-5*b[j]+4*c[j]-d[j])*u*u+(3*b[j]-a[j]-3*c[j]+d[j])*u*u*u)));}o.push(k[k.length-1]);return o;};
   const special=['park','school','temple','parking','site','gas','park','school','park','temple','parking','park','temple','school','parking','gas','site','park','park','parking','temple','park','site','school'];
   for(const B of BLOCKS){
-    if(B.k==='1,1'||B.k==='3,1'||B.k==='-3,3')continue;
+    if(B.k==='1,1'||B.k==='3,1'||B.k==='-3,3'||TWF.includes(B.k))continue;
     const W=B.x1-B.x0,H=B.y1-B.y0,res=[];
-    if(B.k==='0,1')res.push([B.lx1-210,B.ly1-160,B.lx1+4,B.ly1+4]);if(B.k==='3,3')res.push([B.lx0-4,B.ly0-4,B.lx0+330,B.ly0+330]);{const q=twLM(B);if(q)res.push([q[0]-4,q[1]-4,q[2]+4,q[3]+4]);}
+    if(B.k==='0,1')res.push([B.lx1-210,B.ly1-160,B.lx1+4,B.ly1+4]);if(B.k==='3,3')res.push([B.lx0-4,B.ly0-4,B.lx0+330,B.ly0+330]);{const q=twLM(B);if(q)res.push([q[0]-4,q[1]-4,q[2]+4,q[3]+4]);}for(const q of TWP[B.k]||[])res.push(q[2]);
     const clear=(p,w)=>p.every(q=>res.every(z=>q[0]<z[0]-w-12||q[0]>z[2]+w+12||q[1]<z[1]-w-12||q[1]>z[3]+w+12));
     const E={W:f=>[[B.x0-13,B.y0+H*f],[B.x0+52,B.y0+H*f]],E:f=>[[B.x1+13,B.y0+H*f],[B.x1-52,B.y0+H*f]],N:f=>[[B.x0+W*f,B.y0-13],[B.x0+W*f,B.y0+52]],S:f=>[[B.x0+W*f,B.y1+13],[B.x0+W*f,B.y1-52]]};
     const open=s=>{const q=E[s](.5)[0];return mainSD(q[0],q[1])>4;};
     const R=(a,b)=>a+(b-a)*r(),sc=SHORTCUTS.filter(s=>s.v?(s.c>B.x0&&s.c<B.x1&&s.a<B.y0+1+60&&s.b>B.y1-60):(s.c>B.y0&&s.c<B.y1&&s.a<B.x0+60&&s.b>B.x1-60));
-    if(sc.length>1){ // block already has a cross alley: hang bent side lanes off it
+    if(B.k==='-8,1'){const x=-8400;add(spl([[x,B.y0-13],[x,B.y0+52],[x,220],[x,300]]),18);} // the street from the station to the museum
+    else if(B.k==='-10,1'){} // Ximen: its own streets
+    else if(sc.length>1){ // block already has a cross alley: hang bent side lanes off it
       const vx=sc.find(s=>s.v).c,hy=sc.find(s=>!s.v).c;
-      for(const [sx,sy] of [[0,0],[1,0],[0,1],[1,1]]){const side=sx?'E':'W',f=sy?R(.74,.82):R(.18,.27);if(r()<.5&&open(side)){const [p,q]=E[side](f),mx=(q[0]+vx)/2;add(spl([p,q,[mx,q[1]+R(-26,26)],[mx+(vx-mx)*.5,(q[1]+hy)/2],[mx+(vx-mx)*.5,hy]]),17+r()*3,1);}
-        else{const s2=sy?'S':'N';if(!open(s2))continue;const [p,q]=E[s2](sx?R(.74,.82):R(.18,.27));add(spl([p,q,[q[0]+R(-24,24),(q[1]+hy)/2],[q[0],hy]]),17+r()*3,1);}}
+      for(const [sx,sy] of [[0,0],[1,0],[0,1],[1,1]]){const side=sx?'E':'W',f=sy?R(.74,.82):R(.18,.27);if(r()<.5&&open(side)){const [p,q]=E[side](f),mx=(q[0]+vx)/2;if(!clear([p,q,[mx,q[1]],[mx+(vx-mx)*.5,(q[1]+hy)/2],[mx+(vx-mx)*.5,hy]],34))continue;add(spl([p,q,[mx,q[1]+R(-26,26)],[mx+(vx-mx)*.5,(q[1]+hy)/2],[mx+(vx-mx)*.5,hy]]),17+r()*3,1);}
+        else{const s2=sy?'S':'N';if(!open(s2))continue;const [p,q]=E[s2](sx?R(.74,.82):R(.18,.27));if(!clear([p,q,[q[0],(q[1]+hy)/2],[q[0],hy]],38))continue;add(spl([p,q,[q[0]+R(-24,24),(q[1]+hy)/2],[q[0],hy]]),17+r()*3,1);}}
     }else for(let t=0;t<14;t++){const hz=(open('W')||open('E'))&&(r()<.5||!(open('N')||open('S'))),[s1,s2]=hz?['W','E']:['N','S'];
         const [p,q]=E[s1](R(.3,.7)),[p2,q2]=E[s2](R(.3,.7)),o=hz?1:0,k=[q.slice(),q2.slice()];
         const m1=[q[0]+(q2[0]-q[0])*.36,q[1]+(q2[1]-q[1])*.36],m2=[q[0]+(q2[0]-q[0])*.66,q[1]+(q2[1]-q[1])*.66];m1[o]+=R(-1,1)*(hz?H:W)*.13;m2[o]+=R(-1,1)*(hz?H:W)*.13;
@@ -1815,11 +1870,11 @@ function genCity(){
           else{const L=R(110,190),e=hz?[c[0]+R(-30,30),c[1]+(i?L:-L)]:[c[0]+(i?L:-L),c[1]+R(-30,30)];if(clear([c,e],36)&&e[0]>B.lx0+60&&e[0]<B.lx1-60&&e[1]>B.ly0+60&&e[1]<B.ly1-60){add([c,e],16);add([e,e],33);}}}
         break;}
     /* cut the block into lots; keep splitting wherever a lane passes */
-    const lsd=(x,y)=>Math.max(laneSD(x,y),scSD(x,y));
+    const lsd=(x,y)=>Math.max(laneSD(x,y),scSD(x,y),wkSD(x,y));
     const cut=(x0,y0,x1,y1,dep)=>{const w=x1-x0,h=y1-y0;let bad=res.some(z=>x0<z[2]&&x1>z[0]&&y0<z[3]&&y1>z[1]);
       if(!bad)for(let i=0,n=Math.max(1,Math.ceil(w/15));i<=n&&!bad;i++)for(let j=0,m=Math.max(1,Math.ceil(h/15));j<=m;j++){if(i&&j&&i<n&&j<m&&(i+j)%2)continue;if(lsd(x0+w*i/n,y0+h*j/m)>-12.5){bad=true;break;}}
       const big=Math.max(w,h);
-      if(!bad&&dep>0&&w>120&&h>120&&w<330&&h<330&&special.length&&r()<.26){LOTS.push({x0,y0,x1,y1,sp:special.shift(),s:r()});return;}
+      if(!bad&&dep>0&&w>120&&h>120&&w<330&&h<330&&B.k!=='-10,1'&&special.length&&r()<.26){LOTS.push({x0,y0,x1,y1,sp:special.shift(),s:r()});return;}
       const lim=bad?44:92+r()*70;if(big>lim){const f=.42+.16*r();if(w>h)(cut(x0,y0,x0+w*f,y1,dep+1),cut(x0+w*f,y0,x1,y1,dep+1));else(cut(x0,y0,x1,y0+h*f,dep+1),cut(x0,y0+h*f,x1,y1,dep+1));return;}
       const cx=(x0+x1)/2,cy=(y0+y1)/2;if(bad){if(lsd(cx,cy)<-19&&!res.some(z=>cx>z[0]-8&&cx<z[2]+8&&cy>z[1]-8&&cy<z[3]+8))VOIDS.push([cx,cy,r()]);return;}
       const f={N:y0-B.ly0<2,S:B.ly1-y1<2,W:x0-B.lx0<2,E:B.lx1-x1<2},av=f.N||f.S||f.W||f.E,q=r();
@@ -1838,6 +1893,7 @@ function drawBlocks(g,n){
     g.fillStyle=n?'#262a31':'#d2cec3';g.fillRect(x0+SW-8,y0+SW-8,x1-x0-2*SW+16,y1-y0-2*SW+16);
     const ix0=x0+SW,iy0=y0+SW,iw=x1-x0-2*SW,ih=y1-y0-2*SW;
     const key=(a-XO)+','+b;
+    drawWest(g,key,n);if(TWF.includes(key))continue;
     if(key==='-3,3'){drawForest(g,ix0,iy0,iw,ih,n);continue;}
     if(key==='1,1'){drawHall(g,ix0,iy0,iw,ih,n);continue;}
     if(key==='3,1'){drawCityHall(g,ix0,iy0,iw,ih,n);continue;}
@@ -1919,6 +1975,7 @@ function drawRoads(g,n){
   for(const k of RM){const [p1,p2]=k.split('-').map(t=>t.split(',').map(Number));const a=NODES.find(x=>x.i===p1[0]&&x.j===p1[1]),b=NODES.find(x=>x.i===p2[0]&&x.j===p2[1]);
     const V=a.x===b.x,x0=a.x+(V?-a.wv:a.wv+20),x1=b.x-(V?-b.wv:b.wv+20),y0=a.y+(V?a.wh+20:-a.wh),y1=b.y-(V?b.wh+20:-b.wh);
     g.fillStyle=n?'#30343c':'#e4e1d8';g.fillRect(x0,y0,x1-x0,y1-y0);g.fillStyle=n?'#1d3024':'#9cc58c';g.fillRect(x0+24,y0+24,x1-x0-48,y1-y0-48);
+    if(RMF.has(k)){drawOffice(g,n);continue;}
     label(g,'口袋公園',(x0+x1)/2,(y0+y1)/2,15,n?'#cfe8d2':'#24452a',null);}
   g.lineWidth=2;
   for(const r of segs){const a0=r.a+(r.a===BY0||r.a===BX0?0:64+hwAt(!r.v,r.a)),b0=r.b-(r.b===BY1||r.b===BX1?0:64+hwAt(!r.v,r.b));if(b0<=a0)continue;
@@ -1931,7 +1988,7 @@ function drawRoads(g,n){
   g.setLineDash([]);
   g.lineCap='round';g.lineJoin='round';for(const L of LANES){g.strokeStyle=n?'#343943':'#74787e';g.lineWidth=L.w*2;g.beginPath();L.p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.stroke();}
   g.lineCap='butt';g.lineJoin='miter';
-  for(const [x,y] of [...PIERS.map(x=>[x,RY0]),...PIERV.map(y=>[XS[2],y])]){g.fillStyle=n?'#6b6f76':'#b5b4ae';g.beginPath();g.arc(x,y,6,0,TAU);g.fill();}
+  for(const [x,y] of [...PIERS.map(x=>[x,RY0]),...PIERV.map(y=>[XD[2],y])]){g.fillStyle=n?'#6b6f76':'#b5b4ae';g.beginPath();g.arc(x,y,6,0,TAU);g.fill();}
   // shortcut alleys: narrow asphalt, dashed centre, labels
   for(const r of SHORTCUTS){
     g.fillStyle=n?'#343943':'#6a6e75';
@@ -2022,17 +2079,18 @@ function drawRB(g,nd,n){
   for(const a of AP){if(!hasApp(nd,a))continue;g.save();g.rotate(TH[a]*PI/180);g.fillStyle='#fff';for(let x=6;x<54;x+=12){g.beginPath();g.moveTo(x,STOPY);g.lineTo(x+8,STOPY);g.lineTo(x+4,STOPY-9);g.closePath();g.fill();}
     g.restore();}
   g.restore();
+  if(!UK&&nd.i===4){g.fillStyle='#2f7a50';g.fillRect(nd.x-18,nd.y-34,36,68);g.strokeStyle='#17402a';g.lineWidth=2.5;g.strokeRect(nd.x-18,nd.y-34,36,68);g.beginPath();g.moveTo(nd.x,nd.y-18);g.lineTo(nd.x,nd.y+18);g.stroke();label(g,'景福門',nd.x,nd.y,13,'#fff',null);return;}
   label(g,'圓環',nd.x,nd.y+36,14,n?'#e7eaf0':'#1e232b',null);
 }
 function drawRoadNames(g,n){
   if(HK)return hkNames2D(g,n);
   if(UK)return ukNames2D(g,n);
   const col=n?'#cfd6e2':'#20242b',bg=n?'rgba(10,12,16,.7)':'rgba(255,255,255,.85)';
-  for(let i=0;i<NX;i++)for(const y of [YS[0]-380,YS[1]-380,YS[3]-400,YS[3]+380]){g.save();g.translate(XS[i]+HWX[i]+36,y);g.rotate(PI/2);label(g,COLN[i],0,0,17,col,bg);g.restore();}
-  for(let j=0;j<NY;j++)for(const x of [-4300,-3525,-2575,-1600,-800,-300,450,1350,2330,3260,4000])label(g,RNM(j,x),x,YS[j]-HWY[j]-34,17,col,bg);
+  for(let i=0;i<NX;i++)for(const y of [YS[0]-380,YS[1]-380,YS[3]-400,YS[3]+380]){g.save();g.translate(XS[i]+HWX[i]+36,y);g.rotate(PI/2);label(g,CNM(i,y),0,0,17,col,bg);g.restore();}
+  for(let j=0;j<NY;j++)for(const x of [-11250,-10375,-9560,-8250,-7375,-6500,-6100,-5275,-4425,-3525,-2575,-1600,-800,-300,450,1350,2330,3260,4000])if(j!==1||x!==-9560)label(g,RNM(j,x),x,YS[j]-HWY[j]-34,17,col,bg);
   // MRT
   for(const [x,y] of [[XW[0]+190,YS[0]-HWY[0]-18],[XW[0]+190,YS[0]+HWY[0]+18],[XW[0]+520,YS[0]+HWY[0]+18]]){g.fillStyle='#1f6fd1';g.beginPath();g.roundRect(x-16,y-12,32,24,6);g.fill();g.fillStyle='#fff';g.font='700 15px "Barlow Condensed",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('M',x,y+1);}
-  for(const [t,x,y] of [['捷運忠孝復興站',-1880,YS[0]-150],['捷運忠孝敦化站',-1340,YS[0]+140],['捷運大安站',-2330,YS[2]-140],['捷運大安森林公園站',-3560,YS[2]-140]])label(g,t,x,y,15,'#fff','rgba(31,111,209,.9)');
+  for(const [t,x,y] of [['捷運忠孝復興站',-1880,YS[0]-150],['捷運忠孝敦化站',-1340,YS[0]+140],['捷運大安站',-2330,YS[2]-140],['捷運大安森林公園站',-3560,YS[2]-140],['捷運台北車站',-8000,YS[0]-150],['捷運善導寺站',-6200,YS[0]+140],['捷運北門站',-10060,YS[0]-150],['捷運西門站',-9800,YS[1]-150],['捷運台大醫院站',-7680,YS[1]+140],['捷運東門站',-4640,YS[2]+150],['捷運中正紀念堂站',-7120,YS[3]-150],['捷運小南門站',-9560,YS[3]-150]])label(g,t,x,y,15,'#fff','rgba(31,111,209,.9)');
   label(g,'捷運國父紀念館站',XW[0]+350,YS[0]-HWY[0]-74,15,'#fff','rgba(31,111,209,.9)');
 }
 function shade(hex,k){const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const f=x=>Math.max(0,Math.min(255,Math.round(k>0?x+(255-x)*k:x*(1+k))));return`rgb(${f(r)},${f(g)},${f(b)})`;}
@@ -2284,7 +2342,7 @@ function cityInk(g){g.lineCap='round';g.lineJoin='round';
   for(const L of LOTS)if(!L.sp)poly(L.x0,L.y0,L.x1,L.y1,'#2b2f36');else if(['park','school'].includes(L.sp))poly(L.x0,L.y0,L.x1,L.y1,'#2f4a36');
   if(HK){for(const [u,a,b] of HKM)poly(OX(u+40),OY(a),OX(u-40),OY(b),'#5a3b34');for(const l of LM)poly(OX(l.r[2]),OY(l.r[1]),OX(l.r[0]),OY(l.r[3]),['kpark','kings','kcc','tinhau'].includes(l.k)?'#2f4a36':'#46586a');for(let i=0;i<12;i++)poly(OX(UE1-(UE1-UE0)*i/12),OY(SEAV),OX(UE1-(UE1-UE0)*(i+1)/12),OY(SEAV+700),'#1d4258');}
   else if(UK){for(const m of LDM){const r=ldmRect(m),k=Math.ceil((r[3]-r[1])/400);for(let i=0;i<k;i++)poly(OX(r[2]),OY(r[1]+(r[3]-r[1])*i/k),OX(r[0]),OY(r[1]+(r[3]-r[1])*(i+1)/k),'#4a413a');}for(const r of UKGRASS){const nx=Math.ceil((r[2]-r[0])/600),ny=Math.ceil((r[3]-r[1])/600);for(let i=0;i<nx;i++)for(let j=0;j<ny;j++)poly(OX(r[2]-(r[2]-r[0])*i/nx),OY(r[1]+(r[3]-r[1])*j/ny),OX(r[2]-(r[2]-r[0])*(i+1)/nx),OY(r[1]+(r[3]-r[1])*(j+1)/ny),'#2f5a3c');}for(const l of LM)poly(OX(l.r[2]),OY(l.r[1]),OX(l.r[0]),OY(l.r[3]),l.k==='traf'?'#5a544a':'#6b5638');}
-  else{poly(100,100,800,660,'#2f4a36');poly(XS[0]+100,YS[2]+128,XS[1]-100,YS[3]-100,'#2f4a36');}
+  else{poly(100,100,800,660,'#2f4a36');poly(XD[0]+100,YS[2]+128,XD[1]-100,YS[3]-100,'#2f4a36');for(const k in TWP)for(const [t,,r] of TWP[k])if(t!=='x6'){const G_=['p228','bot','cks','guest'].includes(t),m=Math.ceil((r[2]-r[0])/300);for(let i=0;i<m;i++)poly(r[0]+(r[2]-r[0])*i/m,r[1],r[0]+(r[2]-r[0])*(i+1)/m,r[3],G_?'#2f4a36':['po','po2','cy','nth0','red','hs'].includes(t)?'#7a4436':'#4a5a6c');}poly(-9290,684,-8996,876,'#7a4436');poly(-6120,1849,-5860,2109,'#e4e6ea');for(const r of WALKS)poly(r[0]-12,r[1],r[2]+12,r[3],'#6a5a48');}
   for(const L of LANES)pl(L.p,L.w>30?60:24,'#737a84');for(const r of SHORTCUTS)pl(st(r.v,r.c,r.a,r.b),32,'#858b94');for(const r of roadSegs())pl(st(r.v,r.c,r.a,r.b),r.ring?66:r.w>60?146:84,'#aab0b9');for(const r of roadSegs())pl(st(r.v,r.c,r.a,r.b),5,'rgba(255,255,255,.75)',[40,36]);g.setLineDash([]);}
 /* ================= the big map: hold the radar ================= */
 /* outer edge of the bent street plan, in world units */
@@ -2308,6 +2366,8 @@ function mapClamp(){const B=warpBox();BM.z=cl(BM.z,BM.min*.85,BM.max);BM.x=cl(BM
 function openMap(){if(BM.on||!player||!running||$('mini').hidden)return;BM.on=1;BM.was=paused;paused=true;for(const k in keys)keys[k]=k==='steer'?0:false;BM.sel=null;BM.pt.clear();$('big').hidden=false;mapFit();mapPanel();mapDraw();$('bigX').focus({preventScroll:true});if(navigator.vibrate)try{navigator.vibrate(12);}catch(e){}}
 function closeMap(){if(!BM.on)return;BM.on=0;$('big').hidden=true;paused=BM.was;$('bigX').blur();}
 function mapDraw(){if(!BM.on||BM.raf)return;BM.raf=requestAnimationFrame(()=>{BM.raf=0;if(player)mapPaint();});}
+let SGT=null;const SIGHTS=()=>SGT||(SGT=UK?LM.filter(l=>l.n).map(l=>{const q=lrect(l.r);return[l.n,(q.x0+q.x1)/2,(q.y0+q.y1)/2,(q.x1-q.x0)*(q.y1-q.y0)];}).sort((a,b)=>b[3]-a[3]):[['中正紀念堂',-6300,1979],['台北車站',-8390,-380],['西門町',-10500,420],['總統府',-9140,780],['國父紀念館',450,390],['台北 101',1990,1810],['大安森林公園',-3525,1965],['臺北市政府',2300,390],
+  ...Object.values(TWP).flat().filter(q=>q[1]&&!['cks','sta','po','x6'].includes(q[0])).map(q=>[q[1],(q[2][0]+q[2][2])/2,(q[2][1]+q[2][3])/2]),['SOGO 百貨',-1880,590],['國泰醫院',-160,650]]);
 function mapPaint(){const c=$('bigC'),D=Math.min(2,devicePixelRatio||1),W=innerWidth,H=innerHeight,g=c.getContext('2d');if(c.width!==Math.round(W*D)||c.height!==Math.round(H*D)){c.width=Math.round(W*D);c.height=Math.round(H*D);}mapClamp();
   const z=BM.z,cx=W/2,cy=H/2-26,S=(x,y)=>[cx+(x-BM.x)*z,cy+(y-BM.y)*z],Q=o=>S(...warp(o.x,o.y)),seen=(p,m=0)=>p[0]>-m&&p[1]>-m&&p[0]<W+m&&p[1]<H+m;
   g.setTransform(D,0,0,D,0,0);g.fillStyle='#15181d';g.fillRect(0,0,W,H);g.setTransform(D*z,0,0,D*z,D*(cx-BM.x*z),D*(cy-BM.y*z));cityInk(g,z);g.setTransform(D,0,0,D,0,0);
@@ -2315,11 +2375,13 @@ function mapPaint(){const c=$('bigC'),D=Math.min(2,devicePixelRatio||1),W=innerW
   if(ZONE()){const Wt=ZONE(),q=S(...Wt.w);chaseRing(g,q[0],q[1],Wt.r*z,1);clearTimeout(BM.ct);BM.ct=setTimeout(mapDraw,CALM?1000:70);}
   const box=[],hit=(b)=>box.some(a=>b[0]<a[2]&&b[2]>a[0]&&b[1]<a[3]&&b[3]>a[1]),IT=mapItems(),me=Q(player);BM.hits=[];
   const R={chg:15,P:11,pax:10,air:12,shop:10,door:10,goal:11};for(const q of IT){q.p=Q(q);const r=R[q.k]+3;if(seen(q.p,30)){box.push([q.p[0]-r,q.p[1]-r,q.p[0]+r,q.p[1]+r]);BM.hits.push(q);}}box.push([me[0]-13,me[1]-13,me[0]+13,me[1]+13]);
+  const sight=L=>{g.textAlign='center';g.textBaseline='middle';g.font=`700 ${cl(9+z*20,10,14)}px "Noto Sans TC","PingFang TC",sans-serif`;for(const [nm,x,y] of L){const p=S(...warp(x,y));if(!seen(p,-20)||p[1]>H-92||p[1]<56)continue;const w=g.measureText(nm).width/2;for(const [ox,oy] of [[0,0],[9,0],[-9,0],[0,-6],[0,6],[9,-6],[-9,-6],[9,6],[-9,6],[0,-13],[0,13],[-20,0],[20,0],[-20,-13],[20,13]]){const X=p[0]+ox,Y=p[1]+oy,b=[X-w,Y-7.5,X+w,Y+7.5];if(hit(b))continue;box.push(b);g.lineWidth=3.6;g.lineJoin='round';g.strokeStyle='rgba(14,16,21,.92)';g.strokeText(nm,X,Y);g.fillStyle='#ffd98a';g.fillText(nm,X,Y);break;}}};if(!UK)sight(SIGHTS().slice(0,4));
   // street names, following the bend of the street
   const fs=cl(9.5+z*22,10.5,15);g.font=`700 ${fs}px "Noto Sans TC","PingFang TC",sans-serif`;g.textAlign='center';g.textBaseline='middle';const done=new Map();
-  for(const r of [...allSegs()].sort((a,b)=>(b.w||0)-(a.w||0)||(b.b-b.a)-(a.b-a.a))){const nm=UK?r.name:(r.v?COLN[XS.indexOf(r.c)]:RNM(YS.indexOf(r.c),(r.a+r.b)/2));if(!nm)continue;const tw=g.measureText(nm).width,at=t=>S(...(r.v?warp(r.c,t):warp(t,r.c)));if((r.b-r.a)*z<tw*.8)continue;
+  for(const r of [...allSegs()].sort((a,b)=>(b.w||0)-(a.w||0)||(b.b-b.a)-(a.b-a.a))){const nm=UK?r.name:(r.v?CNM(XS.indexOf(r.c),(r.a+r.b)/2):RNM(YS.indexOf(r.c),(r.a+r.b)/2));if(!nm)continue;const tw=g.measureText(nm).width,at=t=>S(...(r.v?warp(r.c,t):warp(t,r.c)));if((r.b-r.a)*z<tw*.8)continue;
     for(const f of [.5,.3,.7,.15,.85]){const t=r.a+(r.b-r.a)*f,p=at(t);if(!seen(p,-24)||p[1]>H-96||p[1]<58)continue;const L=done.get(nm)||[];if(L.some(q=>Math.hypot(q[0]-p[0],q[1]-p[1])<Math.max(260,tw*2.4)))break;const a0=at(t-60),a1=at(t+60);let a=Math.atan2(a1[1]-a0[1],a1[0]-a0[0]);if(a>PI/2+.05)a-=PI;if(a<=-PI/2+.05)a+=PI;
       const hw=Math.abs(Math.cos(a))*tw/2+Math.abs(Math.sin(a))*fs/2+3,hh=Math.abs(Math.sin(a))*tw/2+Math.abs(Math.cos(a))*fs/2+2,b=[p[0]-hw,p[1]-hh,p[0]+hw,p[1]+hh];if(hit(b))continue;box.push(b);L.push(p);done.set(nm,L);g.save();g.translate(...p);g.rotate(a);g.lineWidth=4;g.lineJoin='round';g.strokeStyle='rgba(14,16,21,.92)';g.strokeText(nm,0,0);g.fillStyle='#f3f5f8';g.fillText(nm,0,0);g.restore();break;}}
+  sight(SIGHTS().slice(UK?0:4));
   const dot=(p,r,f,st,w)=>{g.beginPath();g.arc(p[0],p[1],r,0,TAU);g.fillStyle=f;g.fill();if(st){g.strokeStyle=st;g.lineWidth=w;g.stroke();}};
   if(G.taxi&&G.taxi.fl)for(const c of G.taxi.fl.values())if(cars.includes(c))dot(Q(c),5,'#ffd21f','#fff',1.6);
   if(!ZONE()&&EVM()&&EV.W)for(const c of [EV.W.c,...EV.W.cops])(c.wild?wildBlip:copBlip)(g,...Q(c),c.wild?9:7);
@@ -3248,7 +3310,7 @@ function oops(e,w){const m=String(e&&e.message||e),at=((e&&e.stack||'').match(/:
   if(w==='draw'){T3.key=null;if(glLost()||!T3.renderer&&/context/i.test(m)){OOPS.lite=true;OOPS.lost=OOPS.lost||t;if(!T3.renderer)glFail();return;}
     if(t-OOPS.t>8000)OOPS.n=0;OOPS.t=t;OOPS.n++;if(OOPS.n>1)OOPS.lite=true;if(OOPS.n>4)glOff();}
   if(w==='step'&&++OOPS.s%4===0){const n=cars.length;cars=cars.filter(c=>c===player||c.cop||c.wild);peds=[];if(n===cars.length&&OOPS.s>40&&running){OOPS.s=0;setPause(true);}}
-  const s=`v3.18.0 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.18.0]',s,e&&e.stack);}catch(x){}
+  const s=`v3.19.0 ${MAPID}/${G?G.mode:'-'}/${w}　${m}　${at}`;if(OOPS.last===s)return;OOPS.last=s;try{console.warn('[TAXI LO v3.19.0]',s,e&&e.stack);}catch(x){}
   const b=$('oops');if(b){b.firstElementChild.textContent=s;b.hidden=false;clearTimeout(b._t);b._t=setTimeout(()=>{b.hidden=true;},12000);}}
 function glFail(){if(++OOPS.b>2)glOff();else glRenew();}
 function glOff(){if(OOPS.off)return;OOPS.off=true;$('gl').hidden=true;toast('3D 畫面開唔到，轉用俯瞰畫面','info');}
@@ -3354,9 +3416,9 @@ function build3D(){
       for(const [w2,h2] of [[16,50],[50,16]]){SP.push([bx(3,h2,w2),'#e23b3b',MX(hx+97,120,hz)]);SP.push([bx(w2,h2,3),'#e23b3b',MX(hx,120,hz+72)]);}}
   }
   for(const L of LOTS){if(L.sp)lotSpecial(L,{n,pave,grass,lane,mk,SP,SD,trees,parked,bld,MX,bx,cyl,lin});else bld(L.x0,L.y0,L.x1,L.y1,L.h,L.st,L.s,L.f||{},!L.f,L.lf);}
-  for(const [x,z,q] of VOIDS){if(q<.45)trees.push([x,z,.7+q*.5]);else if(q<.75)parked.push([x,z,q*40]);else SD.push([bx(12,5,8),'#8a7a63',MX(x,SLAB+2.5,z)],[new R.IcosahedronGeometry(5.5,0),n?'#25402c':'#4d7f3d',MX(x,SLAB+7,z)]);}
+  for(const [x,z,q] of VOIDS){if(q<.45)trees.push([x,z,.7+q*.5]);else if(q<.75&&wkSD(x,z)<-90)parked.push([x,z,q*40]);else SD.push([bx(12,5,8),'#8a7a63',MX(x,SLAB+2.5,z)],[new R.IcosahedronGeometry(5.5,0),n?'#25402c':'#4d7f3d',MX(x,SLAB+7,z)]);}
   }
-  const cc=new CG(),gs=new CG(),pi=new CG();alleys({n,lane,mk,SD,MX,bx,cyl,lin,lampH,sc,WIRE,cc,gs,pi,pl,rd,sn,rail,grass,LIT});
+  T3.alw=[];const cc=new CG(),gs=new CG(),pi=new CG();alleys({n,lane,mk,SD,MX,bx,cyl,lin,lampH,sc,WIRE,cc,gs,pi,pl,rd,sn,rail,grass,LIT});
   if(!UK){
   // beyond the ring road: pavement + a wall of city so the map has no empty edge
   {const xs=[BX0-300,...XS.flatMap((x,i)=>[x-HWX[i],x+HWX[i]]),BX1+300],zs=[RY0-56,...YS.flatMap((z,i)=>[z-HWY[i],z+HWY[i]]),RY1+56],r0=[{r:14},{r:14},{r:14},{r:14}],N0={N:0,S:0,E:0,W:0};
@@ -3368,13 +3430,13 @@ function build3D(){
   // elevated expressway over the northern ring road
   for(let x=BX0-280;x<BX1+280;x+=40)SP.push([bx(40.6,6,88),'#b5b4ae',MX(x+20,90,RY0)],[bx(40.6,.5,82),n?'#3b3e43':'#5f6164',MX(x+20,93.2,RY0)],[bx(40.6,7,2),'#c9c8c2',MX(x+20,96,RY0-43)],[bx(40.6,7,2),'#c9c8c2',MX(x+20,96,RY0+43)],[bx(40.6,6,26),'#a3a29c',MX(x+20,85,RY0)]);
   for(const X of PIERS)SP.push([cyl(5.4,5.4,78,14),'#a9a8a2',MX(X,39,RY0)],[bx(12,8,66),'#a9a8a2',MX(X,79,RY0)],[cyl(6,6,9,14),'#d9b53a',MX(X,4.5,RY0)]);
-  brownLine3D({n,S,SP,SD,MX,bx,cyl,lampH});nightAlley(-560,YS[2]+HWY[2]+30,YS[3]-HWY[3]-30,1,{SP,SD,LIT,MX,bx,cyl});
+  brownLine3D({n,S,SP,SD,MX,bx,cyl,lampH});twWest3D({n,S,SP,SD,LIT,MX,bx,cyl,lin,lampH,trees,grass,pave,curb,lane,mk,bld,PH});T3.aly.push(...T3.alw);nightAlley(-560,YS[2]+HWY[2]+30,YS[3]-HWY[3]-30,1,{SP,SD,LIT,MX,bx,cyl});
   // pocket parks where a road was removed
   for(const k of RM){const [p1,p2]=k.split('-').map(t=>t.split(',').map(Number)),a=NODES.find(x=>x.i===p1[0]&&x.j===p1[1]),b=NODES.find(x=>x.i===p2[0]&&x.j===p2[1]),v=a.x===b.x;
     const x0=a.x+(v?-a.wv:a.wv),x1=b.x-(v?-b.wv:b.wv),z0=a.y+(v?a.wh:-a.wh),z1=b.y-(v?b.wh:-b.wh);
     {const m=v?a.x:a.y,lo=v?z0:x0,hi=v?z1:x1,e0=v?x0:z0,e1=v?x1:z1,H=SHORTCUTS.filter(s=>s.v!==v&&s.c>lo&&s.c<hi);
       for(const sd of [-1,1]){const cs=H.filter(s=>Math.abs((sd<0?s.b:s.a)-m)<2).map(s=>s.c).sort((p,q)=>p-q),p0=sd<0?e0:m,p1=sd<0?m:e1;let t=lo;for(const c of [...cs,null]){const e=c==null?hi:c-SCW;if(e-t>4)addSlab(pave,curb,v?[[p0,t],[p1,t],[p1,e],[p0,e]]:[[t,p0],[e,p0],[e,p1],[t,p1]]);t=c+SCW;}}}
-    const mkt=hash(a.id*7+b.id,(G.li||0)+3)>.45;
+    if(RMF.has(k))continue;const mkt=hash(a.id*7+b.id,(G.li||0)+3)>.45;
     if(!mkt){{const lo=v?z0+24:x0+24,hi=v?z1-24:x1-24,cs=SHORTCUTS.filter(s=>s.v!==v&&s.c>lo&&s.c<hi&&(Math.abs(s.a-(v?a.x:a.y))<2||Math.abs(s.b-(v?a.x:a.y))<2)).map(s=>s.c).sort((p,q)=>p-q);let t=lo;for(const c of [...cs,null]){const e=c==null?hi:c-SCW-14;if(e-t>6)v?grass.patch(x0+24,t,x1-24,e,SLAB+.1,40):grass.patch(t,z0+24,e,z1-24,SLAB+.1,40);t=c+SCW+14;}}for(let t=.2;t<.85;t+=.1)for(const off of [-26,26]){const X=a.x+(b.x-a.x)*t+(v?off:0),Z=a.y+(b.y-a.y)*t+(v?0:off);if(roadSD(X,Z)<-9)trees.push([X,Z,1.05]);}}
     else{const L=v?z1-z0:x1-x0;for(let t=30,i=0;t<L-24;t+=27,i++)for(const o of [-24,24]){const X=v?a.x+o:x0+t,Z=v?z0+t:a.y+o;if(roadSD(X,Z)>-17)continue;const c=['#c8382f','#2f6fb0','#e0a52c','#2f8a5a','#d9dad6'][(hash(i,o+40)*5)|0];
         SD.push([bx(v?17:22,.8,v?22:17),c,MX(X,SLAB+21,Z,{rz:v?(o>0?-.12:.12):0,rx:v?0:(o>0?.12:-.12)})],[bx(v?9:18,7,v?18:9),'#b98d56',MX(X,SLAB+3.5,Z)],[bx(v?8:16,2.4,v?16:8),['#d9843b','#8dbb4a','#d6463a','#efe3c0'][(hash(i,o)*4)|0],MX(X,SLAB+8,Z)]);
@@ -3477,7 +3539,7 @@ function build3D(){
     for(const ty of ['sedan','hatch','suv','van']){const A=X.car.filter(a=>a[3]===ty);if(!A.length)continue;const t=VT[ty];inst(vehGeo({type:ty,color:'#ffffff',len:t.len,w:t.w}).body,mt(),A,(im,k,[x,z,h,,v])=>{pose(im,k,x,z,h);im.setColorAt(k,c.set((ty==='van'?['#f5f6f7','#f5f6f7','#2b2f36','#9aa3ad']:['#f1f2f4','#e8e9ec','#1d2229','#9aa3ad','#2c3a52','#5d6670','#7b2433','#10131a'])[(v*(ty==='van'?4:8))|0]).convertSRGBToLinear());},1);}}
    if(!UK){
    for(const q of roads){for(let t=q.a+75;t<q.b-20;t+=260)for(const s of [-1,1]){const X=q.v?q.c+s*(q.w+7):t,Z=q.v?t:q.c+s*(q.w+7);if(mouth(X,Z)||roadSD(X,Z)>-5||r()<.4)continue;SD.push([bx(q.v?6:11,14,q.v?11:6),'#4f7f63',MX(X,SLAB+7,Z)]);}}
-   for(const [x0,z0,v,s] of [[330,YS[0]+HWY[0]+24,0,1],[-420,YS[0]+HWY[0]+24,0,1],[1230,YS[1]-HWY[1]-24,0,-1],[XW[2]-HWX[6]-24,360,1,-1],[XW[1]+300,YS[2]+HWY[2]+24,0,1],[XW[3]+330,YS[0]-HWY[0]-24,0,-1],[-2360,YS[0]+HWY[0]+24,0,1],[-3500,YS[1]-HWY[1]-24,0,-1],[-1500,YS[1]+HWY[1]+24,0,1],[-3000,YS[2]+HWY[2]+24,0,1],[-700,YS[3]-HWY[3]-24,0,-1]]){const Q=slideClear(x0,z0,v,38,11,3);if(!Q)continue;const [x,z]=Q,A=(u,w)=>v?[x+w*s,z+u]:[x+u,z+w*s];for(const u of [-26,26]){const p=A(u,6);SP.push([cyl(.9,.9,24,6),'#8d959c',MX(p[0],12+SLAB,p[1])]);}
+   for(const [x0,z0,v,s] of [[330,YS[0]+HWY[0]+24,0,1],[-420,YS[0]+HWY[0]+24,0,1],[1230,YS[1]-HWY[1]-24,0,-1],[XW[2]-HWX[6]-24,360,1,-1],[XW[1]+300,YS[2]+HWY[2]+24,0,1],[XW[3]+330,YS[0]-HWY[0]-24,0,-1],[-2360,YS[0]+HWY[0]+24,0,1],[-3500,YS[1]-HWY[1]-24,0,-1],[-1500,YS[1]+HWY[1]+24,0,1],[-3000,YS[2]+HWY[2]+24,0,1],[-700,YS[3]-HWY[3]-24,0,-1],[-7960,YS[0]-HWY[0]-24,0,-1],[-6700,YS[0]+HWY[0]+24,0,1],[-5250,YS[1]-HWY[1]-24,0,-1],[-10008,1370,1,-1],[-7300,YS[1]+HWY[1]+24,0,1]]){const Q=slideClear(x0,z0,v,38,11,3);if(!Q)continue;const [x,z]=Q,A=(u,w)=>v?[x+w*s,z+u]:[x+u,z+w*s];for(const u of [-26,26]){const p=A(u,6);SP.push([cyl(.9,.9,24,6),'#8d959c',MX(p[0],12+SLAB,p[1])]);}
      SP.push([bx(v?20:62,1.4,v?62:20),'#3f7f8c',MX(x,25+SLAB,z)]);const p=A(0,5);SP.push([bx(v?5:40,1.2,v?40:5),'#b98d56',MX(p[0],6+SLAB,p[1])]);const w=A(0,8.5);SP.push([bx(v?.8:54,16,v?54:.8),'#9fb9c2',MX(w[0],14+SLAB,w[1])]);}}}
 
   /* ---- signal heads: one big round Shining Corner light per approach ---- */
@@ -3486,8 +3548,9 @@ function build3D(){
   if(!UK)for(const nd of NODES){
     if(nd.type==='rb'){
       const P=[];for(let k=0;k<40;k++){const a=k*TAU/40;P.push([nd.x+Math.cos(a)*(RR-24),nd.y+Math.sin(a)*(RR-24)]);}addSlab(grass,curb,P,40);
-      SP.push([cyl(17,18,4,28),'#d5d1c5',MX(nd.x,SLAB+2,nd.y)],[cyl(15.5,15.5,.6,28),'#4f8fae',MX(nd.x,SLAB+4,nd.y)],[cyl(2,3.4,30,12),'#e4dfd2',MX(nd.x,18,nd.y)],[cyl(7,2.4,3,20),'#e4dfd2',MX(nd.x,30,nd.y)]);
-      for(let k=0;k<9;k++){const a=k*TAU/9;SP.push([new R.IcosahedronGeometry(6,1),n?'#25402c':'#4d7f3d',MX(nd.x+Math.cos(a)*36,5,nd.y+Math.sin(a)*36)]);}
+      if(nd.i===4){twGate(SP,SD,LIT,MX,nd.x,nd.y,1,0,1.16);for(let k=0;k<12;k++){const a=k*TAU/12+.26;SP.push([new R.IcosahedronGeometry(3.4,1),n?'#25402c':'#4d7f3d',MX(nd.x+Math.cos(a)*50,4,nd.y+Math.sin(a)*50)]);}}
+      else SP.push([cyl(17,18,4,28),'#d5d1c5',MX(nd.x,SLAB+2,nd.y)],[cyl(15.5,15.5,.6,28),'#4f8fae',MX(nd.x,SLAB+4,nd.y)],[cyl(2,3.4,30,12),'#e4dfd2',MX(nd.x,18,nd.y)],[cyl(7,2.4,3,20),'#e4dfd2',MX(nd.x,30,nd.y)]);
+      if(nd.i!==4)for(let k=0;k<9;k++){const a=k*TAU/9;SP.push([new R.IcosahedronGeometry(6,1),n?'#25402c':'#4d7f3d',MX(nd.x+Math.cos(a)*36,5,nd.y+Math.sin(a)*36)]);}
       for(const a of AP){if(!hasApp(nd,a))continue;const q=rot({x:66,y:STOPY+6},TH[a]),nv=rot({x:0,y:1},TH[a]);SP.push([cyl(.7,.7,26,6),'#8d959c',MX(nd.x+q.x,13,nd.y+q.y)]);
         const t=tex('yield',()=>cvs(64,64,g=>{g.fillStyle='#fff';g.beginPath();g.moveTo(32,58);g.lineTo(4,8);g.lineTo(60,8);g.closePath();g.fill();g.strokeStyle='#d6332c';g.lineWidth=8;g.stroke();g.fillStyle='#d6332c';g.font='900 22px "Noto Sans TC",sans-serif';g.textAlign='center';g.fillText('讓',32,34);}),{wrap:false});
         const sg=new R.Mesh(new R.PlaneGeometry(9,9),new R.MeshStandardMaterial({map:t,transparent:true,side:R.DoubleSide,roughness:.5}));sg.position.set(nd.x+q.x+nv.x,25,nd.y+q.y+nv.y);sg.lookAt(nd.x+q.x+nv.x*9,25,nd.y+q.y+nv.y*9);S.add(sg);}
@@ -3496,7 +3559,7 @@ function build3D(){
       const P=(lx,ly)=>{const q=rot({x:lx,y:ly},TH[a]);return{x:nd.x+q.x,z:nd.y+q.y};},W=OWN(nd,a),O=OTH(nd,a),ax=W>60?44:30,py=slip(P,W+26,-O-48),pole=P(W+26,py),arm=P(ax,py),nv=rot({x:0,y:1},TH[a]);
       SP.push([cyl(1.3,1.9,66,10),'#6d757d',MX(pole.x,33,pole.z)],[cyl(.9,1.2,W+30-ax,8),'#6d757d',MX((pole.x+arm.x)/2,61,(pole.z+arm.z)/2,{look:[arm.x,61,arm.z],lx:PI/2})]);
       const [cm,tm]=mkTex(128);circ(arm.x,48,arm.z,9.5,nv.x,nv.y,tm);T3.heads.push({nd,a,cvs:cm,tx:tm,x:arm.x,z:arm.z,ped:false});
-      const bp=P(W>60?74:58,py);board(a==='N'||a==='S'?RNM(nd.j,nd.x-1).replace(/[二三四五]段/,''):COLN[nd.i],bp.x,54,bp.z,nv.x,nv.y);
+      const bp=P(W>60?74:58,py);board(a==='N'||a==='S'?RNM(nd.j,nd.x-1).replace(/[一二三四五]段/,''):COLN[nd.i],bp.x,54,bp.z,nv.x,nv.y);
       for(const sx of [-1,1]){const q=P(sx*(W+12),slip(P,sx*(W+12),O+64)),pn=rot({x:-sx,y:0},TH[a]);SP.push([cyl(.7,.8,26,8),'#6d757d',MX(q.x,13,q.z)]);
         if(sx<0){const e=mkTex(64);T3._pt=e;T3.heads.push({nd,a,cvs:e[0],tx:e[1],x:q.x,z:q.z,ped:true});}circ(q.x+pn.x*1.5,26,q.z+pn.y*1.5,4.2,pn.x,pn.y,T3._pt[1]);}}
   }
@@ -3589,7 +3652,7 @@ function build3D(){
     }
   }
   // charging posts + airport sign
-  const chgOff=[[52,0,-PI/2],[0,52,PI],[52,0,-PI/2],[-52,0,PI/2],[0,-52,0],[52,0,-PI/2],[0,-52,0]];
+  const chgOff=[[52,0,-PI/2],[0,52,PI],[52,0,-PI/2],[-52,0,PI/2],[0,-52,0],[52,0,-PI/2],[0,-52,0],[52,0,-PI/2],[52,0,-PI/2],[0,-52,0],[0,52,PI]];
   T3.bolts=[];(G&&WILD(G.mode)?[]:CHARGERS).forEach((c,ci)=>{const [ox,oz,sry]=UK?(()=>{const r=UKSEGS.find(r=>r.v?Math.abs(c.x-r.c)<r.w&&c.y>r.a&&c.y<r.b:Math.abs(c.y-r.c)<r.w&&c.x>r.a&&c.x<r.b),s=Math.sign(r.v?c.x-r.c:c.y-r.c),d=r.w+16-Math.abs(r.v?c.x-r.c:c.y-r.c);return r.v?[s*d,0,-s*PI/2]:[0,s*d,s>0?PI:0];})():chgOff[ci];
     const post=new R.Mesh(new R.BoxGeometry(9,22,7),mat(0x14532d,{roughness:.5}));
     {const q=offRoad(c.x+ox,c.y+oz,6)||[c.x+ox,c.y+oz];post.position.set(q[0],11,q[1]);}post.castShadow=true;S.add(post);
@@ -3624,6 +3687,7 @@ function build3D(){
   add(curb,NS(dc(PH({vertexColors:true}),UK?[.46,.47,.5]:tc)));
   add(grass,NS(dc(PH({map:tex('grass',grassC),vertexColors:true,specular:0}),0x8f9ab0)));
   two(lane,dc(PH({map:at,vertexColors:true}),LR),dc(wetM({map:at,vertexColors:true},.25,1,.1),LR));
+  for(const [c,m,cs] of T3.twx||[])add(c,m,cs,0,0,1);T3.twx=null;
   add(T3.dec,dc(PH({vertexColors:true,map:at,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}),[.62,.62,.62]),0,0,1);T3.dec=null;
   const pm={map:tex('paint',paintC),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2};
   {const po={polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1},cm={map:LDN?tex('pave',paveUK):tex('conc',concC),vertexColors:true,...po};two(cc,dc(PH(cm),UK?0x82878f:tc),dc(wetM(cm,.35,.9,0),UK?0x787d85:tc));if(!UK){const gm={map:tex('greenP',greenC),vertexColors:true,...po};two(gs,dc(PH(gm),[.62,.66,.68]),dc(wetM(gm,.4,.9,.05),[.62,.66,.68]));}}
@@ -3717,7 +3781,7 @@ function twBlock3D(k,B,E){const {n,pave,curb,grass,mk,lane,SP,SD,trees,bld,MX,bx
     for(let i=0;i<14;i++){const a=i*TAU/14+.2,x=cx+Math.cos(a)*iw*.425,z=cz+Math.sin(a)*ih*.39;SP.push([cyl(.6,.9,30,6),'#4a5a4c',MX(x,15,z)]);SD.push([new R.SphereGeometry(2.6,9,7),'#f4f0e0',MX(x,31.5,z)]);lampH.push([x,z]);SD.push([bx(14,.8,4),'#a9794a',MX(x+12,Y+3.6,z)],[bx(12,3.2,2),'#6d7378',MX(x+12,Y+1.6,z)]);}
     twBoard(E,'大安森林公園',"DA'AN FOREST PARK",'#1f5a34','#fff',bx0+iw*.5,14,bz0-3,0,-1,60);SP.push([bx(64,18,3),'#6d6a5e',MX(bx0+iw*.5,Y+8,bz0+1)]);}}
 /* the brown line: a track on tall columns above Fuxing South Road, two stations and one train going up and down */
-const BRX=UK?0:XS[2],BRH=112;
+const BRX=UK?0:XD[2],BRH=112;
 function brownLine3D({n,S,SP,SD,MX,bx,cyl,lampH}){const R=THREE,CC='#bdbbb3';
   for(let y=BY0-280;y<BY1+280;y+=40)SP.push([bx(30,5,40.6),CC,MX(BRX,BRH,y+20)],[bx(1.6,5,40.6),'#d3d1c9',MX(BRX-15,BRH+4,y+20)],[bx(1.6,5,40.6),'#d3d1c9',MX(BRX+15,BRH+4,y+20)],[bx(3,1.2,40.6),'#6a6761',MX(BRX-7,BRH+3,y+20)],[bx(3,1.2,40.6),'#6a6761',MX(BRX+7,BRH+3,y+20)]);
   for(const Y of PIERV)SP.push([cyl(5.4,5.4,BRH-4,14),CC,MX(BRX,(BRH-4)/2,Y)],[bx(30,7,12),CC,MX(BRX,BRH-5,Y)],[cyl(6,6,9,14),'#d9b53a',MX(BRX,4.5,Y)]);
@@ -3731,6 +3795,164 @@ function brownLine3D({n,S,SP,SD,MX,bx,cyl,lampH}){const R=THREE,CC='#bdbbb3';
 /* strings of red lanterns across a narrow street */
 function nightAlley(c,a,b,v,E){const {SD,LIT,MX,bx}=E,R=THREE;for(let t=a,i=0;t<b;t+=46,i++){SD.push([bx(v?62:.4,.4,v?.4:62),'#22252a',MX(v?c:t,60.500,v?t:c)]);for(let k=-2;k<=2;k++){const x=c+k*12,y=57-(4-k*k)*.9;SD.push([bx(.3,5,.3),'#22252a',MX(v?x:t,y+3,v?t:x)]);LIT.push([v?x:t,v?t:x,y,[1,1,1],4]);SD.push([new R.SphereGeometry(2.6,8,6).scale(1,.86,1),k%2?'#d8352b':'#e0a21f',MX(v?x:t,y,v?t:x)]);}}}
 function mrtTick(now){const g=T3.mrt;if(!g)return;const A=BY0-100,L=BY1-BY0+200,t=(now/1000*150)%(2*L+3000),up=t<L+1500,s=Math.min(L,up?t:t-L-1500),y=up?A+s:A+L-s,x=BRX+(up?7:-7),w=warp(x,y),C=T3.camera.position;g.visible=Math.hypot(w[0]-C.x,w[1]-C.z)<T3.view+250;if(!g.visible)return;g.position.set(w[0],BRH+3,w[1]);g.rotation.y=PI/2-wAng(x,y,PI/2);}
+/* ================= 中正、西門、台北車站 3D ================= */
+/* a tiled roof with swept-up corners: w along x, d along z, eaves at height 0, r = length of the ridge, g = where a gable starts (1: hipped all the way) */
+function tileRoof(w,d,h,r,up=5,g=1,S=8,M=5){const P=[],I=[],hx=t=>t<g?w/2-(w/2-r/2)*t/g:r/2,hz=t=>d/2*(1-t)+.6*t;
+  for(let f=0;f<4;f++){const o=P.length/3;for(let j=0;j<=M;j++)for(let i=0;i<=S;i++){const t=j/M,s=i/S*2-1,y=h*Math.pow(t,1.42)+up*Math.pow(Math.abs(s),5)*(1-t)*(1-t),X=hx(t),Z=hz(t),p=f===0?[s*X,y,Z]:f===1?[-s*X,y,-Z]:f===2?[X,y,-s*Z]:[-X,y,s*Z];P.push(...p);}
+    for(let j=0;j<M;j++)for(let i=0;i<S;i++){const a=o+j*(S+1)+i;I.push(a,a+1,a+S+2,a,a+S+2,a+S+1);}}
+  const q=new THREE.BufferGeometry();q.setAttribute('position',new THREE.Float32BufferAttribute(P,3));q.setIndex(I);q.computeVertexNormals();return q;}
+/* eight-sided roof, corners swept up; k0: part of the radius left at the top */
+function octRoof(r,h,up=5,k0=.03,S=6,M=6,pw=1.5){const P=[],I=[];for(let f=0;f<8;f++){const o=P.length/3,a=f*PI/4+PI/8,b=a+PI/4;for(let j=0;j<=M;j++)for(let i=0;i<=S;i++){const t=j/M,q=i/S,s=q*2-1,k=r*(1-t*(1-k0));P.push((Math.cos(b)*(1-q)+Math.cos(a)*q)*k,h*Math.pow(t,pw)+up*Math.pow(Math.abs(s),4)*(1-t)*(1-t),(Math.sin(b)*(1-q)+Math.sin(a)*q)*k);}
+    for(let j=0;j<M;j++)for(let i=0;i<S;i++){const c=o+j*(S+1)+i;I.push(c,c+1,c+S+2,c,c+S+2,c+S+1);}}
+  const q=new THREE.BufferGeometry();q.setAttribute('position',new THREE.Float32BufferAttribute(P,3));q.setIndex(I);q.computeVertexNormals();return q;}
+/* a plain pitched roof, ridge along x */
+function gableG(w,d,h){const x=w/2,z=d/2,P=[-x,0,z,x,0,z,x,h,0,-x,h,0, x,0,-z,-x,0,-z,-x,h,0,x,h,0, x,0,z,x,0,-z,x,h,0, -x,0,-z,-x,0,z,-x,h,0],q=new THREE.BufferGeometry();q.setAttribute('position',new THREE.Float32BufferAttribute(P,3));q.setIndex([0,1,2,0,2,3,4,5,6,4,6,7,8,9,10,11,12,13]);q.computeVertexNormals();return q;}
+/* one of the old city gates. v: its long side runs north and south; k 0 the northern palace style of the sixties, 1 the North Gate as it was built */
+function twGate(SP,SD,LIT,MX,x,z,v,k,s=1){const o=v?{ry:PI/2}:{},B=(a,h,c)=>({B:v?[c,h,a]:[a,h,c]}),A=(a,b)=>v?[x+b,z+a]:[x+a,z+b],Y=SLAB,p=(a,h,c,col,da,y,db)=>{const q=A(da*s,db*s);SP.push([B(a*s,h*s,c*s),col,MX(q[0],Y+y*s,q[1])]);},st=k?'#a08d78':'#b9b0a0',RF=k?'#a8412c':'#2f7a50';
+  p(66,30,40,st,0,15,0);p(69,2.4,43,k?'#8f7c68':'#d5cdbd',0,31,0);for(const e of [-1,1]){p(15,17,.8,'#1c1a18',0,9,e*20.2);const q=A(0,e*20.2*s);SP.push([new THREE.CylinderGeometry(7.5*s,7.5*s,.8*s,18,1,false,0,PI).rotateX(PI/2).rotateZ(PI/2).rotateY(v?PI/2:0),'#1c1a18',MX(q[0],Y+17.4*s,q[1])]);}
+  if(!k)for(const e of [-1,1])for(let i=-4;i<=4;i++)p(4.4,4,1.6,st,i*7.6,34,e*20);
+  if(k){p(54,26,30,'#b5533a',0,45,0);p(55,2.6,31,'#e5dac6',0,34,0);for(const e of [-1,1])for(const a of [-15,0,15])p(a?6:7,a?6:7,.8,'#2a211c',a,47,e*15.2);}
+  else{p(48,20,24,'#8d2f26',0,42,0);p(56,3.4,32,'#2f5f7a',0,53.6,0);for(const e of [-1,1])for(let i=0;i<6;i++){const q=A((-25+i*10)*s,e*14.5*s);SP.push([new THREE.CylinderGeometry(1.3*s,1.5*s,20*s,8),'#a5281f',MX(q[0],Y+42*s,q[1])]);}for(const e of [-1,1])for(let i=0;i<5;i++)p(6.4,11,.6,'#3a1c16',-20+i*10,40,e*12.3);}
+  const q=A(0,0);if(k){SP.push([tileRoof(70*s,44*s,15*s,56*s,3*s,.45,8,5),RF,MX(q[0],Y+58*s,q[1],o)]);p(58,2.2,2.4,'#c8553a',0,73.6,0);for(const e of [-1,1]){const w=A(e*30*s,0);SP.push([B(9*s,1.8*s,2*s),'#c8553a',MX(w[0],Y+75.6*s,w[1],v?{rx:-e*.42}:{rz:e*.42})]);}}
+  else{SP.push([tileRoof(76*s,50*s,10*s,60*s,5*s,1,8,4),RF,MX(q[0],Y+55*s,q[1],o)]);p(44,11,19,'#8d2f26',0,66,0);p(48,2.6,23,'#2f5f7a',0,72,0);SP.push([tileRoof(66*s,42*s,17*s,42*s,5*s,.55,8,5),RF,MX(q[0],Y+73*s,q[1],o)]);p(44,2.4,2.4,'#d8b04a',0,90.6,0);}
+  LIT.push([A(0,16*s)[0],A(0,16*s)[1],Y+(k?57:53)*s,v?[1,1,50*s]:[50*s,1,1],0],[A(0,-16*s)[0],A(0,-16*s)[1],Y+(k?57:53)*s,v?[1,1,50*s]:[50*s,1,1],0]);}
+/* fronts. A storey grid that repeats along the wall and runs once from the ground to the eaves */
+const twFront=(k,e)=>()=>cvs(512,512,(g,w,h)=>{const r=sr(k.length*37+5),R=(x,y,a,b,c)=>{g.fillStyle=c;g.fillRect(x,y,a,b);},lit=()=>r()<.42?`rgba(255,${206+(r()*30|0)},${130+(r()*50|0)},${.55+r()*.45})`:'#0c0e12';if(e)R(0,0,w,h,'#000');
+  if(k==='brick'){if(!e){R(0,0,w,h,'#9b4632');for(let i=0;i<900;i++){g.fillStyle=r()<.5?'rgba(60,18,10,.16)':'rgba(230,150,120,.12)';g.fillRect(((r()*64)|0)*8,((r()*102)|0)*5,8,4.4);}R(0,h-46,w,46,'#cfc6b4');R(0,0,w,20,'#e9e2d2');for(const y of [118,216,314,412])R(0,y,w,9,'#e9e2d2');for(const y of [66,164,262,360])R(0,y,w,5,'#e3d9c6');}
+    for(let f=0;f<5;f++)for(let i=0;i<4;i++){const x=i*128+38,y=f*98+34,b=f===4?54:62;if(!e){g.fillStyle='#efe8d8';if(f%2){g.beginPath();g.arc(x+26,y+4,33,PI,TAU);g.fill();}R(x-7,y,66,b+4,'#efe8d8');R(i*128-8,20,16,h-66,i%2?'#a85038':'#e9e2d2');}g.fillStyle=e?lit():'#262b33';if(f%2){g.beginPath();g.arc(x+26,y+5,26,PI,TAU);g.fill();}g.fillRect(x,y+4,52,b-4);if(!e){R(x+24,y-16,4,b+16,'#d9d2c2');R(x,y+26,52,3,'#d9d2c2');}}}
+  else if(k==='sta'){if(!e){R(0,0,w,h,'#b9a489');for(let i=0;i<700;i++){g.fillStyle=r()<.5?'rgba(80,60,40,.09)':'rgba(255,240,215,.09)';g.fillRect(r()*w,r()*h,14,7);}for(let i=0;i<4;i++)R(i*128,0,22,h,'#a58f74');}
+    for(let f=0;f<6;f++)for(let i=0;i<4;i++){const x=i*128+32,y=f*84+16;for(let q=0;q<2;q++){R(x+q*44,y,38,52,e?lit():'#2b3036');if(!e)R(x+q*44,y+24,38,3,'#8f7b62');}if(!e)R(i*128+22,y+60,106,10,'#a58f74');}}
+  else if(k==='tow'){if(!e){R(0,0,w,h,'#f0ddd4');for(let i=0;i<4;i++)R(i*128+100,0,28,h,'#e2c8bd');}for(let f=0;f<16;f++)for(let i=0;i<4;i++){R(i*128+8,f*32+7,86,18,e?lit():'#4a5058');if(!e)R(i*128+50,f*32+7,3,18,'#d9c0b4');}}
+  else if(k==='pal'){if(!e){R(0,0,w,h,'#5a221b');R(0,0,w,44,'#2c6a72');for(let i=0;i<16;i++)R(i*32+4,8,22,26,i%2?'#3f8f7a':'#c9a24a');R(0,44,w,12,'#d8b456');R(0,h-60,w,60,'#ded8ca');}
+    for(let i=0;i<4;i++){const x=i*128;R(x+30,96,70,h-170,e?'rgba(255,214,140,.85)':'#2b1a16');if(!e){g.strokeStyle='#a8742e';g.lineWidth=3;for(let q=0;q<4;q++)g.strokeRect(x+34+q*16,104,14,h-190);}if(!e){const c=g.createLinearGradient(x-14,0,x+14,0);c.addColorStop(0,'#7a1d17');c.addColorStop(.45,'#c8372b');c.addColorStop(1,'#7a1d17');g.fillStyle=c;g.fillRect(x-14,56,28,h-116);if(i===0)g.fillRect(w-14,56,14,h-116);}}}
+  else if(k==='marble'){if(!e){R(0,0,w,h,'#f3f2ee');for(let i=0;i<60;i++){g.strokeStyle='rgba(120,130,145,.13)';g.lineWidth=1+r()*2;let x=r()*w,y=r()*h;g.beginPath();g.moveTo(x,y);for(let q=0;q<5;q++){x+=(r()-.3)*60;y+=(r()-.5)*60;g.lineTo(x,y);}g.stroke();}g.strokeStyle='rgba(120,125,135,.3)';g.lineWidth=2;for(let y=0;y<h;y+=64){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke();}for(let x=0;x<w;x+=128){g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke();}}else{const c=g.createLinearGradient(0,h,0,0);c.addColorStop(0,'rgba(255,240,214,.62)');c.addColorStop(1,'rgba(255,240,214,.22)');g.fillStyle=c;g.fillRect(0,0,w,h);}}});
+/* neon and signs of Ximen: eight tall ones on top, sixteen wide ones below */
+const NEW_=[['電影院','#ff3b6b'],['刺青街','#36e0ff'],['卡拉OK','#ffd23a'],['珍珠奶茶','#ff8a3a'],['潮流服飾','#8a6bff'],['唱片行','#3affa0'],['扭蛋公仔','#ff5fd0'],['大雞排','#ffb03a']],NEH_=[['武昌街電影街','#ff3b6b','#1a0a12'],['西門徒步區','#36e0ff','#08141c'],['美國街','#ffd23a','#17120a'],['24H 夾娃娃機','#ff5fd0','#190a18'],['滷味・雞排','#ff8a3a','#1c0f08'],['手搖飲料','#3affa0','#08170f'],['眼鏡行','#ffffff','#17408a'],['藥妝','#ffffff','#c21f3a'],['運動鞋','#111','#ffd21f'],['美甲美睫','#ff9ad6','#1a0c16'],['漫畫王','#ffe14a','#7a1420'],['二輪戲院','#ffffff','#3a1a6a'],['蚵仔麵線','#fff3c4','#8a2a14'],['冰品','#0b3a5a','#a9e6ff'],['寫真貼紙機','#ffffff','#d43a8a'],['旅店 HOTEL','#ffe9c0','#2a1a10']];
+const neonC=()=>cvs(1024,1024,g=>{const F='"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';g.textAlign='center';g.textBaseline='middle';NEW_.forEach(([t,c],i)=>{const x=i*128;g.fillStyle='#0d0b14';g.fillRect(x,0,128,512);g.strokeStyle=c;g.lineWidth=7;g.strokeRect(x+8,8,112,496);g.shadowColor=c;g.shadowBlur=22;g.fillStyle='#fff';const m=t.match(/OK|./g),s=Math.min(96,440/m.length);g.font=`900 ${s}px ${F}`;m.forEach((q,j)=>{for(let k=0;k<2;k++){g.fillStyle=k?'#fff':c;g.fillText(q,x+64,256+(j-(m.length-1)/2)*s*1.12);}});g.shadowBlur=0;});
+  NEH_.forEach(([t,c,b],i)=>{const x=(i%4)*256,y=512+((i/4)|0)*128;g.fillStyle=b;g.fillRect(x,y,256,128);g.strokeStyle=c;g.lineWidth=5;g.strokeRect(x+6,y+6,244,116);let s=74;g.font=`900 ${s}px ${F}`;while(g.measureText(t).width>224){s-=2;g.font=`900 ${s}px ${F}`;}g.shadowColor=c;g.shadowBlur=b[1]==='1'||b[1]==='0'?18:0;g.fillStyle=c;g.fillText(t,x+128,y+68);g.shadowBlur=0;});});
+const twScreenC=()=>cvs(512,384,(g,w,h)=>{const a=g.createLinearGradient(0,0,w,h);a.addColorStop(0,'#ff2f6e');a.addColorStop(.35,'#ff9a2f');a.addColorStop(.62,'#ffe14a');a.addColorStop(1,'#29c6ff');g.fillStyle=a;g.fillRect(0,0,w,h);const r=sr(9);for(let i=0;i<26;i++){g.fillStyle=`rgba(255,255,255,${.08+r()*.2})`;g.beginPath();g.arc(r()*w,r()*h,10+r()*60,0,TAU);g.fill();}g.textAlign='center';g.textBaseline='middle';g.font='900 150px "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';g.lineWidth=18;g.strokeStyle='#1a0a24';g.strokeText('西門町',w/2,h/2-30);g.fillStyle='#fff';g.fillText('西門町',w/2,h/2-30);g.font='900 54px "Barlow Condensed",sans-serif';g.lineWidth=10;g.strokeText('XIMENDING',w/2,h/2+92);g.fillText('XIMENDING',w/2,h/2+92);g.fillStyle='rgba(0,0,0,.16)';for(let y=0;y<h;y+=4)g.fillRect(0,y,w,1.4);});
+function twWest3D(E){const {n,SP,SD,LIT,MX,bx,cyl,lin,lampH,trees,grass,pave,curb,lane,mk,bld,PH}=E,R=THREE,Y=SLAB,K={},W1=[1,1,1],all={N:1,S:1,E:1,W:1},fx=k=>K[k]||(K[k]=new CG()),
+    B=(w,h,d,c,x,y,z,o)=>SP.push([bx(w,h,d),c,MX(x,Y+y,z,o)]),C=(r0,r1,h,c,x,y,z,k=12)=>SP.push([cyl(r0,r1,h,k),c,MX(x,Y+y,z)]),G_=(g,c,x,y,z,o)=>SP.push([g,c,MX(x,Y+y,z,o)]),
+    ring=(k,x0,z0,x1,z1,y0,y1,bay,col=W1,v0=0,v1=1)=>{const f=fx(k),q=Math.max(1,Math.round((x1-x0)/bay/4))/1,d=Math.max(1,Math.round((z1-z0)/bay/4));f.wall(x0,z1,x1,z1,Y+y0,Y+y1,0,q,v0,v1,col);f.wall(x1,z1,x1,z0,Y+y0,Y+y1,0,d,v0,v1,col);f.wall(x1,z0,x0,z0,Y+y0,Y+y1,0,q,v0,v1,col);f.wall(x0,z0,x0,z1,Y+y0,Y+y1,0,d,v0,v1,col);},
+    gp=(x0,z0,x1,z1)=>grass.patch(x0,z0,x1,z1,Y+.1,40),PV=lin(n?'#a59c88':'#d9cfb8'),
+    way=(x0,z0,x1,z1,w)=>{const l=Math.hypot(x1-x0,z1-z0);pave.flat((x0+x1)/2,(z0+z1)/2,w,l,Math.atan2(z1-z0,x1-x0),Y+.24,PV);},
+    walk=(P,w)=>{const pt=[];let d=0;for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],l=Math.hypot(b[0]-a[0],b[1]-a[1]),m=Math.max(1,Math.ceil(l/16));for(let k=i>1?1:0;k<=m;k++){pt.push([a[0]+(b[0]-a[0])*k/m,a[1]+(b[1]-a[1])*k/m,d+l*k/m]);}d+=l;}(T3.alw=T3.alw||[]).push({pt,len:d,w});},
+    wood=(x0,z0,x1,z1,m,no,s0=.9,s1=.5,sd=0)=>{for(let i=0,c=0;i<m*3&&c<m;i++){const x=x0+12+hash(i+sd,31)*(x1-x0-24),z=z0+12+hash(i+sd,87)*(z1-z0-24);if(no&&no(x,z))continue;trees.push([x,z,s0+hash(i+sd,5)*s1]);c++;}},
+    stone=(t,en,bg,fg,x,z,nx,nz,w)=>{twBoard({},t,en,bg,fg,x+nx*1.8,Y+w*.2+2,z+nz*1.8,nx,nz,w);B(nx?3:w+5,w*.25+5,nz?3:w+5,'#8f8a7e',x,w*.125+1.5,z);},
+    post=(x,z)=>{SP.push([cyl(.6,.9,30,6),'#4a5a4c',MX(x,15,z)]);SD.push([new R.SphereGeometry(2.6,9,7),'#f4f0e0',MX(x,31.5,z)]);lampH.push([x,z]);},
+    mrt=(x,z,nx,nz,t)=>{const v=!!nx,b=(a,h,c,col,da,y,db)=>B(v?c:a,h,v?a:c,col,x+(v?db*nx:da),y,z+(v?da:db*nz));b(26,1.4,34,'#8f979d',0,25,-14);for(const s of [-1,1]){b(.8,23,32,'#9fb9c2',s*12.4,12,-14);for(const q of [0,-28])b(1.6,25,1.6,'#6d757d',s*12.4,12.500,q);}b(24,2,30,'#2b2f35',0,1,-14);twBoard({},t,'MRT','#1f6fd1','#fff',x+nx*2,Y+21,z+nz*2,nx,nz,24);};
+  /* ---------- 台北車站：六層高嘅大方盒，赤陶瓦單檐廡殿頂 ---------- */
+  {const x0=-8640,x1=-8060,z0=-602,z1=-236,cx=-8350,cz=(z0+z1)/2,w=x1-x0,d=z1-z0;pave.patch(-8664,-624,-8036,-132,Y+.12,26,lin(n?'#9a958a':'#cfc8b8'));B(w+26,3,d+26,'#a99f8e',cx,1.5,cz);ring('sta',x0,z0,x1,z1,30,128,16,W1,0,.99);ring('sta',x0+16,z0+16,x1-16,z1-16,2,31,16,[.75,.72,.68],0,.3);
+    B(w-2,2,d-2,n?'#3a3530':'#9a8a74',cx,29.4,cz);for(let i=0;i<=16;i++)for(const z of [z0+4,z1-4])B(7,28,7,'#a58f74',x0+4+(w-8)*i/16,15,z);for(let i=1;i<10;i++)for(const x of [x0+4,x1-4])B(7,28,7,'#a58f74',x,15,z0+4+(d-8)*i/10);
+    B(w+20,5,d+20,'#8a6a4c',cx,130,cz);B(w+34,3,d+34,'#c9b79c',cx,134,cz);const RF='#8c3d2a';G_(tileRoof(w+54,d+54,92,w-d+34,8,1,16,6),RF,cx,135,cz);B(w-d+40,6,7,'#6e2f1f',cx,228,cz);for(const s of [-1,1])B(9,15,9,'#6e2f1f',cx+s*(w-d+40)/2,231,cz);
+    twBoard({},'台北車站','TAIPEI MAIN STATION','#7a2f1e','#fff4dc',cx,Y+112,z1+2.4,0,1,150);twBoard({},'台北車站','TAIPEI MAIN STATION','#7a2f1e','#fff4dc',cx,Y+112,z0-2.4,0,-1,150);twBoard({},'台北車站','TAIPEI MAIN STATION','#7a2f1e','#fff4dc',x1+2.4,Y+112,cz,1,0,110);twBoard({},'台北車站','TAIPEI MAIN STATION','#7a2f1e','#fff4dc',x0-2.4,Y+112,cz,-1,0,110);
+    B(120,2,34,'#d8dcdf',cx,26,z1+18);for(const s of [-1,-.33,.33,1])C(1.2,1.2,25,'#8d959c',cx+s*56,13,z1+33,8);for(let i=0;i<9;i++)LIT.push([x0+34+i*64,z1+14.500,Y+130,[40,1.6,1.6],0]);
+    for(let i=0;i<9;i++){const x=x0+20+i*66;if(Math.abs(x-cx)<70)continue;B(24,4,11,'#9b9486',x,2,-172);trees.push([x,-172,.92]);}for(const x of [-8600,-8480,-8220,-8100])post(x,-150);mrt(-8580,-196,0,1,'台北車站');mrt(-8120,-196,0,1,'台北車站');walk([[x0+8,-216],[x1-8,-216]],12);walk([[x0+8,-154],[x1-8,-154]],9);walk([[cx,-218],[cx,-140]],26);}
+  /* ---------- 新光三越站前店：1993 年起嘅高樓，粉紅色花崗石 ---------- */
+  {const cx=-8276,cz=196,PK=[1,.86,.82];bld(-8346,136,-8206,256,92,4,.3,{N:1,W:1,E:1,S:1});ring('tow',cx-52,cz-44,cx+52,cz+44,90,454,26,PK,0,2);B(104,3,88,'#cfa99c',cx,455,cz);ring('tow',cx-42,cz-34,cx+42,cz+34,455,486,21,PK,0,.13);B(88,3,72,'#cfa99c',cx,487,cz);G_(new R.ConeGeometry(54,46,4,1).rotateY(PI/4).scale(1,1,.82),'#c99888',cx,511,cz);C(.8,1.6,34,'#dfe6ea',cx,548,cz,8);for(const [a,b] of [[-52,-44],[52,-44],[52,44],[-52,44]])B(8,364,8,'#e2c4b8',cx+a,272,cz+b);
+    twBoard({},'新光三越','STATION FRONT','#b5122a','#fff',cx,Y+74,134,0,-1,96);twBoard({},'新光三越','STATION FRONT','#b5122a','#fff',-8348,Y+74,cz,-1,0,80);LIT.push([cx,cz,Y+490,[80,2,66],0]);}
+  /* ---------- 國立臺灣博物館同二二八和平公園 ---------- */
+  {const cx=-8400,cz=398,WS='#d5cfc1';pave.patch(-8560,332,-7896,436,Y+.12,26,PV);gp(-8556,440,-7900,680);B(206,4,66,'#b9b2a2',cx,2,cz);ring('marble',cx-98,cz-28,cx+98,cz+28,4,50,24,[.84,.81,.74],0,.8);for(const s of [-1,1])for(let i=0;i<5;i++)for(const e of [-1,1]){B(9,24,1,'#3a4148',cx+s*(36+i*13.6),26,cz+e*28.4);B(4,42,3,WS,cx+s*(43+i*13.6),27,cz+e*28.6);}B(202,5,62,WS,cx,52,cz);B(196,5,56,WS,cx,57,cz);
+    B(66,4,20,'#b9b2a2',cx,2,cz-38);for(let i=0;i<4;i++)B(60-i*2,1.2,5,'#c9c2b3',cx,3.4-i,cz-49-i*2.6);for(let i=0;i<6;i++)C(2.5,2.9,42,'#e3ded2',cx-25+i*10,25,cz-42,12);B(62,5,16,WS,cx,48.5,cz-38);G_(gableG(20,66,15).rotateY(PI/2),WS,cx,51,cz-39);
+    C(22,23,22,WS,cx,68,cz,20);G_(new R.SphereGeometry(22,20,9,0,TAU,0,PI/2),'#4d5b55',cx,79,cz);C(3.4,4,8,WS,cx,104,cz,10);G_(new R.SphereGeometry(3.2,9,6),'#4d5b55',cx,109,cz);
+    way(-8400,440,-8400,676,14);way(-8550,560,-7906,560,12);way(-8240,446,-8240,676,10);const px=-8080,pz=600;G_(new R.CylinderGeometry(1,1,1.2,30).scale(76,1,40),'#cfc8b6',px,.5,pz);G_(new R.CylinderGeometry(1,1,1.2,30).scale(72,1,36),'#3f86a8',px,.9,pz);
+    G_(tileRoof(30,30,14,1,3,1,6,4),'#3f7a54',px,24,pz);for(const a of [-9,9])for(const b of [-9,9])C(1,1,24,'#a5281f',px+a,12,pz+b,7);B(26,1.6,26,'#d5cdbd',px,1.6,pz);
+    // the memorial: three cubes standing on their corners round a thin spire
+    const mx=-8310,mz=620;C(30,30,1.6,'#c9c4b8',mx,.8,mz,26);for(let i=0;i<3;i++){const a=i*TAU/3;G_(new R.BoxGeometry(15,15,15).rotateX(.7).rotateZ(.62),'#b9bcbc',mx+Math.cos(a)*14,12,mz+Math.sin(a)*14);}C(.7,2.6,92,'#d5d8d8',mx,46,mz,8);
+    wood(-8556,440,-7900,680,58,(x,z)=>Math.abs(x+8400)<16||Math.abs(x+8240)<14||Math.abs(z-560)<14||Math.hypot((x-px)/88,(z-pz)/52)<1||Math.hypot(x-mx,z-mz)<38||z<452);for(const [x,z] of [[-8420,520],[-8260,520],[-8420,640],[-8140,546],[-7980,546],[-8500,546]])post(x,z);stone('二二八和平公園','228 PEACE MEMORIAL PARK','#1f5a34','#fff',-7898,520,1,0,60);stone('國立臺灣博物館','NATIONAL TAIWAN MUSEUM','#5a5146','#fff',-8508,336,0,-1,58);mrt(-7912,650,1,0,'台大醫院站');
+    walk([[-8550,560],[-7910,560]],4);walk([[-8400,446],[-8400,672]],5);walk([[-8540,348],[-7920,348]],7);}
+  /* ---------- 總統府：紅磚白飾帶，中央塔樓向東，對住凱達格蘭大道 ---------- */
+  {const x0=-9246,x1=-9034,z0=542,z1=1018,cz=780,cx=(x0+x1)/2;pave.patch(-9290,496,-8996,1064,Y+.12,26,PV);ring('brick',x0,z0,x1,z1,0,98,16);B(x1-x0+7,5,z1-z0+7,'#e4dccb',cx,99,cz);B(x1-x0-4,2,z1-z0-4,n?'#33363c':'#a9a498',cx,101,cz);B(x1-x0+4,2.4,z1-z0+4,'#e4dccb',cx,20,cz);
+    for(const [a,b] of [[x1-14,z0+14],[x1-14,z1-14],[x0+14,z0+14],[x0+14,z1-14]]){ring('brick',a-19,b-19,a+19,b+19,0,116,10);B(44,4,44,'#e4dccb',a,117,b);G_(new R.ConeGeometry(28,18,4,1).rotateY(PI/4),'#5a6158',a,127.500,b);}
+    for(const b of [cz-96,cz+96]){ring('brick',x1-22,b-17,x1+5,b+17,0,110,9);B(32,3.4,39,'#e4dccb',x1-9,111,b);}
+    // central tower
+    const tx=x1-22;ring('brick',tx-29,cz-29,tx+29,cz+29,0,232,15,W1,0,2);for(const [a,b] of [[-28,-28],[28,-28],[28,28],[-28,28]])B(8,238,8,'#e9e2d2',tx+a,119,cz+b);for(const y of [104,150,196])B(63,3,63,'#e9e2d2',tx,y,cz);B(68,5,68,'#e4dccb',tx,234,cz);ring('brick',tx-22,cz-22,tx+22,cz+22,236,258,12,W1,.2,.4);B(50,4,50,'#e4dccb',tx,259,cz);G_(new R.ConeGeometry(30,16,4,1).rotateY(PI/4),'#5a6158',tx,269,cz);C(.7,1.1,34,'#dfe6ea',tx,292,cz,7);
+    B(26,30,74,'#d9cfbc',x1+14,15,cz);B(30,3,80,'#efe8d8',x1+15,31.500,cz);for(let i=0;i<6;i++)C(2,2.3,28,'#efe8d8',x1+29,15,cz-32+i*12.8,10);B(4,20,46,'#2a2320',x1+26.4,11,cz);for(let i=0;i<4;i++)LIT.push([x1+29.500,cz-24+i*16,Y+29,[1.4,1.4,7],0]);
+    for(const s of [-1,1]){grass.patch(x1+6,s>0?cz+52:z0+8,-9002,s>0?z1-8:cz-52,Y+.16,40);for(let i=0;i<5;i++)trees.push([-9010,cz+s*(74+i*38),.62]);for(let i=0;i<8;i++)B(1.6,7,22,'#8f8a7e',-8999,3.5,cz+s*(58+i*26));}
+    stone('總統府','PRESIDENTIAL OFFICE','#5a1f16','#ffe9c4',-9000,cz-44,1,0,30);
+    // gardens on the closed street behind it
+    grass.patch(-9790,740,-9310,820,Y+.12,40);for(let i=0;i<9;i++)for(const s of [-1,1])trees.push([-9770+i*54,780+s*24,.95+hash(i,s+3)*.3]);way(-9800,780,-9300,780,10);walk([[-9790,780],[-9310,780]],3.4);walk([[-9012,560],[-9012,1000]],2);}
+  /* ---------- 中正紀念堂：自由廣場牌樓、兩廳院、藍瓦八角頂主堂 ---------- */
+  {const cz=1979,BL='#2a5a9c',WH_='#f1f0ea',OR='#c97f22';gp(-6850,1688,-5800,2270);const pc=lin(n?'#a8a59c':'#e3ddcf');pave.patch(-6850,1904,-6130,2054,Y+.14,26,pc);pave.patch(-6610,1700,-6350,1904,Y+.14,26,pc);pave.patch(-6610,2054,-6350,2258,Y+.14,26,pc);
+    // wall round the gardens, open at the gate
+    const wall=(ax,az,bx_,bz)=>{const l=Math.hypot(bx_-ax,bz-az),m=Math.max(1,Math.round(l/42)),v=ax===bx_;for(let i=0;i<m;i++){const x=ax+(bx_-ax)*(i+.5)/m,z=az+(bz-az)*(i+.5)/m,q=l/m+.4;B(v?3:q,11,v?q:3,WH_,x,5.5,z);B(v?6:q,2,v?q:6,BL,x,12,z);if(i%2===0)B(v?1:7,5,v?7:1,'#3a3f46',x+(v?1.3*Math.sign(-6325-x)*-1:0),6.4,z+(v?0:1.3*Math.sign(z-cz)));}};
+    wall(-6848,1690,-6848,1874);wall(-6848,2084,-6848,2268);wall(-6848,1690,-6530,1690);wall(-6430,1690,-5802,1690);wall(-6848,2268,-6530,2268);wall(-6430,2268,-5802,2268);wall(-5802,1690,-5802,1940);wall(-5802,2018,-5802,2268);
+    // gate with five arches
+    {const x=-6838,cs=[-82,-54,-20,20,54,82],H=[40,46,56,46,40],T=[52,60,74,60,52];for(const [i,a] of cs.entries()){B(9,i===2||i===3?58:i===1||i===4?48:42,8,WH_,x,(i===2||i===3?58:i===1||i===4?48:42)/2,cz+a);B(13,4,12,'#d9d6cc',x,2,cz+a);}for(let i=0;i<5;i++){const a=(cs[i]+cs[i+1])/2,l=cs[i+1]-cs[i];B(7,T[i]-H[i]+2,l-5,WH_,x,(T[i]+H[i])/2-4,cz+a);G_(tileRoof(l+9,24,12,l-6,3,.5,8,4),BL,x,T[i]-3,cz+a,{ry:PI/2});B(3,2,l-4,'#dfe3ea',x,T[i]+9.6,cz+a);}
+      twBoard({},'自由廣場','LIBERTY SQUARE','#f1f0ea','#1d2b44',x-4,Y+58,cz,-1,0,36);twBoard({},'自由廣場','LIBERTY SQUARE','#f1f0ea','#1d2b44',x+4,Y+58,cz,1,0,36);for(const a of [-68,-37,0,37,68])LIT.push([x,cz+a,Y+38,[2,1,16],0]);}
+    // theatre to the south, concert hall to the north
+    for(const s of [-1,1]){const X=-6480,Z=cz+s*189,w=196,d=112;for(let i=0;i<3;i++)B(w+34-i*8,4,d+30-i*8,'#dedacf',X,2+i*4,Z);for(let i=0;i<6;i++)B(76,1.9,5,'#e6e2d7',X,1.2+i*1.9,Z-s*(d/2+30-i*4.4));ring('pal',X-w/2,Z-d/2,X+w/2,Z+d/2,12,66,12);for(let i=0;i<=8;i++)for(const e of [-1,1])C(2.6,2.8,50,'#b3241c',X-w/2-7+(w+14)*i/8,37,Z+e*(d/2+8),10);for(let i=1;i<5;i++)for(const e of [-1,1])C(2.6,2.8,50,'#b3241c',X+e*(w/2+7),37,Z-d/2-8+(d+16)*i/5,10);
+      B(w+18,6,d+20,'#2c6a72',X,64,Z);G_(tileRoof(w+52,d+52,20,w+4,8,1,14,4),OR,X,68,Z);ring('pal',X-w/2+12,Z-d/2+12,X+w/2-12,Z+d/2-12,78,96,12,W1,.62,1);B(w-10,4,d-10,'#2c6a72',X,97,Z);G_(s>0?tileRoof(w+30,d+32,50,w-88,8,1,14,6):tileRoof(w+30,d+32,50,w-50,8,.52,14,6),OR,X,99,Z);B(s>0?w-84:w-46,5,5,'#a8641a',X,149,Z);for(const e of [-1,1])B(5,11,6,'#a8641a',X+e*(s>0?w-88:w-50)/2,152,Z);for(let i=0;i<5;i++)LIT.push([X-80+i*40,Z-s*(d/2+10),Y+61,[20,1.4,1.4],0]);
+      twBoard({},s>0?'國家戲劇院':'國家音樂廳',s>0?'NATIONAL THEATER':'NATIONAL CONCERT HALL','#7a1d17','#ffe2a0',X,Y+74,Z-s*(d/2+21),0,-s,64);stone(s>0?'國家戲劇院':'國家音樂廳',s>0?'NATIONAL THEATER':'NATIONAL CONCERT HALL','#7a1d17','#ffe2a0',X-140,cz+s*287,0,s,54);
+      walk([[X-90,Z-s*(d/2+42)],[X+90,Z-s*(d/2+42)]],8);}
+    // the hall: three white terraces, a long stair, marble walls, a double blue roof of eight sides
+    const hx=-5990;for(let i=0;i<3;i++){const q=262-i*24;B(q,11,q,i%2?'#e9e7df':WH_,hx,5.5+i*11,cz);for(const e of [-1,1]){B(q+2,2.6,2,'#dcd9cf',hx,12.6+i*11,cz+e*q/2);B(2,2.6,q+2,'#dcd9cf',hx+e*q/2,12.6+i*11,cz);}}
+    for(let i=0;i<16;i++)B(5.2,(i+1)*2.05,58,'#dcd9cf',hx-196+i*5.3,(i+1)*1.025,cz);for(const e of [-1,1])for(let i=0;i<4;i++)B(22,(i+1)*8.6,5,WH_,hx-186+i*21.500,(i+1)*4.3,cz+e*32);
+    ring('marble',hx-76,cz-76,hx+76,cz+76,33,122,38);for(const [a,b] of [[-1,-1],[1,-1],[1,1],[-1,1]])B(20,92,20,WH_,hx+a*70,79,cz+b*70);B(2,58,34,'#5a3b22',hx-76.6,62,cz);G_(new R.CylinderGeometry(17,17,2,20,1,false,0,PI).rotateZ(PI/2),'#5a3b22',hx-76.6,91,cz);B(3,66,2.6,'#d9b23a',hx-77,66,cz-19);B(3,66,2.6,'#d9b23a',hx-77,66,cz+19);
+    B(166,6,166,'#d8b456',hx,124,cz);G_(octRoof(128,34,10,.62,8,5,1.25),BL,hx,126,cz);G_(new R.CylinderGeometry(76,78,26,8,1).rotateY(0),WH_,hx,166,cz);for(let i=0;i<8;i++){const a=i*PI/4;B(2,13,28,'#2b3a4e',hx+Math.cos(a)*71.6,166,cz+Math.sin(a)*71.6,{ry:-a});}G_(octRoof(102,80,10,.05,8,8,1.55),BL,hx,177,cz);C(7,9,6,'#d9b23a',hx,258,cz,12);G_(new R.SphereGeometry(6.6,12,9),'#e3bd3f',hx,266,cz);C(.6,2.6,16,'#e3bd3f',hx,279,cz,8);
+    for(let i=0;i<8;i++){const a=i*PI/4+PI/8;LIT.push([hx+Math.cos(a)*74,cz+Math.sin(a)*74,Y+153,[4,1.4,4],0]);}for(const e of [-1,1])for(let i=0;i<6;i++)LIT.push([hx-190+i*17,cz+e*36,Y+6+i*5.4,[2,2,2],0]);
+    // gardens, two ponds, lamps along the avenue
+    for(const [a,b] of [[-6240,1770],[-6240,2190]]){G_(new R.CylinderGeometry(1,1,1.2,26).scale(66,1,36),'#cfc8b6',a,.5,b);G_(new R.CylinderGeometry(1,1,1.2,26).scale(62,1,32),'#3f86a8',a,.9,b);B(8,2,78,'#b9b2a2',a+24,3.4,b);}
+    const no=(x,z)=>Math.abs(z-cz)<88&&x<-5850||x>-6630&&x<-6330||Math.hypot(x-hx,z-cz)<196&&Math.abs(x-hx)<150&&Math.abs(z-cz)<150||Math.hypot((x+6240)/78,(Math.abs(z-cz)-210)/48)<1;wood(-6846,1696,-5806,2262,112,no,.85,.55);
+    for(let i=0;i<11;i++)for(const e of [-1,1]){const x=-6800+i*60;if(i%2)post(x,cz+e*70);else B(30,4.6,7,n?'#25402c':'#4d7f3d',x,2.3,cz+e*66);}walk([[-6820,cz],[-6190,cz]],52);walk([[-6800,cz-60],[-6160,cz-60]],8);walk([[-6800,cz+60],[-6160,cz+60]],8);
+    stone('國立中正紀念堂','CHIANG KAI-SHEK MEMORIAL HALL','#20406e','#fff',-6853,2148,-1,0,66);stone('中正紀念堂','CKS MEMORIAL HALL','#20406e','#fff',-5798,1890,1,0,54);}
+  /* ---------- 臺大醫院、臺北賓館、國家圖書館 ---------- */
+  bld(-7396,138,-7054,226,250,0,.12,all);bld(-7300,232,-7054,296,150,0,.2,all,1);twBoard({},'臺大醫院','NTU HOSPITAL','#1d5a44','#fff',-7050,Y+128,264,1,0,58);twBoard({},'臺大醫院','NTU HOSPITAL','#1d5a44','#fff',-7225,Y+206,136,0,-1,110);
+  {const cx=-7355,cz=440,SL='#56504c';ring('brick',cx-196,cz-28,cx+196,cz+32,0,60,16,W1,0,.6);G_(tileRoof(404,72,26,350,0,1,10,3),SL,cx,60,cz+2);for(const s of [-1,1]){ring('brick',cx+s*170-28,cz-40,cx+s*170+28,cz+36,0,66,14,W1,0,.6);G_(tileRoof(66,88,30,6,0,1,6,3),SL,cx+s*170,66,cz-2);}ring('brick',cx-40,cz-44,cx+40,cz+36,0,76,16,W1,0,.8);B(84,4,84,'#e4dccb',cx,77,cz-4);G_(gableG(80,84,24).rotateY(PI/2),SL,cx,79,cz-4);
+    B(52,3,20,'#e4dccb',cx,31,cz-53);for(let i=0;i<4;i++)C(2.2,2.5,29,'#efe8d8',cx-21+i*14,15,cz-60,10);stone('臺大醫院舊館','NTU HOSPITAL, WEST SITE','#5a1f16','#ffe9c4',cx+110,384,0,-1,50);for(let i=0;i<8;i++)if(Math.abs(i-3.5)>1)trees.push([cx-180+i*51,389,.62]);}
+  {gp(-7704,532,-7300,684);const cx=-7500,cz=604;B(108,4,64,'#b9b2a2',cx,2,cz);ring('marble',cx-50,cz-26,cx+50,cz+26,4,44,20,[.86,.79,.66],0,.7);for(const s of [-1,1])for(let i=-4;i<=4;i++){B(6,14,1,'#2f353c',cx+i*11,14,cz+s*26.4);B(6,13,1,'#2f353c',cx+i*11,33,cz+s*26.4);}B(106,3,58,'#efe8d8',cx,45,cz);G_(tileRoof(104,56,24,74,0,.7,8,4),'#59636c',cx,46,cz);for(const s of [-1,1]){C(9,9,50,'#dccdb0',cx+s*46,25,cz+20,14);G_(new R.ConeGeometry(12,20,14),'#59636c',cx+s*46,62,cz+20);}
+    wood(-7704,532,-7300,684,26,(x,z)=>Math.abs(x-cx)<78&&z>560,.8,.5,40);for(let i=0;i<10;i++){B(40,11,3,'#cfc6b4',-7682+i*40.4,5.5,682);B(41,2,5,'#a99f8e',-7682+i*40.4,11.6,682);}stone('臺北賓館','TAIPEI GUEST HOUSE','#4a4032','#fff',-7340,688,0,1,40);}
+  {const cx=-7168,cz=1940;pave.patch(-7290,1800,-7046,2080,Y+.12,26,PV);B(196,86,196,n?'#8f9296':'#e6e3da',cx-20,43,cz);for(let i=0;i<8;i++){B(1.4,66,11,'#2b3440',cx+78.600,46,cz-84+i*24);B(8,86,5,'#cfc9bb',cx+80,43,cz-96+i*24);}B(206,6,206,'#cfc9bb',cx-20,88,cz);B(130,24,130,n?'#85888c':'#dcd8cd',cx-26,102,cz);for(let i=0;i<8;i++)B(4,1.6*(8-i),86,'#d5cfc1',cx+88+i*4,.8*(8-i),cz);B(30,3,92,'#cfc9bb',cx+94,40,cz);for(const s of [-1,-.33,.33,1])C(2.2,2.2,38,'#e6e3da',cx+106,20,cz+s*42,10);
+    stone('國家圖書館','NATIONAL CENTRAL LIBRARY','#3a4a5c','#fff',-7048,1836,1,0,48);for(let i=0;i<6;i++)if(i!==2&&i!==3)trees.push([-7056,1862+i*38,.8]);}
+  /* ---------- 行政院、監察院、立法院 ---------- */
+  {pave.patch(-6854,-334,-6556,-124,Y+.12,26,PV);const cx=-6700,TN=[.86,.68,.54];ring('sta',cx-130,-318,cx+130,-248,0,84,16,TN,0,.8);B(266,5,76,'#a9876a',cx,85,-283);ring('sta',cx-36,-322,cx+36,-236,0,100,18,TN,0,.95);B(78,4,92,'#a9876a',cx,101,-279);B(60,3,20,'#c9ab8c',cx,28,-226);for(const s of [-1,-.33,.33,1])B(4,27,4,'#a9876a',cx+s*26,14,-219);for(const s of [-1,1]){grass.patch(s<0?-6846:cx+34,-216,s<0?cx-34:-6562,-134,Y+.16,40);for(let i=0;i<4;i++)trees.push([cx+s*(52+i*26),-150,.85]);}stone('行政院','EXECUTIVE YUAN','#5a3a22','#fff',cx+70,-128,0,1,40);}
+  {const SL='#5c7a6a',a=-6822,b=160;ring('brick',-6806,132,-6606,184,0,62,14,W1,0,.6);B(206,4,58,'#e4dccb',-6706,63,158);ring('brick',-6848,176,-6798,258,0,62,14,W1,0,.6);B(56,4,88,'#e4dccb',-6823,63,217);C(29,29,70,'#a84f3a',a,35,b,22);for(const y of [14,34,54,69])C(29.8,29.8,2.6,'#e9e2d2',a,y,b,22);for(let i=0;i<12;i++){const q=i*TAU/12;for(const y of [24,44])B(1.4,13,6,'#262b33',a+Math.cos(q)*28.8,y,b+Math.sin(q)*28.8,{ry:-q});}G_(new R.SphereGeometry(27,20,10,0,TAU,0,PI/2).scale(1,1.12,1),SL,a,71,b);C(4,5,8,'#e4dccb',a,104,b,10);G_(new R.ConeGeometry(4.4,9,10),SL,a,112,b);
+    for(const x of [-6700,-6640]){C(9,9,20,'#e4dccb',x,75,158,14);G_(new R.SphereGeometry(10,14,7,0,TAU,0,PI/2),SL,x,85,158);}stone('監察院','CONTROL YUAN','#5a1f16','#ffe9c4',-6720,126,0,-1,36);}
+  bld(-6848,276,-6640,392,78,0,.34,all,1);bld(-6632,276,-6562,392,118,3,.2,all,1);B(22,3,60,'#cfc9bb',-6846,30,334);for(const s of [-1,1])B(3,29,3,'#cfc9bb',-6854,15,334+s*26);stone('立法院','LEGISLATIVE YUAN','#3a4a5c','#fff',-6852,300,-1,0,30);
+  /* ---------- 華山1914：紅磚酒廠同煙囱 ---------- */
+  {gp(-5604,-424,-5150,-124);const BR=[.92,.86,.8];for(const [x,z,w,d,h] of [[-5505,-366,150,66,34],[-5305,-366,190,66,40],[-5526,-236,110,120,36],[-5388,-236,86,110,30]]){ring('brick',x-w/2,z-d/2,x+w/2,z+d/2,0,h,15,BR,0,.4);G_(w>d?gableG(w+8,d+8,18):gableG(d+8,w+8,20).rotateY(PI/2),n?'#4a4d50':'#7d8480',x,h,z);}C(5.4,8.4,130,'#8f4634',-5440,65,-300,16);for(const y of [96,112,128])C(6.9-(y-96)*.02,6.9-(y-96)*.02,2,'#e4dccb',-5440,y,-300,16);
+    way(-5330,-180,-5160,-180,14);way(-5600,-160,-5160,-160,14);way(-5250,-330,-5250,-130,12);wood(-5330,-320,-5156,-132,16,(x,z)=>Math.abs(z+170)<22||Math.abs(x+5250)<14,.95,.5,9);stone('華山1914','HUASHAN CREATIVE PARK','#26282c','#ffd21f',-5230,-126,0,1,50);walk([[-5596,-160],[-5164,-160]],5);walk([[-5250,-320],[-5250,-140]],4);for(const [x,z] of [[-5560,-146],[-5440,-146],[-5320,-146],[-5200,-146]])post(x,z);}
+  bld(-6846,2472,-6610,2632,150,1,.4,{N:1,W:1});twBoard({},'南門市場','NANMEN MARKET','#8a1f1a','#fff',-6849,Y+104,2552,-1,0,84);twBoard({},'南門市場','NANMEN MARKET','#8a1f1a','#fff',-6728,Y+104,2469,0,-1,90);
+  bld(-8796,1692,-8620,1760,104,3,.5,all,1);bld(-8796,1770,-8730,1844,86,3,.2,all,1);stone('北一女中','TAIPEI FIRST GIRLS HIGH','#1f5a34','#fff',-8802,1880,-1,0,40);for(let i=0;i<4;i++)trees.push([-8700+i*30,1816,.95]);
+  bld(-9474,196,-9336,344,84,1,.3,all,1);for(let i=0;i<5;i++)B(2,56,14,'#3b2f28',-9475,34,222+i*24);for(let i=0;i<6;i++)B(6,78,5,'#d5c3a0',-9477,39,210+i*24);stone('中山堂','ZHONGSHAN HALL','#5a4632','#fff',-9482,352,-1,0,32);
+  /* ---------- 北門、南門、小南門 ---------- */
+  pave.patch(-9776,124,-9556,300,Y+.12,26,PV);twGate(SP,SD,LIT,MX,-9666,206,0,1,1.12);for(const [a,b] of [[-9766,-9718],[-9614,-9566]])grass.patch(a,150,b,290,Y+.18,40);for(const [x,z] of [[-9744,170],[-9744,270],[-9588,170],[-9588,270]]){trees.push([x,z,.8]);}for(const x of [-9712,-9620])post(x,282);stone('北門','BEIMEN  CHENGEN GATE','#8a2f1e','#fff',-9742,128,0,-1,36);walk([[-9760,140],[-9572,140]],6);walk([[-9760,270],[-9572,270]],5);
+  for(const [x,z,t,en] of [[-7968,2210,'南門','LIZHENG GATE'],[-9292,2210,'小南門','CHONGXI GATE']]){grass.patch(x-70,2152,x+70,2272,Y+.12,40);C(50,52,1.4,'#cfc8b6',x,.7,z,30);twGate(SP,SD,LIT,MX,x,z,0,0,.86);for(const [a,b] of [[-58,-46],[58,-46],[-58,46],[58,46]])trees.push([x+a,z+b,.7]);stone(t,en,'#2f5f45','#fff',x-44,2274,0,1,30);}
+  /* ---------- 臺北植物園：荷花池同椰林 ---------- */
+  {const x0=-9772,z0=2470,x1=-9000,z1=3306,px=-9340,pz=2790;gp(x0,z0,x1,z1);const O=[];for(let i=0;i<=26;i++){const a=i*TAU/26;O.push([px+Math.cos(a)*230,pz+Math.sin(a)*140]);}for(let i=1;i<O.length;i++)way(O[i-1][0],O[i-1][1],O[i][0],O[i][1],12);way(-9340,2474,-9340,2650,13);way(-9340,2930,-9340,3300,13);way(-9766,3080,-9006,3080,13);way(-9110,2790,-9004,2790,13);
+    G_(new R.CylinderGeometry(1,1,1.2,34).scale(170,1,92),'#b9b2a2',px,.5,pz);G_(new R.CylinderGeometry(1,1,1.2,34).scale(165,1,88),n?'#1f4152':'#3d7f86',px,.9,pz);for(let i=0;i<150;i++){const a=hash(i,3)*TAU,q=Math.sqrt(hash(i,7))*.92,x=px+Math.cos(a)*150*q,z=pz+Math.sin(a)*78*q;SD.push([cyl(4.6+hash(i,2)*2,2,1.4,7),n?'#2c5236':'#5a9a4e',MX(x,Y+3.4+hash(i,9)*2.4,z)]);if(i%4===0)SD.push([new R.SphereGeometry(1.9,6,5),'#f0a9c4',MX(x+3,Y+8.500,z)]);}
+    G_(tileRoof(34,34,15,1,3,1,6,4),'#3f7a54',px-150,24,pz-116);for(const a of [-10,10])for(const b of [-10,10])C(1.1,1.1,24,'#a5281f',px-150+a,12,pz-116+b,7);
+    wood(x0,z0,x1,z1,150,(x,z)=>Math.hypot((x-px)/178,(z-pz)/100)<1||O.some(q=>Math.hypot(q[0]-x,q[1]-z)<14)||Math.abs(x-px)<15&&(z<2660||z>2920)||Math.abs(z-3080)<14||x>px+216&&Math.abs(z-pz)<14||Math.hypot(x-px+150,z-pz+116)<30,.95,.6,3);for(let i=0;i<10;i++){const a=i*TAU/10+.3;post(px+Math.cos(a)*246,pz+Math.sin(a)*154);}
+    stone('臺北植物園','TAIPEI BOTANICAL GARDEN','#1f5a34','#fff',-8998,2740,1,0,60);stone('臺北植物園','TAIPEI BOTANICAL GARDEN','#1f5a34','#fff',-9270,2468,0,-1,60);walk(O,4);walk([[-9760,3080],[-9010,3080]],4);}
+  /* ---------- 西門紅樓：1908 年嘅八角樓，後面十字樓 ---------- */
+  {const cx=-10112,cz=948,BR='#a3452f';pave.patch(-10236,876,-10024,1160,Y+.12,26,lin(n?'#9a8f82':'#cfc0ab'));const oct=(r,h,y,c,k=8)=>G_(new R.CylinderGeometry(r,r,h,k,1),c,cx,y,cz);oct(54,60,30,BR);for(const [y,h,r] of [[2,5,56],[17,2,54.8],[31,3.4,56],[46,2,54.8],[60,4.4,57]])oct(r,h,y,'#efe6d4');for(let i=0;i<8;i++){const a=i*PI/4,X=cx+Math.cos(a)*50.4,Z=cz+Math.sin(a)*50.4;for(const y of [16,45])for(const s of [-1,0,1])B(1.4,s?15:19,s?7:8.500,'#26221f',X-Math.sin(a)*s*13.5,y+(s?0:.8),Z+Math.cos(a)*s*13.5,{ry:-a});const b=a+PI/8;B(5,60,5,'#efe6d4',cx+Math.cos(b)*53.6,30,cz+Math.sin(b)*53.6,{ry:-b});}
+    G_(octRoof(60,22,0,.16,2,3,1),n?'#3a3d42':'#565a60',cx,62,cz);C(8,9,9,'#efe6d4',cx,86,cz,8);G_(octRoof(12,8,0,.03,2,2,1),n?'#3a3d42':'#565a60',cx,90,cz);
+    for(const [x,z,w,d] of [[cx,1078,54,132],[cx,1078,150,46]]){ring('brick',x-w/2,z-d/2,x+w/2,z+d/2,0,34,14,W1,0,.4);G_(w>d?gableG(w+6,d+6,20):gableG(d+6,w+6,22).rotateY(PI/2),n?'#3a3d42':'#565a60',x,34,z);}
+    twBoard({},'西門紅樓','THE RED HOUSE','#7a1f16','#ffe9c4',cx,Y+52.500,cz-56,0,-1,44);stone('西門紅樓','THE RED HOUSE','#7a1f16','#ffe9c4',-10190,882,0,-1,42);for(const [x,z] of [[-10200,930],[-10200,1010],[-10040,1010],[-10200,1130],[-10040,1130]])post(x,z);for(const [x,z] of [[-10218,960],[-10218,1060],[-10034,1070]])trees.push([x,z,.8]);walk([[-10226,892],[-10034,892]],7);walk([[-10212,890],[-10212,1150]],6);for(let i=0;i<8;i++)LIT.push([cx+Math.cos(i*PI/4)*53,cz+Math.sin(i*PI/4)*53,Y+33.500,[3,1.4,3],0]);
+    }
+  /* ---------- 西門町徒步區：漢中街、峨眉街、六號出口廣場 ---------- */
+  {const BK=lin(n?'#8f8478':'#cdbfae'),RB=lin(n?'#a0594a':'#c4705c'),NE=fx('neon');
+    for(const r of WALKS){const v=r[3]-r[1]>r[2]-r[0],c=v?(r[0]+r[2])/2:(r[1]+r[3])/2,a=v?r[1]:r[0],b=v?r[3]:r[2];for(let t=a;t<b;t+=26){const e=Math.min(b,t+26);mk.flat(v?c:(t+e)/2,v?(t+e)/2:c,34,e-t+.2,v?PI/2:0,Y+.14,BK);}for(const o of [-15,15])mk.flat(v?c+o:(a+b)/2,v?(a+b)/2:c+o,1.6,b-a,v?PI/2:0,Y+.18,RB);
+      for(let t=a+20;t<b-10;t+=44)mk.flat(v?c:t,v?t:c,1.4,30,v?0:PI/2,Y+.18,RB);walk([v?[c,a+6]:[a+6,c],v?[c,b-6]:[b-6,c]],13);walk([v?[c+8,a+6]:[a+6,c+8],v?[c+8,b-6]:[b-6,c+8]],5);
+      // bollards at the mouths, strings of lamps above
+      for(const e of [a+2,b-2])for(let k=-2;k<=2;k++){const x=v?c+k*7:e,z=v?e:c+k*7;if(roadSD(x,z)<-2)SP.push([cyl(1,1.2,7,8),'#d9b23a',MX(x,Y+3.5,z)]);}
+      for(let t=a+48,i=0;t<b-40;t+=54,i++){SD.push([bx(v?46:.4,.4,v?.4:46),'#22252a',MX(v?c:t,Y+58,v?t:c)]);for(let k=-2;k<=2;k++)LIT.push([v?c+k*9:t,v?t:c+k*9,Y+55.500+Math.abs(k)*.7,[1,1,1],k%2?3:1]);if(i%2===0)lampH.push([v?c:t,v?t:c]);}}
+    // signs on the houses along these streets, on the square, on Zhonghua, Xining, Wuchang and Chengdu Road
+    const tall=(x,z,nx,nz,y,h,i)=>{const w=h*.27,X=x+nx*w,Z=z+nz*w,u=(i%8)/8;NE.wall(x,z,X,Z,Y+y,Y+y+h,u,u+.125,.5,1,W1);NE.wall(X,Z,x,z,Y+y,Y+y+h,u,u+.125,.5,1,W1);B(nx?w:1.6,1.4,nz?w:1.6,'#2b2d33',x+nx*w/2,y-.7,z+nz*w/2);},
+      wide=(ax,az,bx_,bz,y,h,i)=>{const u=(i%4)/4,v=.375-((i%16)/4|0)*.125;NE.wall(ax,az,bx_,bz,Y+y,Y+y+h,u,u+.25,v,v+.125,W1);};let q=3;
+    for(const L of LOTS){if(L.sp||L.x0<-10760||L.x1>-10016||L.y0<120||L.y1>690)continue;const cx=(L.x0+L.x1)/2,cy=(L.y0+L.y1)/2,w=L.x1-L.x0,d=L.y1-L.y0,F={S:[L.x0,L.y1,L.x1,L.y1,0,1],N:[L.x1,L.y0,L.x0,L.y0,0,-1],E:[L.x1,L.y1,L.x1,L.y0,1,0],W:[L.x0,L.y0,L.x0,L.y1,-1,0]};
+      for(const k in F){const [ax,az,bx_,bz,nx,nz]=F[k],l=Math.hypot(bx_-ax,bz-az);if(l<24)continue;const mx=(ax+bx_)/2,mz=(az+bz)/2,g=wkSD(mx+nx*22,mz+nz*22)>-16||Math.max(laneSD(mx+nx*16,mz+nz*16),scSD(mx+nx*16,mz+nz*16))>-14||L.f&&L.f[k];if(!g)continue;q++;const top=Math.min(L.h-6,150);
+        const hh=Math.min(17,l*.4),W=hh*2,cq=Math.min(.5,W/l/2),y=37;if(top>58)wide(ax+(bx_-ax)*(.5-cq)+nx*1.4,az+(bz-az)*(.5-cq)+nz*1.4,ax+(bx_-ax)*(.5+cq)+nx*1.4,az+(bz-az)*(.5+cq)+nz*1.4,y,hh,(hash(q,41)*16)|0);
+        if(top>70){const h=Math.min(46,top-60),t=.12+.2*hash(q,3);tall(ax+(bx_-ax)*t+nx,az+(bz-az)*t+nz,nx,nz,y+hh+3,h,(hash(q,17)*8)|0);if(l>62)tall(ax+(bx_-ax)*(1-t)+nx,az+(bz-az)*(1-t)+nz,nx,nz,y+hh+8,h*.86,(hash(q,29)*8)|0);}}}
+    // the square at exit six
+    pave.patch(-10214,528,-10024,684,Y+.12,26,lin(n?'#8f8a82':'#c9c2b4'));bld(-10092,536,-10030,676,176,2,.2,{S:1,E:1,W:1,N:1});['#e0403a','#ee8a2e','#f2cf3a','#3da35a','#3a78c8','#7a4fb0'].forEach((c,i)=>mk.flat(-10156,642+i*6,6,100,0,Y+.2,lin(n?c:c)));
+    const LD=fx('led');LD.wall(-10094.4,552,-10094.4,660,Y+56,Y+130,0,1,0,1,W1);B(2.4,80,114,'#15171b',-10092.4,93,606);LD.wall(-10086,678.6,-10036,678.6,Y+60,Y+96,0,1,0,1,W1);B(54,40,2.4,'#15171b',-10061,78,676.6);
+    mrt(-10140,560,-1,0,'西門站 6');for(const [x,z] of [[-10204,540],[-10204,628],[-10104,628]])post(x,z);for(const [x,z] of [[-10180,540],[-10112,620]])trees.push([x,z,.75]);walk([[-10208,560],[-10208,680]],6);walk([[-10206,612],[-10100,612]],12);walk([[-10204,560],[-10120,600]],10);
+    // an arch over each mouth
+    for(const [x,z,v] of [[-10240,712,0],[-10774,500,1],[-10004,500,1]]){for(const s of [-1,1])B(2.4,46,2.4,'#5a2f6a',x+(v?0:s*24),23,z+(v?s*24:0));B(v?2.4:50,12,v?50:2.4,'#1a1024',x,48,z);if(v){NE.wall(x-1.6,z-20,x-1.6,z+20,Y+42.500,Y+53.500,.25,.5,.375,.5,W1);NE.wall(x+1.6,z+20,x+1.6,z-20,Y+42.500,Y+53.500,.25,.5,.375,.5,W1);}else{NE.wall(x-20,z+1.6,x+20,z+1.6,Y+42.500,Y+53.500,.25,.5,.375,.5,W1);NE.wall(x+20,z-1.6,x-20,z-1.6,Y+42.500,Y+53.500,.25,.5,.375,.5,W1);}}}
+  /* materials */
+  const std=(k,ni)=>de(dc(PH({map:tex('tw_'+k,twFront(k,0)),vertexColors:true,emissive:0xffffff,emissiveMap:tex('twe_'+k,twFront(k,1))}),0x6f7584),ni),glow=(k,f,a,b)=>de(PH({map:tex('tw_'+k,f,{wrap:false}),vertexColors:true,emissive:0xffffff,emissiveMap:tex('tw_'+k,f,{wrap:false})}),a,b);
+  T3.twx=Object.keys(K).map(k=>[K[k],k==='neon'?glow('neon',neonC,1.15,.3):k==='led'?glow('led',twScreenC,1,.55):std(k,k==='marble'?.95:.8),1]);}
 function tower101(cx,cz,n,fac,SP){
   const R=THREE,f=fac[2],col=lin(n?'#7fc4b8':'#a9d6c9'),M=(a,b,c)=>new R.Matrix4().makeTranslation(a,b,c);
   const ring=(r0,r1,y0,y1,v)=>{const c=[[-1,1],[1,1],[1,-1],[-1,-1]];for(let i=0;i<4;i++){const a=c[i],b=c[(i+1)%4],n0=[(a[0]+b[0])/2,0,(a[1]+b[1])/2];f.quad([cx+a[0]*r0,y0,cz+a[1]*r0],[cx+b[0]*r0,y0,cz+b[1]*r0],[cx+b[0]*r1,y1,cz+b[1]*r1],[cx+a[0]*r1,y1,cz+a[1]*r1],n0,[[0,0],[1,0],[1,v],[0,v]],col);}};
@@ -4937,10 +5159,10 @@ const MODES=HK?hkModes():UK?ukModes():{
   taxi:{name:'的士老闆',icon:'taxi',desc:'揸電動的士無限接單，行行下會彈出一至兩張單畀你揀，路邊仲會有街客截車。藍色單係長途機場單，車資高但有航班截載時間；電量低要去綠色快充站。日夜交替，間中有雨，一落就落好耐。做夠 7 個鐘會開始攰，越做越危險，收工先抖得返，但電力、車況同現金都係照舊。開工時間日夜隨機，凌晨客少但有夜間收費。每次撞到極速減 5%，要去車房畀錢修。罰單會儲喺車房，自己揀幾時繳。日日有機會撞正搏命警察追搏命的士。儲夠錢仲可以升級、換車、請司機。',levels:[
     {name:'接單',sub:'冇關卡，派單同街客任你接',start:{x:XW[2]-42,y:YS[0]+320,d:'S'},fareMul:1,rate:10,ped:6,moto:40,left:20}]},
   wave:waveMode(),rush:rushMode(),pol:polMode(),
-  cruise:{name:'自由駕駛',icon:'wheel',desc:'揀機車或者的士，成個信義同大安任你揸。冇任務、冇時間限制、唔計罰款，撞咗都可以繼續，中途隨時換車。',levels:[
+  cruise:{name:'自由駕駛',icon:'wheel',desc:'揀機車或者的士，由西門町到信義區任你揸。冇任務、冇時間限制、唔計罰款，撞咗都可以繼續，中途隨時換車。',levels:[
     {name:'機車',veh:'moto',sub:'靈活、起步快，可以穿巷仔',rate:9,ped:6,moto:40,left:20},
     {name:'的士',veh:'taxi',sub:'穩陣、車身大，有司機位視角',rate:9,ped:6,moto:40,left:20}]},
-  free:{name:'自由模擬',icon:'eye',desc:'睇成個路網自動運作。拖動、捲動縮放，點擊路口睇號誌大圖。',levels:[{name:'信義大安自由模擬',sub:'智慧感應號誌 + 行人 + 機車待轉',rate:10,ped:6,moto:40,left:20}]}
+  free:{name:'自由模擬',icon:'eye',desc:'睇成個路網自動運作。拖動、捲動縮放，點擊路口睇號誌大圖。',levels:[{name:'台北自由模擬',sub:'智慧感應號誌 + 行人 + 機車待轉',rate:10,ped:6,moto:40,left:20}]}
 };
 
 function resetWorld(lv){
@@ -4955,7 +5177,7 @@ function startLevel(mode,li,count){for(let k=0;;k++)try{return startLevel0(mode,
 function startLevel0(mode,li,count){
   const M=MODES[mode],lv=M.levels[li];
   [ACC,DEC,HARD]=DRV(mode)?[72,160,380]:[95,210,520];
-  genLayout({wave:mode==='wave',drive:(DRV(mode)||mode==='free'),fixed:lv.nodes||[],must:mode==='taxi'||WILD(mode)?[lv.start,...POIS,...CHARGERS,...STOPS]:lv.start?[lv.start,lv.target].filter(Boolean):[]});
+  genLayout({wave:mode==='wave',drive:(DRV(mode)||mode==='free'),fixed:lv.nodes||[],must:mode==='taxi'||WILD(mode)?[lv.start,...POIS,...CHARGERS,...STOPS]:mode==='cruise'?[...POIS,...CHARGERS,...CSTART]:lv.start?[lv.start,lv.target].filter(Boolean):[]});
   if(mode==='wave')ZONES.length=0;
   document.body.classList.remove('rush');$('rCar').hidden=$('rCop').hidden=$('rEdge').hidden=true;resetWorld(lv);wxInit(mode!=='amb'&&DRV(mode));if(WILD(mode)&&!cfg.rain&&Math.random()<.2){WX.rain=cfg.rain=true;WX.W=1;WX.rt=wxWet();}
   if(mode==='wave')wavePrep(lv);else if(UK&&['taxi','ride','cruise','free','rush','pol'].includes(mode))hkPlan(WILD(mode));
@@ -5253,7 +5475,7 @@ const BAGMAX=3,FOODS=(HK?[['雲吞麵','🍜',.85,'粥麵店'],['燒味飯','�
   :[['牛肉麵','🍜',.85,'牛肉麵店'],['便當','🍱',1.1,'便當店'],['雞排','🍗',1,'雞排攤'],['珍珠奶茶','🧋',.9,'手搖店'],['小籠包','🥟',.9,'小籠包店'],['滷味','🍢',1.1,'滷味攤'],['剉冰','🍧',.75,'冰店'],['鍋燒意麵','🍲',.95,'麵店']]).map(q=>({n:q[0],i:q[1],k:q[2],s:q[3]}));
 /* kerbside points on both sides of every through street */
 function roadPts(){const o=[];for(const r of allSegs()){const w=UK?r.w:hwAt(r.v,r.c);if(w<20||(r.bus||r.bx)&&G&&G.mode==='ride')continue;let a=r.a+230,b=r.b-230;if(r.a===(r.v?BY0:BX0))a=Math.max(a,b-420);if(r.b===(r.v?BY1:BX1))b=Math.min(b,a+420);
-    const f=UK?w-14:w>60||r.ow?w-14:42,nm=UK?r.name:(r.v?COLN[XS.indexOf(r.c)]:RNM(YS.indexOf(r.c),(r.a+r.b)/2));
+    const f=UK?w-14:w>60||r.ow?w-14:42,nm=UK?r.name:(r.v?CNM(XS.indexOf(r.c),(r.a+r.b)/2):RNM(YS.indexOf(r.c),(r.a+r.b)/2));
     for(let q=a;q<=b;q+=150)for(const d of r.v?['S','N']:['E','W']){if(r.ow&&r.ow!==d)continue;const s=d==='S'||d==='W'?-1:1,x=r.v?r.c+s*f:q,y=r.v?q:r.c+s*f;if(!onRoad(x,y)||NODES.some(n=>Math.hypot(n.x-x,n.y-y)<200)||CHARGERS.some(c=>Math.hypot(c.x-x,c.y-y)<110))continue;const no=Math.max(1,Math.round((r.v?q-BY0:q-BX0)/34));o.push({x,y,name:UK&&!HK?`${no} ${nm}`:`${nm} ${no} 號`,d,st:nm});}}return o;}
 /* ================= stops wait on the side you will be driving on: nobody has to cross to the far kerb =================
    the way there is worked out from where the car is and how it is pointing; while a stop is still well ahead it moves over to the matching kerb */
@@ -5471,6 +5693,27 @@ const POIS=UK?POIS_UK:[
   {x:-2620,y:YS[3]+42,name:'和平東路'},
   {x:-4042,y:YS[3]+400,name:'臺大側門'},
   {x:-1142,y:BY0+470,name:'敦化南路林蔭道'},
+  {x:-8420,y:YS[0]-42,name:'台北車站'},
+  {x:-8190,y:YS[0]+42,name:'新光三越站前店'},
+  {x:-9858,y:YS[0]+330,name:'北門'},
+  {x:-10160,y:YS[1]-42,name:'西門町'},
+  {x:-10130,y:YS[1]+42,name:'西門紅樓'},
+  {x:-10808,y:YS[0]+440,name:'武昌街電影街'},
+  {x:-8942,y:YS[1]-170,name:'總統府'},
+  {x:-7842,y:YS[0]+560,name:'二二八和平公園'},
+  {x:-8160,y:YS[1]+42,name:'凱達格蘭大道'},
+  {x:-6992,y:YS[0]+300,name:'臺大醫院'},
+  {x:-6908,y:YS[0]+540,name:'立法院'},
+  {x:-6908,y:YS[2]+400,name:'中正紀念堂'},
+  {x:-6992,y:YS[2]+350,name:'國家圖書館'},
+  {x:-6470,y:YS[2]+42,name:'國家音樂廳'},
+  {x:-5300,y:YS[0]-42,name:'華山1914文創園區'},
+  {x:-6180,y:YS[0]+42,name:'捷運善導寺站'},
+  {x:-4640,y:YS[2]+42,name:'捷運東門站'},
+  {x:-6908,y:YS[3]+330,name:'南門市場'},
+  {x:-9540,y:YS[3]-42,name:'捷運小南門站'},
+  {x:-8942,y:YS[3]+440,name:'臺北植物園'},
+  {x:-8858,y:YS[2]+340,name:'北一女中'},
   {x:XW[0]-42,y:BY0+190,name:'松山機場接送區',airport:true}];
 const kerbLane=p=>{XS.forEach((X,i)=>{if(HWX[i]>60&&Math.abs(p.x-X)===42)p.x=X+Math.sign(p.x-X)*(HWX[i]-14);});YS.forEach((Y,j)=>{if(HWY[j]>60&&Math.abs(p.y-Y)===42)p.y=Y+Math.sign(p.y-Y)*(HWY[j]-14);});return p;};POIS.forEach(kerbLane);
 for(const m of Object.values(MODES))for(const l of m.levels){if(l.start)kerbLane(l.start);if(l.target)kerbLane(l.target);}
@@ -5482,7 +5725,11 @@ const CHARGERS=UK?CHG_UK:[
   {x:XW[4]-42,y:BY0+430,name:'松德路快充站'},
   {x:BX1-430,y:YS[3]-42,name:'吳興街快充站'},
   {x:-2058,y:YS[1]+330,name:'復興南路快充站'},
-  {x:-3600,y:YS[3]-42,name:'和平東路快充站'}];
+  {x:-3600,y:YS[3]-42,name:'和平東路快充站'},
+  {x:-7758,y:BY0+430,name:'台北車站快充站'},
+  {x:-10808,y:YS[1]+520,name:'西寧南路快充站'},
+  {x:-5300,y:YS[3]-42,name:'愛國東路快充站'},
+  {x:-8330,y:YS[2]+42,name:'貴陽街快充站'}];
 CHARGERS.forEach(kerbLane);
 const PTYPES=HK?PT_HK:UK?PT_UK:[
   {k:'rush',name:'趕時間商務客',pat:.85,comf:.45,tip:1.5,line:'麻煩快一點，我趕著開會！'},
@@ -5564,7 +5811,7 @@ function numDot(g,x,y,n,c,r=17){g.save();g.beginPath();g.arc(x,y,r,0,TAU);g.fill
 /* ---- lay-bys: pull in, and the shift is written down so it can be picked up again another day ---- */
 const STOPS=HK?[[70,-690,'S','彌敦道'],[-634,2130,'N','砵蘭街'],[1386,-2670,'N','通菜街'],[-1226,-2670,'S','上海街'],[2014,1830,'S','花園街'],[70,4640,'S','彌敦道油麻地段'],[-70,8240,'N','彌敦道尖沙咀段'],[2738,6900,'S','漆咸道南'],[600,10442,'E','梳士巴利道']].map(([u,v,d,n])=>({x:OX(u),y:OY(v),d,name:n+'臨停站'}))
   :UK?[[42,1500,'S','Regent Street'],[5598,2700,'N','Charing Cross Road'],[2560,4398,'W','Shaftesbury Avenue'],[2974,2200,'N','Wardour Street'],[1546,2960,'S','Lexington Street'],[-5658,3000,'S','Park Lane'],[-4700,4398,'W','Piccadilly'],[-1200,7542,'E','The Mall'],[42,5420,'S',"Regent Street St James's"],[-3200,1014,'E','Brook Street']].map(([u,v,d,n])=>({x:OX(u),y:OY(v),d,name:n+' 臨停站'}))
-  :[[1870,530,'N','市府路'],[230,1630,'E','信義路五段'],[2480,2328,'W','吳興街'],[3340,-70,'W','忠孝東路東段'],[530,-70,'W','忠孝東路西段'],[-3330,822,'E','仁愛路三段'],[-1142,2010,'S','敦化南路']].map(([x,y,d,n])=>({x,y,d,name:n+'臨停站'}));
+  :[[1870,530,'N','市府路'],[230,1630,'E','信義路五段'],[2480,2328,'W','吳興街'],[3340,-70,'W','忠孝東路東段'],[530,-70,'W','忠孝東路西段'],[-3330,822,'E','仁愛路三段'],[-1142,2010,'S','敦化南路'],[-8720,-70,'W','忠孝西路'],[-6908,1790,'N','中山南路'],[-10480,822,'E','成都路'],[-5400,1630,'E','信義路二段']].map(([x,y,d,n])=>({x,y,d,name:n+'臨停站'}));
 const RKEY='sc_run_'+MAPID,runLoad=()=>{try{const o=JSON.parse(storeGet(RKEY)||'null');return o&&o.v===1&&STOPS[o.st]?o:null;}catch(e){return null;}},runClear=()=>{try{localStorage.removeItem(RKEY);}catch(e){}};
 let pendRun=null;
 const sumUp=L=>{const m=new Map();for(const [k,v] of L){const q=m.get(k)||[0,0];q[0]++;q[1]+=v;m.set(k,q);}return[...m].map(([k,q])=>[k,q[0],Math.round(q[1]*100)/100]);},spread=L=>(L||[]).flatMap(([k,n,v])=>Array.from({length:Math.min(n,99)},()=>[k,v/n]));
@@ -5666,7 +5913,7 @@ function setupTaxi(lv){
 /* --- free --- */
 function setupFree(lv){
   warm(30);fitNodes(NODES.map(n=>n.id),420);
-  $('hTitle').textContent=HK?'自由模擬　香港油尖旺':UK?'自由模擬　倫敦 West End':'自由模擬　信義大安 36 個路口';$('hObj').textContent=TOUCH?'輕按路口睇號誌大圖；雙指縮放、單指拖動。':'點擊任何路口，右邊會顯示四向號誌大圖。';
+  $('hTitle').textContent=HK?'自由模擬　香港油尖旺':UK?'自由模擬　倫敦 West End':'自由模擬　台北 64 個路口';$('hObj').textContent=TOUCH?'輕按路口睇號誌大圖；雙指縮放、單指拖動。':'點擊任何路口，右邊會顯示四向號誌大圖。';
   $('hBL').innerHTML='<kbd>拖動</kbd> 移動地圖　<kbd>滾輪</kbd> 縮放　<kbd>點擊路口</kbd> 睇號誌　<kbd>P</kbd> 暫停';
   G.tick=dt=>{G.t+=dt;};G.sel=null;
 }
@@ -5795,7 +6042,7 @@ function endGame(win,why){sfx(win&&G.mode!=='free'&&!WILD(G.mode)?'success':'fai
 const PIC=ART[MAPID];for(const b of document.querySelectorAll('.map')){const id=b.dataset.map;b.querySelector('img').src=ART[id].map;b.setAttribute('aria-pressed',id===MAPID);b.onclick=()=>{if(id===MAPID)return __fade(()=>show('menu'));__fade(()=>{window.__picked=true;__goMap(id);},{t:b.querySelector('b').textContent+'　'+b.querySelector('strong').textContent});};}
 $('mBack').onclick=()=>__fade(()=>MOREP?menuPage(false):show('mapsP'));$('mSet').onclick=()=>{$('setP').hidden=false;$('setX').focus({preventScroll:true});$('setP').firstElementChild.scrollTop=0;};$('setX').onclick=()=>{$('setP').hidden=true;$('mSet').focus();};$('setP').onclick=e=>{if(e.target===$('setP'))$('setX').click();};
 const backPic=(id,m)=>{$(id).style.backgroundImage=`linear-gradient(rgba(6,8,14,.55),rgba(6,8,14,.8)),url(${PIC[m]})`;};backPic('garage','taxi');backPic('design','design');
-document.title='的士佬 TAXI LO';const MAPN=HK?'香港　油尖旺':UK?'倫敦　West End':'台北　信義大安',LOADT=(m,l)=>({t:MODES[m].name,s:MAPN+(MODES[m].levels.length>1&&MODES[m].levels[l]?'　'+MODES[m].levels[l].name:'')});
+document.title='的士佬 TAXI LO';const MAPN=HK?'香港　油尖旺':UK?'倫敦　West End':'台北　西門至信義',LOADT=(m,l)=>({t:MODES[m].name,s:MAPN+(MODES[m].levels.length>1&&MODES[m].levels[l]?'　'+MODES[m].levels[l].name:'')});
 if(HK){document.querySelector('#menu h1 span').textContent=MAPN;document.querySelector('#menu .sub').textContent='由太子道西到登打士街，廣東道到洗衣街：彌敦道、亞皆老街、女人街、波鞋街、金魚街、朗豪坊。靠左行、限速 50，好多單程街，黃格唔可以停。燈係 Shining Corner 圓形號誌，只有紅同綠，冇黃燈。';
   document.querySelector('#menu .note').textContent='街道次序參考真實旺角、油麻地同尖沙咀，南北距離縮短咗；樓宇係簡化造型，舖名同部分冇燈小巷係虛構。每局隨機有積水同測速。';}
 else if(UK){document.querySelector('#menu h1 span').textContent=MAPN;document.querySelector('#menu .sub').textContent='由 Park Lane 去到 Charing Cross Road，Oxford Street 去到 The Mall：Mayfair 嘅 Grosvenor Square、Bond Street、Savile Row，St James\'s 嘅 Pall Mall、白金漢宮，Soho 嘅 Carnaby Street、Chinatown、Piccadilly Circus 大螢幕。靠左行、限速 20 mph，好多單程街；日間 Oxford Street 淨係巴士、的士、單車行得。燈係 Shining Corner 圓形號誌，只有紅同綠，冇黃燈。';
@@ -5810,7 +6057,7 @@ const goMenu=m=>{menuPage(m&&!WILD(m));show('menu');};
 $('mMore').onclick=()=>__fade(()=>{menuPage(true);$('others').firstElementChild.focus({preventScroll:true,focusVisible:false});});
 $('setH').innerHTML=Object.keys(MTAG).map(k=>`<dt>${MODES[k].name}</dt><dd>${MODES[k].desc}</dd>`).join('');
 for(const b of document.querySelectorAll('.mode'))b.onclick=()=>{const m=b.dataset.m;__fade(()=>openLevels(m),['free','ride'].includes(m)?LOADT(m,0):{});};
-const CSTART=UK?CST_UK:[{x:XW[0]-380,y:YS[0]+42,d:'E'},{x:XW[2]-42,y:BY0+420,d:'S'},{x:XW[4]+420,y:YS[1]-42,d:'W'},{x:XW[1]+42,y:BY1-420,d:'N'},{x:-700,y:YS[2]+42,d:'E'},{x:XW[3]+42,y:BY1-420,d:'N'},{x:-3480,y:YS[0]+42,d:'E'},{x:-1142,y:YS[0]+330,d:'S'},{x:-1560,y:YS[2]-42,d:'W'},{x:-3008,y:YS[3]+430,d:'N'}];
+const CSTART=UK?CST_UK:[{x:XW[0]-380,y:YS[0]+42,d:'E'},{x:XW[2]-42,y:BY0+420,d:'S'},{x:XW[4]+420,y:YS[1]-42,d:'W'},{x:XW[1]+42,y:BY1-420,d:'N'},{x:-700,y:YS[2]+42,d:'E'},{x:XW[3]+42,y:BY1-420,d:'N'},{x:-3480,y:YS[0]+42,d:'E'},{x:-1142,y:YS[0]+330,d:'S'},{x:-1560,y:YS[2]-42,d:'W'},{x:-3008,y:YS[3]+430,d:'N'},{x:-8060,y:YS[0]+42,d:'E'},{x:-6992,y:YS[2]+160,d:'S'},{x:-10500,y:YS[1]-42,d:'W'},{x:-5742,y:YS[1]+300,d:'S'},{x:-9560,y:YS[2]+42,d:'E'}];
 function openLevels(mode){openLevels.m=mode;
   const M=MODES[mode],stars=loadStars();
   if(mode==='free')return startLevel('free',0);
